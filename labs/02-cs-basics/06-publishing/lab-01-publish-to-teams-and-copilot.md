@@ -1,6 +1,13 @@
 # Publish the HR Agent to Teams and Microsoft 365 Copilot
 
-In this lab, you publish the HR agent to Microsoft Teams, then build a declarative agent for Microsoft 365 Copilot Chat with its own knowledge and a tool.
+In this lab, you publish the HR agent to Microsoft 365 Copilot, then build a declarative agent for Microsoft 365 Copilot Chat with its own knowledge and a tool. Nothing is installed in Microsoft Teams.
+
+## Choose Your Path
+
+| Path | When | How you test the agent |
+| --- | --- | --- |
+| A: Microsoft 365 Copilot | **See agent in Microsoft 365** opens the agent in Microsoft 365 Copilot | Follow every exercise as written |
+| B: Copilot Studio test pane | Microsoft 365 Copilot reports that your organization prevents installing the agent | Run every step in Copilot Studio, then send the test prompts in the **Test** pane |
 
 ## Set up the HR Agent
 
@@ -35,23 +42,21 @@ A public website for careers with information about benefits, culture, diversity
 
 Expected: the **Overview** tab of HR Agent shows the description, the instructions and **Microsoft Careers site** under **Knowledge**.
 
-## Exercise 1 : Publishing the agent in Microsoft Teams
+## Exercise 1 : Publishing the agent to Microsoft 365 Copilot
 
-In this exercise you are going to publish the HR agent in Microsoft Teams.
+In this exercise you are going to publish the HR agent and open it in Microsoft 365 Copilot.
 
-![Publish registers the agent in the environment; adding the Teams + Microsoft 365 channel and copying the link from the availability options brings it into a chat in Microsoft Teams.](../../../demos/02-cs-basics/pptx/images/06-01-publish-to-teams.svg)
-
-### Step 1: Publishing the agent in Microsoft Teams
+### Step 1: Publishing the agent
 
 To publish an agent made with Copilot Studio you need to select the **Publish** button in the upper right corner of the agent editor.
 
 ![The button to publish an agent highlighted in the user interface of the agent editor.](_images/make-agent-publish-01.png)
 
-Selecting the command will prompt you for confirmation. While confirming the publishing, you can also choose if you want to **Force newest version**, which ensures users in Teams receive your latest updates right away.
+Selecting the command will prompt you for confirmation. While confirming the publishing, you can also choose if you want to **Force newest version**, which ensures users receive your latest updates right away.
 
 If the agent has tools that use your credentials, the dialog also warns "Your agent runs tools that use the author's credentials". Once confirmed, the publishing process takes a while and in the meantime you see a "Publishing ..." message. Publishing an agent registers it in the target Power Platform environment, but does not make it available in any target platform.
 
-In order to make the agent actually available in a specific target platform (channel), you need to 1️⃣ open **Channels** in the agent editor (it can sit under the **+5** menu at the end of the tab bar) and then you can choose one or more target channels to make the agent available for. For example, to publish the agent in Microsoft Teams, as a bot, you need to 2️⃣ select the **Microsoft 365 and Microsoft Teams** tile.
+In order to make the agent actually available in a specific target platform (channel), you need to 1️⃣ open **Channels** in the agent editor (it can sit under the **+5** menu at the end of the tab bar) and then you can choose one or more target channels to make the agent available for. To publish the agent to Microsoft 365 Copilot, 2️⃣ select the **Microsoft 365 and Microsoft Teams** tile.
 
 ![The **Channels** tab where you can make an agent available in one or more channels. There is a list of available channels like "Telephony", "Teams + Microsoft 365", "Demo website", "Custom website", etc.](_images/make-agent-publish-02.png)
 
@@ -64,39 +69,19 @@ With the default authentication settings, the agent can only be published in **M
 
 > **Premium license for Microsoft Copilot Studio:** In the screenshot above, there is also an information bar about the licensing model and the potential requirement of a Premium license. In fact, when you use Copilot Studio  and you rely on premium features like premium connectors, you need to upgrade your license accordingly. Luckily, if you are just learning and testing with Microsoft Copilot Studio, you can activate a 60-days free trial period with the Premium license.
 
-When you select the **Microsoft 365 and Microsoft Teams** channel, a side panel shows up with the checkbox **Make agent available in Microsoft 365 Copilot**, selected by default, and the **Add channel** button.
+When you select the **Microsoft 365 and Microsoft Teams** channel, a side panel shows up with the checkbox **Make agent available in Microsoft 365 Copilot**, selected by default, and the **Add channel** button. Keep the checkbox selected and select **Add channel**.
 
-![The side panel to enable the Microsoft Teams channel. There is a description of the current state and a button to **Add channel**.](_images/make-agent-publish-03.png)
+![The side panel of the Microsoft 365 and Microsoft Teams channel with the Make agent available in Microsoft 365 Copilot checkbox and the **Add channel** button.](_images/make-agent-publish-03.png)
 
-Once the agent is enabled on the Microsoft Teams channel, the side panel updates and shows a confirmation message, as well as few commands to edit the agent details and to open the agent in the Microsoft Teams client. There will also be a button **Availability options** that you can select to see the various options you have to access the agent in Microsoft Teams.
+Once the channel is added, the **Agent preview** card in the side panel shows your agent with **Edit details**, **Availability options**, **See agent in Microsoft 365** and **See agent in Teams**. In this class you use **See agent in Microsoft 365** only: it installs the agent for you alone, so it needs no admin approval.
 
-If you registered the channel to support Microsoft 365 Copilot, you can also select the link **See agent in Microsoft 365** to access the agent directly in the Microsoft 365 Copilot chat user experience.
-
-![The side panel to enable the Microsoft Teams channel. There is a description of the current state and a couple of buttons to **Turn on Teams** and to **Cancel**.](_images/make-agent-publish-04.png)
-
-Selecting the **Availability options** button you can:
-
-- Copy a link to use the agent in Microsoft Teams
-- Download a ZIP file with a package that you can upload to the Teams app store
-- Make the agent available in the Teams app store, choosing if it will be available to the whole organization or just to selected users
-
-![The side panel to see the availability options for the agent in Microsoft Teams. There are buttons to copy a link to the agent in Teams, to make the agent available in the Teams app store, and to download a zip with the agent package for sharing the agent on other tenants.](_images/make-agent-publish-05.png)
-
-Publishing of the agent in Microsoft Temas is now completed.
+Expected: the **Agent preview** card shows **See agent in Microsoft 365** as an active link.
 
 > **Tip:** To learn more about publishing Microsoft Copilot Studio agents, you can refer to [Agent Academy - Recruit - Mission 11: Publish Your Agent](https://microsoft.github.io/agent-academy/recruit/11-publish-your-agent/).
 
-### Step 2: Testing the agent in Microsoft Teams
+### Step 2: Testing the agent in Microsoft 365 Copilot
 
-You are now ready to test the agent in Microsoft Teams. In the **Availability options** panel select the **Copy link** button to copy a link to the agent. Then open a new browser tab and paste the just copied link, then press ENTER to browse to that URL. If Teams first offers the desktop app, select **Use the web app instead**.
-
-![The dialog window showing the agent as a new app in Microsoft Teams. There is an extended description of the app and of the agent. There is also a button to **Add** the app to Microsoft Teams.](_images/make-agent-test-teams-01.png)
-
-Initially you will see the Microsoft Teams client showing a new app that represents your agent. Select the **Add** button to add the app to your client and then select **Open** in the following dialog; **Open with Copilot** opens the agent in Microsoft 365 Copilot Chat instead.
-
-![The dialog window showing the agent as a new app in Microsoft Teams. There is an extended description of the app and of the agent. There is also a button to **Add** the app to Microsoft Teams.](_images/make-agent-test-teams-02.png)
-
-After a while, the Microsoft Teams client will show a chat with a bot, which is actually your agent. Provide a prompt, for example:
+In the **Agent preview** card, select **See agent in Microsoft 365**. Microsoft 365 Copilot opens in a new browser tab with the HR Agent; if it asks you to add the agent first, select **Add**. Provide a prompt, for example:
 
 ```txt
 How can we hire new people in our company?
@@ -104,15 +89,13 @@ How can we hire new people in our company?
 
 Wait for the answer and you will see that the agent will reply back to you with content in the context of HR and with references to the documents that are part of its knowledge base.
 
-![The dialog window showing the agent as a new app in Microsoft Teams. There is an extended description of the app and of the agent. There is also a button to **Add** the app to Microsoft Teams.](_images/make-agent-test-teams-03.png)
+> **Path B:** If Microsoft 365 Copilot reports that your organization prevents installing the agent, send the same prompt in the **Test** pane on the right side of the agent editor.
 
-Notice also the **AI agent** label beside the sender name, which makes the user aware that she/he is talking to an AI agent.
-
-Now your agent is fully functional and ready to be used in Microsoft Teams. In the next labs you will be able to customize and fine tune its behavior.
+Now your agent is fully functional and ready to be used in Microsoft 365 Copilot. In the next labs you will be able to customize and fine tune its behavior.
 
 ## Extend Microsoft 365 Copilot Chat with an Agent
 
-In the next exercises, you are going to extend Microsoft 365 Copilot Chat with a second agent made in Microsoft Copilot Studio. So far you have seen how to create agents in Copilot Studio and how to consume them in Microsoft Teams. You have also seen that agents created in Microsoft Copilot Studio can target both Microsoft Teams and Microsoft 365 Copilot Chat through the **Microsoft 365 and Microsoft Teams** channel. Now you build an agent for Microsoft 365 Copilot Chat.
+In the next exercises, you are going to extend Microsoft 365 Copilot Chat with a second agent made in Microsoft Copilot Studio. So far you have seen how to create agents in Copilot Studio and how to open them in Microsoft 365 Copilot through the **Microsoft 365 and Microsoft Teams** channel. Now you build an agent for Microsoft 365 Copilot Chat.
 
 In these exercises you will learn:
 
@@ -142,8 +125,6 @@ Select **Save**. The **Overview** page shows the sections you configure in the n
 
 ### Step 2: Publishing the agent in Microsoft 365 Copilot Chat
 
-![The publishing cycle: create Agentic HR in Copilot Studio, publish with the app manifest details, copy the direct link, select Add in the company app store, then chat with the agent in Copilot Chat. After a change, such as the tool in Exercise 2, you publish again and select Update now.](_images/publish-add-update-lifecycle.svg)
-
 Now you can publish and test the agent in Microsoft 365 Copilot Chat. 1️⃣ Select **Publish** in the upper right corner of the page, then **Publish** in the dialog. 2️⃣ Open **Channels**, select **Microsoft 365 and Microsoft Teams**, keep **Make agent available in Microsoft 365 Copilot** selected, and select **Add channel**. 3️⃣ Select **Edit details** to fill in the details of the app.
 
 The details of the app are:
@@ -153,25 +134,9 @@ The details of the app are:
 - Long description: long description of the agent (up to 3400 characters).
 - **Show an agent disclaimer in M365 Copilot**: a toggle that shows a disclaimer in Copilot Chat.
 
-The panel has no fields for the developer name, website, privacy statement or terms of use, so Copilot Chat shows the agent as created by "Your developer name". Save the details. Initial publishing takes 30 to 60 seconds, and the **Availability options** panel recaps how users reach the agent.
+The panel has no fields for the developer name, website, privacy statement or terms of use, so Copilot Chat shows the agent as created by "Your developer name". Save the details. Initial publishing takes 30 to 60 seconds.
 
-![The dialog confirming the successful publishing and providing a command to copy a direct link to the agent app, two commands to share the agent with selected group of people or with the whole organization, and a command to download a ZIP package to publish the agent in the store.](_images/create-agent-m365-copilot-chat-09.png)
-
-Specifically, you can select:
-
-- **Copy link** to copy a URL with a direct link to the app registered for the new agent.
-- **Show to my teammates and shared users** to share the agent with selected groups or individuals in your organization.
-- **Show to everyone in my org** to share the agent with the whole organization.
-- **Download .zip file** to download a zip package of the app that you can then upload to the Microsoft 365 store.
-
-> **Show to everyone in my org:** When you choose to show the agent to the whole organization, ensure your agent is ready for release and in compliance with company standards, rules, and policies. Coordinate with your teammates. Once the agent is submitted, it can't be resubmitted by others until an admin approves or rejects it. You can find additional details about publishing an app to the whole organization reading [Show to the organization](https://learn.microsoft.com/en-us/microsoft-copilot-studio/publication-add-bot-to-microsoft-teams#show-to-the-organization).
-
-Select **Copy link**, open a new browser tab, and paste the URL with the direct link to the agent.
-Teams opens the app (select **Use the web app instead** if it offers the desktop app first). Select **Add**, then **Open with Copilot** to open the agent in Microsoft 365 Copilot Chat.
-
-![The company store with the agent dialog allowing to add the agent to Microsoft 365 Copilot.](_images/create-agent-m365-copilot-chat-10.png)
-
-**Open with Copilot** opens the agent directly in Microsoft 365 Copilot Chat, like illustrated in the following screenshot.
+In the **Agent preview** card, select **See agent in Microsoft 365**. Microsoft 365 Copilot Chat opens with Agentic HR; if it asks you to add the agent first, select **Add**.
 
 ![The "Agentic HR" agent in Microsoft 365 Copilot Chat.](_images/create-agent-m365-copilot-chat-11.png)
 
@@ -182,6 +147,8 @@ How can we hire new people in our company?
 ```
 
 The agent answers from its instructions and general knowledge: it has no knowledge source of its own, so the answer carries no references to your documents. With **Web Search** on, the default for a new agent, it can still cite public web pages.
+
+> **Path B:** If Microsoft 365 Copilot reports that your organization prevents installing the agent, send the same prompt in the **Test** pane of Agentic HR.
 
 ## Exercise 3 : Adding a tool to the agent
 
@@ -225,11 +192,11 @@ After adding the tool, you will get the list of tools in Copilot Studio. Click o
 Before configuring the tool, you need to prepare the Excel spreadsheet with the list of candidates.
 Download a sample Excel file by selecting this [link](https://github.com/alexander-kastil/copilot-studio-agents/blob/master/src/assets/candidates/Sample-list-of-candidates.xlsx?raw=true).
 
-Upload the file to the **Documents** library of a SharePoint Teams site in the same tenant where you are making your agent with Copilot Studio. The document was generated by Microsoft 365 Copilot for the sake of having a hypothetical list of candidates.
+The whole class shares one library, so rename the file with your first name as prefix, for example `Anna-Sample-list-of-candidates.xlsx`. Upload it to the **Documents** library of the class site [DresoCopilotTraining](https://dreso.sharepoint.com/sites/DresoCopilotTraining). The document was generated by Microsoft 365 Copilot for the sake of having a hypothetical list of candidates.
 
-- Copy the absolute url of the site. For example: `https://xyz.sharepoint.com/sites/greylogistics/`.
-- Copy the name of the document library. For example: `Documents`
-- Copy also the name of the file. For example: `Sample-list-of-candidates.xlsx`
+- The url of the site: `https://dreso.sharepoint.com/sites/DresoCopilotTraining/`.
+- The name of the document library: `Documents`
+- The name of your file. For example: `Anna-Sample-list-of-candidates.xlsx`
 
 Now go back to Microsoft Copilot Studio and finalize the tool configuration.
 In the dialog for editing the tool, update the **Name** and **Description** to give it more descriptive and informative settings. Use the following settings:
@@ -262,9 +229,11 @@ Now select the **Save** button in the upper right corner of the screen to save t
 
 ### Step 2: Testing the new tool
 
-You are now ready to publish the updated agent and to play with it in the integrated test panel or in Microsoft Teams.
+You are now ready to publish the updated agent and to play with it in the integrated test panel or in Microsoft 365 Copilot.
 
-Select the **Publish** button again, to update the publishing of the agent. Wait for the publishing to complete and then open again the direct link to the agent's app. If the app shows an **Update now** command instead of **Add**, select it and wait; if it shows only **Open**, the update is already in place. Once ready, go to Microsoft 365 Copilot Chat, refresh the page and start interacting with the updated agent.
+Select the **Publish** button again, to update the publishing of the agent. Wait for the publishing to complete, then go to Microsoft 365 Copilot Chat, refresh the page and start interacting with the updated agent.
+
+> **Path B:** Send the prompt below in the **Test** pane. If the **Test** pane asks you to connect to Excel Online (Business), confirm the connection with your account.
 
 It is really easy to invoke the just created tool simply providing to the agent a prompt like the following one:
 
