@@ -32,10 +32,7 @@ You then publish and maintain what you build: environments and solutions, Micros
 
 - [Agents & Copilots for Microsoft 365](./01-intro/01-agents-copilots/)
 - [How Agents Work](./01-intro/02-how-agents-work/)
-- [Agent Harnesses: Choose the Runtime](./01-intro/03-agent-harnesses/)
-- [Where to Build and What It Costs](./01-intro/04-where-to-build/)
-- [Copilot Chat & Productivity Agents](./01-intro/05-chat-productivity/)
-- [Prepare the Tenant: Licenses & Credits](./01-intro/06-cost-license/)
+- [Where to Build and What It Costs](./01-intro/03-where-to-build/)
 
 ## Module 2: Copilot Studio Basics
 
@@ -90,7 +87,7 @@ You then publish and maintain what you build: environments and solutions, Micros
 
 | Day | Clock          | Length | Deliverable                                                                                                                               | Description                                                                                                                                                                                                                                                                |
 | --- | -------------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | 09:00 to 09:25 | 25m    | [Introduction to Copilot Cowork & Copilot Studio](01-intro/readme.md)                                                                     | Agents & Copilots for Microsoft 365, How Agents Work, Agent Harnesses: Choose the Runtime, Where to Build and What It Costs, Copilot Chat & Productivity Agents, Prepare the Tenant: Licenses & Credits (6 topics, 1 demo)                                                 |
+| 1   | 09:00 to 09:25 | 25m    | [Introduction to Copilot Cowork & Copilot Studio](01-intro/readme.md)                                                                     | Agents & Copilots for Microsoft 365, How Agents Work, Where to Build and What It Costs (3 topics, 0 demos)                                                                                                                                                                 |
 | 1   | 09:25 to 10:10 | 45m    | [Copilot Studio Basics](02-cs-basics/readme.md)                                                                                           | Standard Agents: Create & Configure, Knowledge Sources & Suggested Prompts (2 topics, 4 demos)                                                                                                                                                                             |
 | 1   | 10:10 to 10:30 | 20m    | [Lab: Create Your First Copilot Studio Agent](../labs/02-cs-basics/01-standard-agents/lab-01-create-your-first-agent.md)                  | A Power Platform environment with Copilot Studio activated and the HR agent the following labs extend                                                                                                                                                                      |
 | 1   | 10:30 to 10:45 | 15m    | Break                                                                                                                                     |                                                                                                                                                                                                                                                                            |

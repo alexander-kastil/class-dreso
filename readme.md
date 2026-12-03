@@ -30,7 +30,7 @@ You then publish and maintain what you build: environments and solutions, Micros
 
 | Module | Topics |
 | --- | --- |
-| [Module 1:Introduction to Copilot Cowork & Copilot Studio](demos/01-intro/readme.md) | 6 |
+| [Module 1:Introduction to Copilot Cowork & Copilot Studio](demos/01-intro/readme.md) | 3 |
 | [Module 3: Copilot Studio Basics](demos/02-cs-basics/readme.md) | 6 |
 | [Module 4: Extending Copilot Studio Agents with Tools](demos/03-cs-tools/readme.md) | 7 |
 | [Module 5: Advanced Copilot Studio Agents](demos/04-cs-advanced/readme.md) | 5 |

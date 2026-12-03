@@ -40,7 +40,7 @@ Everything an agent can do beyond writing text comes from its harness:
 
 ![The model sits inside the harness, which equips and directs it: context, tools, skills, memory, a sandbox for code and files, and the orchestration loop surround the model, guardrails apply on every step, a request comes in and an answer or action goes out.](../pptx/images/02-02-what-a-harness-is.svg)
 
-The model is the same in every product; the harness is what you choose. Coding agents such as GitHub Copilot and Claude Code are harnesses around a model, and Copilot Studio's Microsoft Copilot harness shares technology with GitHub Copilot. Each Copilot Studio harness equips the model with a different set of these capabilities, which is why [Agent Harnesses: Choose the Runtime](../03-agent-harnesses/readme.md) treats the harness as the first decision you make.
+The model is the same in every product; the harness is what you choose. Coding agents such as GitHub Copilot and Claude Code are harnesses around a model, and Copilot Studio's Microsoft Copilot harness shares technology with GitHub Copilot. Each Copilot Studio harness equips the model with a different set of these capabilities, which is why Agent Harnesses: Choose the Runtime treats the harness as the first decision you make.
 
 ---
 
@@ -48,7 +48,7 @@ The model is the same in every product; the harness is what you choose. Coding a
 
 Three parts shape how an agent behaves, and you write only one of them. The agent is your design: its purpose, instructions, knowledge, tools and the limits it must respect. The model generates language and makes the decision for one call, and models differ in speed, cost and how deeply they reason. The harness is the runtime around the model: it decides when to call the model, what to send with the call, how to read the reply and what happens next.
 
-Because the harness owns that sequence, two agents with the same model and the same instructions can behave differently on different harnesses. Copilot Studio offers four harnesses, and [Agent Harnesses: Choose the Runtime](../03-agent-harnesses/readme.md) shows how to pick one before you build.
+Because the harness owns that sequence, two agents with the same model and the same instructions can behave differently on different harnesses. Copilot Studio offers four harnesses, and Agent Harnesses: Choose the Runtime shows how to pick one before you build.
 
 ![Three layers: the agent you design (instructions, knowledge and tools, plus skills and memory on the Microsoft Copilot harness), the harness that decides when to call the model, what to send, how to read the reply and which step runs next, and the model that reasons and writes. A request enters the harness and an answer or action leaves it, and the same model behind a different harness makes a different agent.](../pptx/images/02-06-agent-model-harness.svg)
 
@@ -110,7 +110,7 @@ Microsoft groups what Work IQ offers agents into four parts:
 
 ![Your work data (mail, meetings, Teams chats, files, people and business data) flows into Work IQ, whose context, tools, chat and workspaces run as the signed-in user, and Work IQ grounds Copilot Chat and the Office apps, Copilot Cowork and Copilot Studio agents.](../pptx/images/02-05-work-iq.svg)
 
-Every request runs as the signed-in user, so an agent sees only what that person may see, and every tool call is logged. You meet Work IQ throughout this course: Copilot Chat and the Office apps use it built in, Cowork reaches your Microsoft 365 data through it, and Copilot Studio adds it by default to every new agent on the Microsoft Copilot harness. Inside Microsoft 365 Copilot experiences it comes with the Copilot license, while custom and third-party agents and users without that license pay per use in Copilot Credits, as [Prepare the Tenant: Licenses & Credits](../06-cost-license/readme.md) shows.
+Every request runs as the signed-in user, so an agent sees only what that person may see, and every tool call is logged. You meet Work IQ throughout this course: Copilot Chat and the Office apps use it built in, Cowork reaches your Microsoft 365 data through it, and Copilot Studio adds it by default to every new agent on the Microsoft Copilot harness. Inside Microsoft 365 Copilot experiences it comes with the Copilot license, while custom and third-party agents and users without that license pay per use in Copilot Credits, as Prepare the Tenant: Licenses & Credits shows.
 
 ---
 
@@ -134,8 +134,8 @@ Single-agent design starts in Copilot Studio Basics; multi-agent orchestration, 
 
 ## Where to Go Next
 
-1. [Agent Harnesses: Choose the Runtime](../03-agent-harnesses/readme.md): the four harnesses and how to pick one
-2. [Where to Build and What It Costs](../04-where-to-build/readme.md): the surface for each pattern and how it bills
+1. Agent Harnesses: Choose the Runtime: the four harnesses and how to pick one
+2. [Where to Build and What It Costs](../03-where-to-build/readme.md): the surface for each pattern and how it bills
 3. [Agents & Copilots for Microsoft 365](../01-agents-copilots/readme.md): revisit the vocabulary this topic builds on
 
 ---

@@ -10,12 +10,12 @@ The paths trade ease of building against control. Start with the lowest-effort p
 
 | Path | Build effort | Best when | In this course |
 |---|---|---|---|
-| Agent Builder and SharePoint agents | No code | A grounded Q&A assistant over your sites and files | [Copilot Chat & Productivity Agents](../05-chat-productivity/readme.md) |
+| Agent Builder and SharePoint agents | No code | A grounded Q&A assistant over your sites and files | Copilot Chat & Productivity Agents |
 | Cowork skills and plugins | No code | A knowledge worker hands off recurring work in Microsoft 365 | [Microsoft 365 Copilot Cowork](../../07-cowork/readme.md) |
 | Copilot Studio | Low code | A process agent with tools, triggers, channels, and governance | Most of the course, from [Copilot Studio Basics](../../02-cs-basics/readme.md) on |
 | Pro-code (Microsoft 365 Agents Toolkit, Agents SDK, Microsoft Foundry) | Code | Your own orchestrator, models, or hosting | Out of scope |
 
-Inside Copilot Studio, the harness you build on decides how an agent runs and how it bills; [Agent Harnesses: Choose the Runtime](../03-agent-harnesses/readme.md) compares the four harnesses and how to choose one.
+Inside Copilot Studio, the harness you build on decides how an agent runs and how it bills; Agent Harnesses: Choose the Runtime compares the four harnesses and how to choose one.
 
 Three building blocks serve every path. Copilot connectors bring external content into Microsoft 365, MCP servers bring tools, and a Microsoft 365 Copilot plugin packages agents, skills, connectors, and MCP server references into one installable unit that admins govern in the Microsoft 365 admin center.
 
@@ -68,7 +68,7 @@ The reasoning effort sits next to the model picker: **Light**, **Medium** (the d
 
 ## Where to Go Next
 
-1. [Copilot Chat & Productivity Agents](../05-chat-productivity/readme.md): the no-code end of the scale, ready to use
+1. Copilot Chat & Productivity Agents: the no-code end of the scale, ready to use
 2. [How Agents Work](../02-how-agents-work/readme.md): the parts you assemble on any path
 
 ---

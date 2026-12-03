@@ -1,6 +1,6 @@
 # Introduction to Developing AI Agents and Copilots for Microsoft 365
 
-Hands-on labs for [Module 1](../../demos/01-intro/readme.md). The essential labs follow [Copilot Chat & Productivity Agents](../../demos/01-intro/05-chat-productivity/readme.md): build an agent with Agent Builder, then build and share a SharePoint agent. The optional labs come after them: put Analyst and Researcher to work and use shared agents.
+Hands-on labs for [Module 1](../../demos/01-intro/readme.md). The essential labs follow Copilot Chat & Productivity Agents: build an agent with Agent Builder, then build and share a SharePoint agent. The optional labs come after them: put Analyst and Researcher to work and use shared agents.
 
 | Title | Minutes |
 |-------|---------|
