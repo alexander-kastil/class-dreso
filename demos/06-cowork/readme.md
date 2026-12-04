@@ -1,4 +1,4 @@
-# Module 2: Microsoft 365 Copilot Cowork
+# Microsoft 365 Copilot Cowork
 
 > **Generally available**: Cowork has been generally available since June 2026. Access comes from a Copilot Credits spending policy, not from Frontier enrollment. This module was last checked against Microsoft Learn on 2026-10-17.
 

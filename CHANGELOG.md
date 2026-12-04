@@ -10,6 +10,9 @@
 
 ### Changed
 
+- Module 5 Test and Evaluate Copilot Studio Agents removed; its topic Test and Evaluate Standard Agents is now topic 04 of Publishing & Maintaining Copilot Studio Agents (demos and labs)
+- Modules renumbered to 01-06: Publishing & Maintaining is Module 5 (05-cs-maintaining), Microsoft 365 Copilot Cowork is Module 6 (06-cowork)
+- Module 4 renamed Autonomous & Multi-Agent Copilot Studio Agents, folder 04-cs-autonomous-agentic
 - The labs are aligned with the demo topics: the MCP labs mirror the MCP demo subtopics, the Foundry and multi-agent labs follow their demos, and deep reasoning is marked optional.
 - Every lab opens with a Requirements & Setup line that links its setup doc.
 - The permissions table in `setup/permissions.md` covers labs 03 to 07. The Lab column reads `module-labno-title` as in the module readmes, column 2 lists only the roles and groups each lab needs, prefixed with the system (Power Platform, Entra ID, SharePoint), and the Granted by column is removed.
