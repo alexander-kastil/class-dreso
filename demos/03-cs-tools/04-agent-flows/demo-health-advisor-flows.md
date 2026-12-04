@@ -285,4 +285,4 @@ You rebuilt the Health Advisor as CS-Health Advisor with two agent flows behind 
 - fill a topic input from the conversation instead of a question
 - put a **Request for information** review in front of an action and answer the agent before the review ends
 
-CS-Health Advisor returns in [Generative Orchestration & Multi-Agent Routing](../../04-cs-advanced/03-multi-agent/readme.md), where CS-Business Travel Planner connects to it. Next, [Custom Connectors & REST APIs](../05-rest-api/readme.md) calls an API of your own from an agent.
+CS-Health Advisor returns in [Generative Orchestration & Multi-Agent Routing](../../04-cs-autonomous-agentic/03-multi-agent/readme.md), where CS-Business Travel Planner connects to it. Next, [Custom Connectors & REST APIs](../05-rest-api/readme.md) calls an API of your own from an agent.

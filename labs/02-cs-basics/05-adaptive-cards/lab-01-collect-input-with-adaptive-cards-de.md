@@ -1,5 +1,7 @@
 # Input mit Adaptive Cards erfassen
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 In diesem Lab erweitern Sie den HR Agent aus [Topics, Entities und Variables definieren](../03-topics/lab-01-build-topics-de.md) um ein Topic, das die Daten einer neuen Kandidatin oder eines neuen Kandidaten über eine Adaptive Card erfasst und mit einer Formula Card bestätigt.
 
 ## Den HR Agent einrichten

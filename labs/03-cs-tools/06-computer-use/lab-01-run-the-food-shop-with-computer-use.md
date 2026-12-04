@@ -1,5 +1,7 @@
 # Run a Food Shop Back Office with Computer Use
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 The kitchen of Passion for Food checks portions, restocks dishes and enters phone orders in the shop's web back office by hand, several times a day. In this lab you build a Copilot Studio agent that does that work itself: it reads the stock list, changes stock on the edit page of a dish and places an order through the shop's checkout, all by operating the web app on screen. You finish with one agent and three computer use tools that the orchestrator chains from a single chat request.
 
 What you practice here: turning a screen task into a computer use tool with inputs, fencing it to one site, and letting the orchestrator combine several screen tools.

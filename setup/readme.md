@@ -16,9 +16,11 @@ Tenant requirements and one-time admin setup for the class: Copilot Credits, spe
 | 8 | [Copilot Credits for Microsoft Copilot harness agents and Work IQ](08-tenant-credit-setup.md) | Power Platform billing plans for the agent environment, the Microsoft 365 spending policy, the Work IQ service principal and cost guardrails |
 | 9 | [Apps in Copilot Studio](09-copilot-studio-apps-setup.md) | The `No usage quota is available for your account` error, billing the maker's personal developer environment, and runtime coverage through Copilot Managed Runtime |
 | 10 | [Configure Copilot Credits for the Work IQ API](10-work-iq-credit-quota.md) | The `exhausted the AI credit quota for WorkIQ` error and how to raise the spending policy limit |
-| 11 | [Copilot Studio plugins for coding agents](../demos/06-cs-maintaining/05-agentic-building/readme.md#install) | The two Microsoft plugins for Claude Code, GitHub Copilot CLI and VS Code: `copilot-studio` for Standard agents and `mcs-assistant` for Microsoft Copilot harness agents, their two marketplaces, the Power Platform CLI prerequisite and switching plugins per module |
+| 11 | [Copilot Studio plugins for coding agents](../demos/05-cs-maintaining/05-agentic-building/readme.md#install) | The two Microsoft plugins for Claude Code, GitHub Copilot CLI and VS Code: `copilot-studio` for Standard agents and `mcs-assistant` for Microsoft Copilot harness agents, their two marketplaces, the Power Platform CLI prerequisite and switching plugins per module |
 | 12 | [Permissions beyond SharePoint site membership](permissions.md) | The labs that need more than membership of the class SharePoint site, what each one needs and which admin role grants it |
 | 13 | [Hosted apps for the REST API and MCP labs](connectors.md) | The two hosted apps the REST API tool and the MCP tool call, their addresses and what the agent uses from them |
+| 14 | [Foundry IQ Knowledge Base for the Microsoft IQ Lab](foundry-iq-knowledge-base.md) | The class knowledge base `aurora-sourcing-kb` on an Azure AI Search service, read access for the class accounts through **Search Index Data Reader**, and its hourly cost |
+| 15 | [Foundry Project for the Foundry Agent Labs](foundry-project.md) | The shared Foundry project with a `gpt-5-mini` deployment and the **Foundry User** role for the class accounts, for the two optional Foundry labs |
 
 ## Booking terms: monthly or annual
 

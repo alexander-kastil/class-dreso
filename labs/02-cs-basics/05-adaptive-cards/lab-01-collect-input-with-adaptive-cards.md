@@ -1,5 +1,7 @@
 # Collect Input with Adaptive Cards
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 In this lab, you extend the HR agent from [Define Topics, Entities, and Variables](../03-topics/lab-01-build-topics.md) with a topic that collects a new candidate's data through an Adaptive Card and confirms it with a formula card.
 
 ## Set up the HR Agent

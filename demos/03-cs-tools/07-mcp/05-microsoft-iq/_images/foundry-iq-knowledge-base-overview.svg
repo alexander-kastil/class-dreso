@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Two Aurora Provisions documents in a Blob container become the Foundry IQ knowledge base aurora-sourcing-kb, which the Copilot Studio agent Sourcing Desk reaches as its one Foundry IQ tool next to Work IQ</title>
+  <desc id="d">Left, Exercise 1: an Azure Blob Storage container named aurora-sourcing holds sourcing-policy.docx, the sourcing policy SP-14, and supplier-incidents.docx, the supplier incident log. Middle, Exercise 2: in the Foundry portal, the Foundry IQ knowledge base aurora-sourcing-kb indexes the container through one knowledge source of the type Azure Blob Storage, carries retrieval instructions and runs on an Azure AI Search service with agentic retrieval. Right, Exercise 3: Sourcing Desk, a Microsoft Copilot harness agent in Copilot Studio, connects to the knowledge base with an API key as its Foundry IQ tool, which Exercise 4 names Aurora sourcing policy and incidents; the Work IQ tool is there by default and reads the user's files and mail. Bottom left, Exercise 5: the question "Which suppliers are ineligible because of an open incident, and under which rule? Is any open incident not disqualifying?" returns Harbor Leaf Trading, INC-2214, critical and open, ineligible under R3; Lowfield Commodity Group, INC-2231, major and open, ineligible under R3; and Kestrel Highland Tea, INC-2247, minor, not disqualifying; the trace shows the Foundry IQ retrieval step with items from both documents. Bottom right, Exercise 6: "What is Meridian Tea Co.'s on-time delivery rate?" is not in the knowledge base; R2 only sets the threshold of 95.0 percent, and the figures live in the scorecard, reached with a tool or through Fabric IQ. A dot carries the documents into the knowledge base, then the agent's retrieval into the knowledge base, and the answers light up.</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+      .csc { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; text-anchor: middle; }
+      .hc { font-size: 34px; font-weight: 700; text-anchor: middle; }
+      .m { font-size: 28px; }
+      .mc { font-size: 28px; text-anchor: middle; }
+      .sc { font-size: 28px; fill: #57606a; text-anchor: middle; }
+      .tag { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .ts { font-size: 28px; font-weight: 600; }
+      .tsc { font-size: 28px; font-weight: 600; text-anchor: middle; }
+      .xs { font-size: 26px; fill: #57606a; }
+      .xsc { font-size: 26px; fill: #57606a; text-anchor: middle; }
+      .lbl { font-size: 26px; font-weight: 700; fill: #57606a; text-anchor: middle; }
+    </style>
+    <marker id="ah" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L16,8 L0,16 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="40" width="540" height="520" rx="24" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="87">Ex 1</text>
+  <text class="ts" x="162" y="89">Azure Blob Storage</text>
+  <text class="sc" x="310" y="156">container</text>
+  <text class="csc" x="310" y="198">aurora-sourcing</text>
+  <rect x="64" y="226" width="492" height="146" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="310" y="284">sourcing-policy.docx</text>
+  <text class="xsc" x="310" y="328">sourcing policy SP-14</text>
+  <rect x="64" y="390" width="492" height="146" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="310" y="448">supplier-incidents.docx</text>
+  <text class="xsc" x="310" y="492">supplier incident log</text>
+
+  <polyline points="580,300 700,300" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <text class="lbl" x="640" y="282">indexed</text>
+  <polyline points="1340,300 1220,300" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <text class="lbl" x="1280" y="282">retrieve</text>
+
+  <rect x="700" y="40" width="520" height="520" rx="24" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="724" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="763" y="87">Ex 2</text>
+  <text class="ts" x="822" y="89">Foundry portal</text>
+  <text class="sc" x="960" y="156">Foundry IQ knowledge base</text>
+  <text class="csc" x="960" y="198">aurora-sourcing-kb</text>
+  <rect x="724" y="226" width="472" height="120" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="960" y="274">knowledge source</text>
+  <text class="xsc" x="960" y="316">Azure Blob Storage</text>
+  <rect x="724" y="362" width="472" height="80" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="960" y="412">retrieval instructions</text>
+  <rect x="724" y="458" width="472" height="82" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="960" y="494">Azure AI Search service</text>
+  <text class="xsc" x="960" y="528">agentic retrieval</text>
+
+  <rect x="1340" y="40" width="540" height="520" rx="24" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1364" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1403" y="87">Ex 3</text>
+  <text class="ts" x="1462" y="89">Copilot Studio</text>
+  <text class="hc" x="1610" y="160">Sourcing Desk</text>
+  <text class="sc" x="1610" y="204">Microsoft Copilot harness agent</text>
+  <rect x="1364" y="232" width="492" height="194" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-width="3"/>
+  <rect x="1384" y="250" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1423" y="277">Ex 4</text>
+  <text class="ts" x="1478" y="279">Foundry IQ tool</text>
+  <text class="mc" x="1610" y="330">Aurora sourcing policy</text>
+  <text class="mc" x="1610" y="366">and incidents</text>
+  <text class="xsc" x="1610" y="406">API key connection</text>
+  <rect x="1364" y="440" width="492" height="100" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="1610" y="482">Work IQ tool, there by default</text>
+  <text class="xsc" x="1610" y="520">the user's files and mail</text>
+
+  <rect x="40" y="600" width="1220" height="440" rx="20" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="620" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="647">Ex 5</text>
+  <text class="ts" x="162" y="649">Preview chat, a question that needs both documents</text>
+  <rect x="64" y="674" width="1172" height="96" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="88" y="712">Which suppliers are ineligible because of an open incident,</text>
+  <text class="m" x="88" y="748">and under which rule? Is any open incident not disqualifying?</text>
+
+  <rect x="64" y="786" width="384" height="204" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="256" y="830">Harbor Leaf Trading</text>
+  <text class="csc" x="256" y="870">INC-2214</text>
+  <text class="xsc" x="256" y="906">critical, open</text>
+  <rect x="96" y="926" width="320" height="46" rx="23" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="256" y="959">ineligible, R3</text>
+  <rect x="458" y="786" width="384" height="204" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="650" y="830">Lowfield Commodity Group</text>
+  <text class="csc" x="650" y="870">INC-2231</text>
+  <text class="xsc" x="650" y="906">major, open</text>
+  <rect x="490" y="926" width="320" height="46" rx="23" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="650" y="959">ineligible, R3</text>
+  <rect x="852" y="786" width="384" height="204" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="1044" y="830">Kestrel Highland Tea</text>
+  <text class="csc" x="1044" y="870">INC-2247</text>
+  <text class="xsc" x="1044" y="906">minor, open</text>
+  <rect x="884" y="926" width="320" height="46" rx="23" fill="#e9f7ef" stroke="#1a7f37" stroke-width="2"/>
+  <text class="tsc" x="1044" y="959">not disqualifying</text>
+  <text class="xs" x="64" y="1022">trace: Foundry IQ retrieval step, items from both documents</text>
+
+  <rect x="1300" y="600" width="580" height="440" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1324" y="620" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1363" y="647">Ex 6</text>
+  <text class="ts" x="1422" y="649">Outside the knowledge base</text>
+  <rect x="1324" y="674" width="532" height="96" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="1348" y="712">What is Meridian Tea Co.'s</text>
+  <text class="m" x="1348" y="748">on-time delivery rate?</text>
+  <rect x="1324" y="786" width="532" height="130" rx="14" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="1348" y="826">not in the knowledge base;</text>
+  <text class="xs" x="1348" y="862">R2 only sets the threshold</text>
+  <text class="xs" x="1348" y="896">of 95.0 percent</text>
+  <rect x="1324" y="930" width="532" height="92" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2" stroke-dasharray="10 8"/>
+  <text class="xs" x="1348" y="966">figures live in the scorecard,</text>
+  <text class="xs" x="1348" y="1002">reached by a tool or Fabric IQ</text>
+
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M580,300 L700,300" calcMode="linear" keyTimes="0;0.03;0.1;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.03;0.033;0.1;0.103;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="700" y="40" width="520" height="520" rx="24" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.1;0.11;0.2;0.21;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <rect x="1364" y="232" width="492" height="194" rx="16" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.24;0.25;0.32;0.33;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M1340,300 L1220,300" calcMode="linear" keyTimes="0;0.33;0.4;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.33;0.333;0.4;0.403;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="700" y="40" width="520" height="520" rx="24" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.4;0.41;0.48;0.49;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <rect x="56" y="778" width="1188" height="220" rx="18" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.5;0.51;0.68;0.69;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <rect x="1324" y="786" width="532" height="130" rx="14" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.71;0.72;0.86;0.87;1" values="0;0;1;1;0;0"/>
+  </rect>
+</svg>

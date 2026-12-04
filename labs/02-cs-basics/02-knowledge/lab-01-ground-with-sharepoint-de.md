@@ -1,5 +1,7 @@
 # Den HR Agent mit SharePoint Knowledge erden
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
+
 In diesem Lab erweitern Sie den HR Agent aus [Ihren ersten Copilot Studio Agent erstellen](../01-standard-agents/lab-01-create-your-first-agent-de.md) um eine SharePoint Knowledge Base. Der Agent antwortet danach aus Ihren HR-Dokumenten und aus öffentlichen Webinhalten.
 
 ![Der HR Agent, den Sie bauen: Dieses Lab ergänzt seine Instructions, Knowledge aus der Microsoft Careers Site und den SharePoint HR Documents sowie den Teams Channel; Lab 03 ergänzt Topics und Generative Orchestration.](../../../demos/02-cs-basics/pptx/images/01-01-agent-parts.svg)

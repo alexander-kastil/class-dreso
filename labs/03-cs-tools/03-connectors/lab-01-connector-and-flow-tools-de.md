@@ -1,5 +1,7 @@
 # Tools mit Power Platform Connectors definieren
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
+
 In diesem Lab lernen Sie, wie Sie Tools in Microsoft Copilot Studio erstellen. Tools sind ein weiterer zentraler Baustein eines Agents. Mit Tools erweitern Sie die Fähigkeiten Ihres Agents um externe Power Platform Connectors (native oder custom), externe REST APIs, Power Automate Flows, MCP (Model Context Protocol) Server usw.
 
 

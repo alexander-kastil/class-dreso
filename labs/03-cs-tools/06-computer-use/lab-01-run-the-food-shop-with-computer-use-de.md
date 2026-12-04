@@ -1,5 +1,7 @@
 # Das Back Office eines Food Shops mit Computer Use betreiben
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 Die Küche von Passion for Food prüft Portionen, füllt Gerichte nach und erfasst telefonische Bestellungen mehrmals täglich von Hand im Web Back Office des Shops. In diesem Lab bauen Sie einen Copilot Studio Agent, der diese Arbeit selbst erledigt: Er liest die Bestandsliste, ändert den Bestand auf der Bearbeitungsseite eines Gerichts und gibt über den Checkout des Shops eine Bestellung auf, indem er die Web App am Bildschirm bedient. Am Ende haben Sie einen Agent und drei Computer Use Tools, die der Orchestrator aus einer einzigen Anfrage im Chat verkettet.
 
 Was Sie hier üben: eine Aufgabe am Bildschirm in ein Computer Use Tool mit Inputs verwandeln, das Tool auf eine einzige Site beschränken und den Orchestrator mehrere Bildschirm-Tools kombinieren lassen.

@@ -7,8 +7,8 @@ layout: diagram-full
 media-source: existing
 media-file: demos/03-cs-tools/pptx/images/07-11-microsoft-iq-crop.png
 order: 29
-source: demos/03-cs-tools/07-mcp/readme.md
-crop-of: demos/03-cs-tools/07-mcp/_images/work-iq-tool-overview.svg
+source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
+crop-of: demos/03-cs-tools/07-mcp/05-microsoft-iq/_images/work-iq-tool-overview.svg
 ---
 
 # Microsoft IQ: Foundry, Fabric and Web

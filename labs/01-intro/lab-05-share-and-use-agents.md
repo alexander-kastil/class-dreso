@@ -1,5 +1,7 @@
 # Lab 05: Share and Use SharePoint Agents
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md)
+
 In this lab you share an agent with other users, share it in a Microsoft Teams chat, and then use agents in SharePoint and Microsoft Copilot Chat. You also learn how to pin agents, refer to specific files in a chat, and manage your chat history.
 
 Sharing an agent extends its benefits to a broader audience in your organization. Your colleagues can then use the agent's capabilities to improve their own work processes. Sharing also keeps the knowledge built into the agent available to the right people at the right time.

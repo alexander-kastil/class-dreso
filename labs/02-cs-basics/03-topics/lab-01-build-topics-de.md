@@ -1,5 +1,7 @@
 # Topics, Entities und Variables definieren
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 In diesem Lab lernen Sie, eigene Topics in Microsoft Copilot Studio zu erstellen. Topics sind zentrale Bausteine eines Agents. Mit Topics bieten Sie Ihren End Usern eine Conversational Experience, als Single-Turn oder als Multi-Turn Unterhaltung. Topics legen über klar abgegrenzte Interaktionspfade fest, wie sich die Unterhaltung zwischen User und Agent entwickeln kann.
 
 Topics erstellen Sie mit einem grafischen Designer oder indem Sie den Intent in natürlicher Sprache beschreiben. Ein fertiges Topic können Sie außerdem in einem Low-Level Code Editor bearbeiten, wenn Sie Details feinjustieren müssen.

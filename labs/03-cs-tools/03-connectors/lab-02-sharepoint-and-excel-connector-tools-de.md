@@ -1,5 +1,7 @@
 # Dem HR Agent live SharePoint- und Excel-Daten mit Connector Tools geben
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
+
 Ihr Product-Support-Team hält sein Material an zwei Orten: Datasheets, Handbücher und Troubleshooting-Guides liegen in einer SharePoint Document Library, und die aktuellen Lager- und Garantiezahlen stehen in einer Excel-Arbeitsmappe daneben. Eine Knowledge Source liest diese Dateien, kann einem User aber nicht sagen, was gerade im Ordner liegt oder wie hoch der Lagerbestand heute ist. Connector Tools können das, weil sie die SharePoint und Excel APIs während der Konversation aufrufen und das Ergebnis an den Orchestrator zurückgeben.
 
 ![Die drei Teile eines Agents zur Laufzeit: Der Agent liest seine Instructions, holt Grounding aus Knowledge, wenn er Fakten braucht, und ruft Tools auf, wenn er Live-Daten braucht oder handeln muss; am Ende steht eine fundierte Antwort oder eine Aktion.](../../../demos/01-intro/pptx/images/02-02-three-parts.svg)

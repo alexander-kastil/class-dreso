@@ -1,5 +1,7 @@
 # Prompts aus einem Copilot Studio Agent aufrufen
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 ## Voraussetzungen
 
 Die Labs sind so gebaut, dass Sie sie allein mit einer Testversion von Microsoft Copilot Studio absolvieren. Die meisten Labs starten Sie, ohne das vorige Modul abgeschlossen zu haben, einige Übungen verweisen aber auf frühere Labs. Um alle Features und Funktionen des Produkts zu erleben, erfüllen Sie am besten alle folgenden Voraussetzungen, bevor Sie mit diesem Lab beginnen.

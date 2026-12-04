@@ -1,5 +1,7 @@
 # Ihren ersten Copilot Studio Agent erstellen
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 In diesem Lab aktivieren Sie Microsoft Copilot Studio in der für Sie vorbereiteten Power Platform Environment und erstellen den HR Agent, den die folgenden Labs erweitern.
 Copilot Studio ist Teil des Microsoft Power Platform Angebots und benötigt eine eigene Lizenz, wie im [Microsoft Power Platform Licensing Guide](https://go.microsoft.com/fwlink/?linkid=2085130) beschrieben.
 

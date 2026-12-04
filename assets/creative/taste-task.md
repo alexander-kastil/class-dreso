@@ -6,5 +6,15 @@
 
 - Nothing is added beside the order: no column, item or topic the owner did not ask for.
   Source: "nobody asked for a granted by col"
+- A change leaves everything the order does not name where it was.
+  Source: "who the fuck toled you to move the pager??? Fucking asshole!!!"
 - Written-down rules teach the test for a new case instead of hard-coding examples.
   Source: "you think hard coding 5 examples leads to better quality on future new topics? really?"
+- A question from the owner about a blocker means go on: the work continues instead of waiting on the owner again.
+  Source: "wtf ... go on"
+- An open item closes as soon as the work it names works; no leftover TODO stays behind.
+  Source: "what todo? is the lab working and adjusted then close the todo"
+- A reply does not mention what was already removed from the work.
+  Source: "did we remove the board tool related stuff from the lab? then why are you still mention it"
+- A mismatch the owner asks about gets fixed, not reported.
+  Source: "i dont want repots - fix it"

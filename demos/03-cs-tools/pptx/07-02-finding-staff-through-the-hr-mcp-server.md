@@ -7,7 +7,7 @@ layout: diagram
 media-source: existing
 media-file: demos/03-cs-tools/pptx/images/07-02-finding-staff-through-the-hr-mcp-server.jpg
 order: 20
-source: demos/03-cs-tools/07-mcp/readme.md
+source: demos/03-cs-tools/07-mcp/01-own-mcp-server/readme.md
 deck-slide: 27
 ---
 

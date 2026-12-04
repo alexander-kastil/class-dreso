@@ -122,4 +122,4 @@ You published the help desk agent and reached employees in Teams, Microsoft Copi
 - deploy an agent to a SharePoint site
 - share an agent with teammates and know when an admin approval is needed
 
-The labs continue with the HR agent; advanced channels follow in [Using Advanced Channels: WhatsApp, Web & Direct Line](../../06-cs-maintaining/04-advanced-channels/readme.md).
+The labs continue with the HR agent.

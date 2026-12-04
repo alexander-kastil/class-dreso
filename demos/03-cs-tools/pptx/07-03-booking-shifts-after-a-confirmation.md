@@ -7,7 +7,7 @@ layout: content
 media-source: existing
 media-file: demos/03-cs-tools/pptx/images/07-03-booking-shifts-after-a-confirmation.jpg
 order: 21
-source: demos/03-cs-tools/07-mcp/readme.md
+source: demos/03-cs-tools/07-mcp/01-own-mcp-server/readme.md
 deck-slide: 28
 ---
 

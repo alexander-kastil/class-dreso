@@ -1,5 +1,7 @@
 # Lab 02: Build and Share a SharePoint Agent
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md) · [SharePoint site](../../setup/04-sharepoint-site.md)
+
 In this lab, you create a Custom SharePoint agent to work with documents stored in SharePoint Online. The agent helps employees of a hypothetical company get information, policies, and rules from the HR department. Its knowledge base is a set of documents stored in a SharePoint Online document library.
 
 ## Understand Custom SharePoint agents

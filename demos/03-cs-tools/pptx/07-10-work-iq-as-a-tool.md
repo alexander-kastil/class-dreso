@@ -5,9 +5,9 @@ title: "Work IQ as a tool"
 subtitle: "The user's work context, scoped by workload"
 layout: diagram
 media-source: existing
-media-file: demos/03-cs-tools/07-mcp/_images/work-iq-tool-overview.svg
+media-file: demos/03-cs-tools/07-mcp/05-microsoft-iq/_images/work-iq-tool-overview.svg
 order: 28
-source: demos/03-cs-tools/07-mcp/readme.md
+source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
 ---
 
 # Work IQ as a tool

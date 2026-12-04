@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Grey Logistics Help Hub sends a PTO question to the connected HR Agent outside it, a Wi-Fi question to its child agent inside it, and answers a train question itself from web search</title>
+  <desc id="d">Three test questions enter the parent agent Grey Logistics Help Hub, which checks each question. How many PTO days do I get goes out of the parent to the connected agent HR Agent, a separate published agent with its own HR documents, HR MCP server and start date flow, and the answer comes back to the parent. What's our Wi-Fi guest password policy goes to the child agent Grey Logistics IT Basics, which lives inside the parent and hands control back. How long does the train from Vienna to Munich take is answered by the parent itself from web search.</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="20" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <text x="80" y="152" font-size="28" font-weight="600" fill="#57606a">Ask first</text>
+  <rect x="80" y="170" width="540" height="150" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text x="350" y="234" text-anchor="middle" font-size="30" fill="#24292f">“How many PTO days</text>
+  <text x="350" y="276" text-anchor="middle" font-size="30" fill="#24292f">do I get?”</text>
+
+  <text x="80" y="442" font-size="28" font-weight="600" fill="#57606a">Then ask</text>
+  <rect x="80" y="460" width="540" height="150" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text x="350" y="524" text-anchor="middle" font-size="30" fill="#24292f">“What’s our Wi-Fi guest</text>
+  <text x="350" y="566" text-anchor="middle" font-size="30" fill="#24292f">password policy?”</text>
+
+  <text x="80" y="732" font-size="28" font-weight="600" fill="#57606a">Finally ask</text>
+  <rect x="80" y="750" width="540" height="150" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text x="350" y="814" text-anchor="middle" font-size="30" fill="#24292f">“How long does the train</text>
+  <text x="350" y="856" text-anchor="middle" font-size="30" fill="#24292f">from Vienna to Munich take?”</text>
+
+  <rect x="680" y="50" width="720" height="1000" rx="24" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text x="720" y="108" font-size="36" font-weight="700" fill="#24292f">Grey Logistics Help Hub</text>
+  <text x="720" y="148" font-size="28" fill="#57606a">parent agent, generative orchestration</text>
+
+  <rect x="720" y="440" width="240" height="200" rx="18" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text x="840" y="530" text-anchor="middle" font-size="30" font-weight="600" fill="#24292f">checks each</text>
+  <text x="840" y="572" text-anchor="middle" font-size="30" font-weight="600" fill="#24292f">question</text>
+
+  <rect x="1020" y="190" width="350" height="270" rx="18" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text x="1195" y="248" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">Grey Logistics</text>
+  <text x="1195" y="288" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">IT Basics</text>
+  <text x="1195" y="332" text-anchor="middle" font-size="28" fill="#57606a">child agent</text>
+  <text x="1195" y="376" text-anchor="middle" font-size="28" fill="#24292f">inside the parent</text>
+  <text x="1195" y="418" text-anchor="middle" font-size="28" fill="#24292f">hands control back</text>
+
+  <rect x="1020" y="540" width="350" height="320" rx="18" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text x="1195" y="626" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">Parent answers</text>
+  <text x="1195" y="666" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">itself</text>
+  <text x="1195" y="730" text-anchor="middle" font-size="28" fill="#24292f">from web search,</text>
+  <text x="1195" y="772" text-anchor="middle" font-size="28" fill="#24292f">no agent call</text>
+
+  <rect x="1520" y="300" width="360" height="480" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text x="1700" y="370" text-anchor="middle" font-size="32" font-weight="700" fill="#24292f">HR Agent</text>
+  <text x="1700" y="414" text-anchor="middle" font-size="28" fill="#57606a">connected agent</text>
+  <text x="1700" y="478" text-anchor="middle" font-size="28" fill="#24292f">a separate</text>
+  <text x="1700" y="516" text-anchor="middle" font-size="28" fill="#24292f">published agent</text>
+  <line x1="1560" y1="548" x2="1840" y2="548" stroke="#d0d7de" stroke-width="2"/>
+  <text x="1700" y="600" text-anchor="middle" font-size="28" fill="#24292f">own HR documents</text>
+  <text x="1700" y="642" text-anchor="middle" font-size="28" fill="#24292f">HR MCP server</text>
+  <text x="1700" y="684" text-anchor="middle" font-size="28" fill="#24292f">start date flow</text>
+
+  <text x="860" y="316" font-size="28" fill="#57606a">IT question</text>
+  <text x="1160" y="926" text-anchor="middle" font-size="28" fill="#57606a">answer comes back</text>
+  <text x="1160" y="1022" text-anchor="middle" font-size="28" fill="#57606a">HR question</text>
+
+  <g stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#ah)">
+    <line x1="622" y1="245" x2="716" y2="480"/>
+    <line x1="622" y1="535" x2="716" y2="540"/>
+    <line x1="622" y1="825" x2="716" y2="600"/>
+    <polyline points="840,438 840,340 1016,340"/>
+    <polyline points="962,600 1016,600"/>
+    <polyline points="840,642 840,985 1740,985 1740,784"/>
+    <polyline points="1660,782 1660,940 900,940 900,646"/>
+  </g>
+
+  <g fill="none" stroke="#e0a534" stroke-width="6">
+    <rect x="712" y="432" width="256" height="216" rx="24" opacity="0">
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0;1;0;1;0" keyTimes="0;0.06;0.1;0.43;0.47;0.7;0.74" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1512" y="292" width="376" height="496" rx="24" opacity="0">
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.2;0.27" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="182" width="366" height="286" rx="24" opacity="0">
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.53;0.59" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1012" y="532" width="366" height="336" rx="24" opacity="0">
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.78;0.96" dur="12s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g fill="#e0a534" stroke="#ffffff" stroke-width="3">
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M622,245 L716,480" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.01;0.06;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.01;0.06" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M840,642 L840,985 L1740,985 L1740,784" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.1;0.2;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.1;0.2" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M1660,782 L1660,940 L900,940 L900,646" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.27;0.37;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.27;0.37" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M622,535 L716,540" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.38;0.43;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.38;0.43" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M840,438 L840,340 L1016,340" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.47;0.53;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.47;0.53" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M1016,340 L840,340 L840,438" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.59;0.65;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.59;0.65" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M622,825 L716,600" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.65;0.7;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.65;0.7" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="14" cx="0" cy="0" opacity="0">
+      <animateMotion path="M962,600 L1016,600" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.74;0.78;1" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;0.74;0.78" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # Lab 04: Examine the Researcher Agent
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md)
+
 In this lab you examine the prebuilt Researcher agent in Microsoft Copilot Chat. You learn what Researcher does, try sample prompts that gather and summarize information, and review its limitations.
 
 Microsoft's prebuilt Researcher agent helps you find and synthesize information for work without doing every search manually. Whether you're preparing a presentation, writing a report, or getting up to speed on a new topic, Researcher helps you gather relevant information and turn it into a structured summary.

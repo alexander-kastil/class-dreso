@@ -1,5 +1,7 @@
 # Give the HR Agent Live SharePoint and Excel Data with Connector Tools
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
+
 Your product support team keeps its material in two places: the datasheets, manuals, and troubleshooting guides sit in a SharePoint document library, and the current stock and warranty figures live in an Excel workbook next to them. A knowledge source can read those files, but it cannot tell a user what is in the folder right now or what today's stock number is. Connector tools can, because they call the SharePoint and Excel APIs at conversation time and hand the result back to the orchestrator.
 
 ![The three parts of an agent at run time: the agent reads its instructions, retrieves grounding from knowledge when it needs facts, and calls tools when it needs live data or has to act, ending in a grounded answer or an action.](../../../demos/01-intro/pptx/images/02-02-three-parts.svg)

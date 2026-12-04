@@ -1,5 +1,7 @@
 # Ein Startdatum mit einem Agent Flow berechnen
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 Fragen Sie ein Language Model nach dem Datum in sechs Wochen, bekommen Sie womöglich jedes Mal eine andere Antwort, weil das Model Kalenderrechnungen schätzt. Eine HR-Antwort zum frühesten Startdatum einer Kandidatin muss jedes Mal gleich ausfallen. In diesem Lab verlagern Sie diese Berechnung in einen Agent Flow, also eine feste Abfolge von Schritten, und lassen den HR Agent ihn als Tool aufrufen.
 
 Dauer: etwa 15 Minuten.

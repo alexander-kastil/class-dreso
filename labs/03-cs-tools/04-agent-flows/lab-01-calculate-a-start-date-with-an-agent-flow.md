@@ -1,5 +1,7 @@
 # Calculate a Start Date with an Agent Flow
 
+**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [Permissions](../../../setup/permissions.md)
+
 Ask a language model for the date six weeks from today and you may get a different answer each time, because the model guesses at calendar arithmetic. An HR answer about a candidate's earliest start date has to be the same every time. In this lab you move that calculation into an agent flow, a fixed sequence of steps, and let the HR agent call it as a tool.
 
 Duration: about 15 minutes.

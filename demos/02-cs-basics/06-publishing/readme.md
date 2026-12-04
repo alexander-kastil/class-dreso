@@ -2,7 +2,7 @@
 
 An agent that only answers in the test panel helps nobody. Publishing makes your latest draft the live version, and channels decide where people meet it: in a Teams chat, in Microsoft 365 Copilot, on a SharePoint site, or on a web page. For most internal agents the first channel is Microsoft 365 and Microsoft Teams, because employees already work there and sign in with their Microsoft accounts.
 
-This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Advanced channels such as WhatsApp, mobile apps and Direct Line belong to [Using Advanced Channels: WhatsApp, Web & Direct Line](../../06-cs-maintaining/04-advanced-channels/readme.md), and moving agents between environments to [Application Lifecycle Management & Source Control](../../06-cs-maintaining/03-alm-source-control/readme.md).
+This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Moving agents between environments belongs to [Application Lifecycle Management & Source Control](../../05-cs-maintaining/03-alm-source-control/readme.md).
 
 ![Publish registers the agent in the environment; adding the Teams + Microsoft 365 channel and copying the link from the availability options brings it into a chat in Microsoft Teams.](../pptx/images/06-01-publish-to-teams.svg)
 
@@ -22,7 +22,7 @@ New agents use **Authenticate with Microsoft**, which signs users in with Micros
 | **Authenticate manually** | Users who sign in through the identity provider you configure | Other channels while keeping sign-in, plus the demo website | Setup of the identity provider |
 | **No authentication** | Anyone with the link | The demo website and the default web chat embed code | Tools can't use user credentials |
 
-![The authentication model is chosen at publish time, with Authenticate with Microsoft (Entra ID) as the default. Teams and Microsoft 365 Copilot and SharePoint are the Microsoft channels; WhatsApp, a custom website, the demo website and the Direct Line API are advanced channels.](../../06-cs-maintaining/pptx/images/02-01-publish-channels.svg)
+![The authentication model is chosen at publish time, with Authenticate with Microsoft (Entra ID) as the default. Teams and Microsoft 365 Copilot and SharePoint are the Microsoft channels; WhatsApp, a custom website, the demo website and the Direct Line API are advanced channels.](../../05-cs-maintaining/pptx/images/02-01-publish-channels.svg)
 
 ## The Microsoft 365 and Microsoft Teams channel
 
