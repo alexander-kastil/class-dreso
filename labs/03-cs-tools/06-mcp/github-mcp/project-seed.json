@@ -1,0 +1,154 @@
+{
+  "owner": "alexander-kastil",
+  "repo": {
+    "name": "class-dreso",
+    "description": "Sample repository for planning and tracking a small software project with GitHub Issues and Projects",
+    "visibility": "private"
+  },
+  "collaborators": [],
+  "labels": [
+    { "name": "epic", "color": "3e4b9e", "description": "Groups related issues" },
+    { "name": "feature", "color": "a2eeef", "description": "New functionality" },
+    { "name": "bug", "color": "d73a4a", "description": "Something is not working" },
+    { "name": "documentation", "color": "0075ca", "description": "Docs and guides" },
+    { "name": "devops", "color": "5319e7", "description": "Build, CI and deployment" },
+    { "name": "frontend", "color": "fbca04", "description": "User interface" },
+    { "name": "backend", "color": "0e8a16", "description": "API and data" }
+  ],
+  "milestones": [
+    { "title": "Sprint 1", "due_on": "2027-01-15", "description": "Sign-in, room search, CI" },
+    { "title": "Sprint 2", "due_on": "2027-01-29", "description": "Booking and room list" },
+    { "title": "Sprint 3", "due_on": "2027-02-12", "description": "Notifications and calendar" }
+  ],
+  "project": {
+    "title": "Room Booking App",
+    "fields": [
+      { "name": "Priority", "type": "SINGLE_SELECT", "options": ["P0", "P1", "P2"] },
+      { "name": "Estimate", "type": "NUMBER" },
+      { "name": "Target date", "type": "DATE" }
+    ]
+  },
+  "issues": [
+    {
+      "key": "E1",
+      "title": "Epic: Sign-in and user profile",
+      "body": "Users sign in with their company account and see their profile and default office.",
+      "labels": ["epic"],
+      "milestone": "Sprint 1",
+      "assignees": [],
+      "fields": { "Status": "In Progress", "Priority": "P1" }
+    },
+    {
+      "key": "E1-1",
+      "parent": "E1",
+      "title": "Sign in with Microsoft Entra ID",
+      "body": "As an employee I want to sign in with my company account.\n\n**Acceptance criteria**\n- [ ] Sign-in uses Microsoft Entra ID\n- [ ] Sign-out clears the session\n- [ ] Unauthenticated users are redirected to sign-in",
+      "labels": ["feature", "backend"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "Done", "Priority": "P1", "Estimate": 5 }
+    },
+    {
+      "key": "E1-2",
+      "parent": "E1",
+      "title": "Show user profile and default office",
+      "body": "As an employee I want to see my name, photo and default office after sign-in.\n\n**Acceptance criteria**\n- [ ] Profile shows name and photo\n- [ ] Default office can be changed and is saved",
+      "labels": ["feature", "frontend"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "In Progress", "Priority": "P2", "Estimate": 3 }
+    },
+    {
+      "key": "E2",
+      "title": "Epic: Find and book a room",
+      "body": "Users find a free room for a time slot and book it without double bookings.",
+      "labels": ["epic"],
+      "milestone": "Sprint 2",
+      "fields": { "Status": "In Progress", "Priority": "P0" }
+    },
+    {
+      "key": "E2-1",
+      "parent": "E2",
+      "title": "Room search by date, time and capacity",
+      "body": "As an employee I want to search for free rooms by date, time and number of people.\n\n**Acceptance criteria**\n- [ ] Search returns only rooms that are free for the whole slot\n- [ ] Capacity filter excludes rooms that are too small\n- [ ] Response time under 1 second for 200 rooms",
+      "labels": ["feature", "backend"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "In Progress", "Priority": "P1", "Estimate": 8 }
+    },
+    {
+      "key": "E2-2",
+      "parent": "E2",
+      "title": "Room list with filters",
+      "body": "As an employee I want to filter the room list by building, floor and equipment.\n\n**Acceptance criteria**\n- [ ] Filters for building, floor, screen and video conferencing\n- [ ] Filters can be combined and reset",
+      "labels": ["feature", "frontend"],
+      "milestone": "Sprint 2",
+      "fields": { "Status": "Todo", "Priority": "P1", "Estimate": 5 }
+    },
+    {
+      "key": "E2-3",
+      "parent": "E2",
+      "title": "Book a room and prevent double bookings",
+      "body": "As an employee I want to book a room and be sure nobody else books it for the same slot.\n\n**Acceptance criteria**\n- [ ] Booking is stored with user, room and slot\n- [ ] A second booking for an overlapping slot is rejected with a clear message",
+      "labels": ["feature", "backend"],
+      "milestone": "Sprint 2",
+      "fields": { "Status": "Todo", "Priority": "P0", "Estimate": 8, "Target date": "2027-01-27" }
+    },
+    {
+      "key": "E2-4",
+      "parent": "E2",
+      "title": "Cancel or change a booking",
+      "body": "As an employee I want to cancel or move my booking.\n\n**Acceptance criteria**\n- [ ] Cancelled slots become free immediately\n- [ ] Changing a booking checks the new slot for conflicts",
+      "labels": ["feature", "frontend", "backend"],
+      "milestone": "Sprint 2",
+      "fields": { "Status": "Todo", "Priority": "P2", "Estimate": 3 }
+    },
+    {
+      "key": "E3",
+      "title": "Epic: Notifications and calendar",
+      "body": "Users get a confirmation for each booking and see it in their calendar.",
+      "labels": ["epic"],
+      "milestone": "Sprint 3",
+      "fields": { "Status": "Todo", "Priority": "P2" }
+    },
+    {
+      "key": "E3-1",
+      "parent": "E3",
+      "title": "Send booking confirmation by email",
+      "body": "As an employee I want an email when I book, change or cancel a room.\n\n**Acceptance criteria**\n- [ ] Email contains room, date, time and a cancel link",
+      "labels": ["feature", "backend"],
+      "milestone": "Sprint 3",
+      "fields": { "Status": "Todo", "Priority": "P2", "Estimate": 3 }
+    },
+    {
+      "key": "E3-2",
+      "parent": "E3",
+      "title": "Add booking to Outlook calendar",
+      "body": "As an employee I want each booking to appear in my Outlook calendar.\n\n**Acceptance criteria**\n- [ ] Calendar event is created, updated and removed with the booking",
+      "labels": ["feature", "backend"],
+      "milestone": "Sprint 3",
+      "fields": { "Status": "Todo", "Priority": "P2", "Estimate": 5 }
+    },
+    {
+      "key": "B1",
+      "title": "Bug: Room search ignores the user's time zone",
+      "body": "**Steps to reproduce**\n1. Set the browser time zone to UTC-5\n2. Search for a room tomorrow at 09:00\n\n**Expected:** rooms free at 09:00 local time\n**Actual:** results are for 09:00 UTC",
+      "labels": ["bug", "backend"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "Todo", "Priority": "P0", "Estimate": 2, "Target date": "2027-01-12" }
+    },
+    {
+      "key": "D1",
+      "title": "Write README with local setup steps",
+      "body": "Describe how to clone, configure and run the app locally, including required environment variables.",
+      "labels": ["documentation"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "Todo", "Priority": "P2", "Estimate": 1 }
+    },
+    {
+      "key": "T1",
+      "title": "Set up CI build and tests with GitHub Actions",
+      "body": "Run build and unit tests on every pull request and block merging when they fail.",
+      "labels": ["devops"],
+      "milestone": "Sprint 1",
+      "fields": { "Status": "Done", "Priority": "P1", "Estimate": 3 }
+    }
+  ]
+}
