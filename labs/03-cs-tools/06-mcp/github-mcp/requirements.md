@@ -4,7 +4,6 @@
 
 - A GitHub account (the free plan is enough).
 - Write access to the sample repository: accept the collaborator invitation, or be a member of the organization that owns it. In a public repository anyone can read and open issues, but changing labels, milestones, assignees and sub-issues needs write access.
-- Write access to the project board: in the project, **Settings > Manage access**, add the participants with the **Write** role. Board access is separate from repository access.
 - The agent's GitHub MCP tool connected with the participant's own GitHub account. Each participant signs in once in the Copilot Studio test panel and once more in Microsoft 365 Copilot.
 
 ## The tenant
@@ -12,10 +11,9 @@
 - The data policy of the Power Platform environment allows the GitHub MCP connection.
 - Participants and the environment reach `github.com` and `api.githubcopilot.com` over HTTPS.
 
-## Issues and board tools
+## Issues tools
 
 - The GitHub MCP server offers the issue tools by default (`list_issues`, `search_issues`, `issue_read`, `issue_write`, `sub_issue_write`, `add_issue_comment`).
-- The project board tools (`projects_list`, `projects_get`, `projects_write`) are only available when the `projects` toolset is turned on: header `X-MCP-Toolsets: issues,projects`, or the URL `https://api.githubcopilot.com/mcp/x/projects`. The sign-in then needs the `project` scope.
 
 ## Running the setup script
 

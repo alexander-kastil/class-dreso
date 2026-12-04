@@ -124,5 +124,3 @@ You built Log help desk ticket, an agent flow that classifies, confirms and resp
 - Place one bounded model call inside a fixed sequence with **Run a prompt**
 - Publish and test a flow before any agent uses it
 - Attach a flow as an agent-level tool and verify the call in the activity map
-
-The next topic grounds the same agent in Dataverse tables and lets it write business records: [Dataverse: Knowledge & Business Records](../02-dataverse/readme.md).

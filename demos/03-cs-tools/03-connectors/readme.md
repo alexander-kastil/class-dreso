@@ -17,7 +17,6 @@ Each connector exposes actions, and in Copilot Studio each action you add become
 | Office 365 Users | Get manager (V2), Search for users (V2) | Find the requester's manager or a colleague |
 | Office 365 Outlook | Send an email (V2) | Notify a manager about an outage |
 | SharePoint | Get items | Read a list of known issues |
-| Microsoft Dataverse | Add a new row | Record a business entry, see [Dataverse: Knowledge & Business Records](../02-dataverse/readme.md) |
 
 ## How the orchestrator picks a tool
 

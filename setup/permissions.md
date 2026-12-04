@@ -11,7 +11,6 @@ Every lab from Copilot Studio Basics to Publishing & Maintaining builds in a Pow
 | Lab | Permissions required |
 | --- | --- |
 | 03-01-[Invoke Prompts from a Copilot Studio Agent](../labs/03-cs-tools/01-prompts/lab-01-build-a-prompt-tool.md) | Power Platform -> Environment Maker |
-| 03-02-[Answer and Record Job Openings in Dataverse](../labs/03-cs-tools/02-dataverse/lab-01-answer-and-record-job-openings-in-dataverse.md) | Power Platform -> Environment Maker<br>Power Platform -> System Customizer |
 | 03-03-[Define Tools with Power Platform Connectors](../labs/03-cs-tools/03-connectors/lab-01-connector-and-flow-tools.md) | Power Platform -> Environment Maker<br>SharePoint -> DresoCopilotTraining Members |
 | 03-04-[Give the HR Agent Live SharePoint and Excel Data with Connector Tools](../labs/03-cs-tools/03-connectors/lab-02-sharepoint-and-excel-connector-tools.md) | Power Platform -> Environment Maker<br>SharePoint -> Product Support Owners |
 | 03-05-[Calculate a Start Date with an Agent Flow](../labs/03-cs-tools/04-agent-flows/lab-01-calculate-a-start-date-with-an-agent-flow.md) | Power Platform -> Environment Maker |
