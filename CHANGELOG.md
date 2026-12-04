@@ -4,7 +4,7 @@
 
 ### Added
 
-- Lab 02 of the GitHub MCP module (`labs/03-cs-tools/06-mcp`) manages a software project through the GitHub MCP server, in English and German, with a connection diagram.
+- Lab 02 of the GitHub MCP module (`labs/03-cs-tools/07-mcp`) manages a software project through the GitHub MCP server, in English and German, with a connection diagram.
 
 ### Changed
 

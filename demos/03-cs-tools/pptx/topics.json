@@ -1,0 +1,32 @@
+{
+  "topics": [
+    {
+      "title": "Prompt Tool & Code Interpreter",
+      "subtitle": "A fixed instruction for the canteen order"
+    },
+    {
+      "title": "Dataverse: Knowledge & Business Records",
+      "subtitle": "Travel claims saved as table rows"
+    },
+    {
+      "title": "Connector Tools: Prebuilt Connectors",
+      "subtitle": "One Teams action, filled from the chat"
+    },
+    {
+      "title": "Agent Flows: Deterministic Automation",
+      "subtitle": "Fixed steps with a prompt and a reviewer"
+    },
+    {
+      "title": "Custom Connectors & REST APIs",
+      "subtitle": "The legacy path and an MCP facade in front of it"
+    },
+    {
+      "title": "Computer Use: Apps Without APIs",
+      "subtitle": "Reading and filling web apps by screen"
+    },
+    {
+      "title": "MCP Servers as Agent Tools",
+      "subtitle": "Discovery, views, questions, tasks and Work IQ"
+    }
+  ]
+}

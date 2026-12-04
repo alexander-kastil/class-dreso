@@ -13,6 +13,9 @@ using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using Microsoft.OpenApi;
 using ModelContextProtocol.Extensions.Apps;
+using ModelContextProtocol.Extensions.Tasks;
+using ModelContextProtocol.Protocol;
+using ModelContextProtocol.Server;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -35,11 +38,18 @@ builder.Services.AddScoped<IFoodRepository, FoodRepository>();
 builder.Services.AddScoped<IFoodCatalogService, FoodCatalogService>();
 builder.Services.AddControllers();
 
+var taskStore = new FoodTaskStore();
+builder.Services.AddSingleton(taskStore);
+
 builder.Services.AddMcpServer()
     .WithHttpTransport(options => options.Stateless = true)
     .WithToolsFromAssembly()
     .WithResourcesFromAssembly()
-    .WithMcpApps();
+    .WithMcpApps()
+    .WithTasks(taskStore, tasks => tasks.ExecutionModeSelector = context =>
+        context.MatchedPrimitive is McpServerTool tool && tool.ProtocolTool.Name == "run_reorder_check"
+            ? McpTaskExecutionMode.Optional
+            : McpTaskExecutionMode.Synchronous);
 
 builder.Services.AddOpenApi(options =>
 {

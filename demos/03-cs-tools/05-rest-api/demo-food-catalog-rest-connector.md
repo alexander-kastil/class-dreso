@@ -199,4 +199,4 @@ You turned the food catalog's OpenAPI file into the CS-Food Catalog connector an
 - connect REST tools and call one from a topic in place of a fixed value
 - let the orchestrator chain a lookup and an update for one request
 
-Next, [MCP Servers as Agent Tools](../06-mcp/readme.md) gives an agent tools from an MCP server; the same food API also serves one under `/api/mcp`.
+Next, [MCP Servers as Agent Tools](../07-mcp/readme.md) gives an agent tools from an MCP server; the same food API also serves one under `/api/mcp`.

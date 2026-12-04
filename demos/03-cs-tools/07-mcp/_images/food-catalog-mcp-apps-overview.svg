@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Food Stock Buddy opens the catalog table and the demand form from the Food Catalog MCP server as views in the chat</title>
+  <desc id="d">Left, Food Stock Buddy, a Microsoft Copilot harness agent (Exercise 1), with its Preview chat. Right, the hosted Food Catalog MCP server at food-catalog-mcp-apps.azurewebsites.net/api/mcp, added by URL with no sign-in (Exercise 2), with the tools show_food_catalog, open_demand_form, submit_demand and get_all_food_items. Exercise 3: "Show me the food catalog." calls show_food_catalog, which declares the view ui://food-catalog/food-catalog.html; the chat renders it as a table with Name, Price, In stock and Min stock in a sandboxed frame, and sorting or opening a row sends no message to the agent. Exercise 4: "I want to submit demand." calls open_demand_form; the form shows 2 x Wiener Schnitzel and 1 x Kaiserschmarrn, Submit Demand calls submit_demand through the host and returns D-0001, and the view writes the message "I submitted demand D-0001" back to the agent with ui/message, which the agent confirms in one sentence. Exercise 5 compares the Adaptive Card, nine fixed number inputs in one topic, with the view, one HTML file on the server that loads the dishes when it opens. Exercise 6 opens the same form in Microsoft 365 Copilot Chat through the Food Demand Agent package; Teams shows text only. A dot carries each request from the chat to the server and the result back into the view.</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+      .csc { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; text-anchor: middle; }
+      .cs { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; }
+      .hc { font-size: 34px; font-weight: 700; text-anchor: middle; }
+      .m { font-size: 28px; }
+      .mc { font-size: 28px; text-anchor: middle; }
+      .s { font-size: 28px; fill: #57606a; }
+      .sc { font-size: 28px; fill: #57606a; text-anchor: middle; }
+      .tag { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .ts { font-size: 28px; font-weight: 600; }
+      .tsc { font-size: 28px; font-weight: 600; text-anchor: middle; }
+      .xs { font-size: 26px; fill: #57606a; }
+      .xsc { font-size: 26px; fill: #57606a; text-anchor: middle; }
+      .btn { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+    </style>
+    <marker id="ah" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L16,8 L0,16 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="40" width="440" height="720" rx="24" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="560" y="40" width="780" height="320" rx="20" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="560" y="400" width="780" height="360" rx="20" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1420" y="40" width="460" height="720" rx="24" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <rect x="40" y="800" width="900" height="240" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <rect x="980" y="800" width="900" height="240" rx="20" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+
+  <polyline points="456,375 560,200" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="456,520 560,560" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="560,720 456,680" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1444,285 1340,285" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1444,505 1340,505" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1340,620 1444,620" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="64" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="87">Ex 1</text>
+  <text class="hc" x="260" y="152">Food Stock Buddy</text>
+  <text class="sc" x="260" y="196">Microsoft Copilot</text>
+  <text class="sc" x="260" y="232">harness agent</text>
+  <rect x="64" y="262" width="392" height="474" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="260" y="306">Preview chat</text>
+  <rect x="88" y="330" width="344" height="90" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="108" y="366">Show me the</text>
+  <text class="m" x="108" y="402">food catalog.</text>
+  <rect x="88" y="475" width="344" height="90" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="108" y="511">I want to</text>
+  <text class="m" x="108" y="547">submit demand.</text>
+  <rect x="88" y="620" width="344" height="96" rx="14" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="108" y="656">confirms D-0001</text>
+  <text class="s" x="108" y="694">in one sentence</text>
+
+  <rect x="584" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="623" y="87">Ex 3</text>
+  <text class="ts" x="682" y="89">Catalog view in a sandboxed frame</text>
+  <text class="cs" x="584" y="140">ui://food-catalog/food-catalog.html</text>
+  <rect x="584" y="160" width="732" height="130" rx="12" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="584" y="160" width="732" height="56" rx="12" fill="#eaf2ff"/>
+  <line x1="584" y1="216" x2="1316" y2="216" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="604" y="198">Name</text>
+  <text class="ts" x="860" y="198">Price</text>
+  <text class="ts" x="1000" y="198">In stock</text>
+  <text class="ts" x="1160" y="198">Min stock</text>
+  <text class="s" x="604" y="262">sort by In stock, open a row</text>
+  <text class="xs" x="584" y="334">no message to the agent while you sort</text>
+
+  <rect x="584" y="420" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="623" y="447">Ex 4</text>
+  <text class="ts" x="682" y="449">Demand form with a stepper per dish</text>
+  <rect x="584" y="480" width="500" height="256" rx="12" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="604" y="530">Wiener Schnitzel</text>
+  <rect x="940" y="502" width="124" height="40" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="1002" y="532">- 2 +</text>
+  <text class="m" x="604" y="590">Kaiserschmarrn</text>
+  <rect x="940" y="562" width="124" height="40" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="1002" y="592">- 1 +</text>
+  <rect x="604" y="626" width="250" height="56" rx="12" fill="#24292f"/>
+  <text class="btn" x="729" y="663">Submit Demand</text>
+  <text class="cs" x="604" y="720">submit_demand</text>
+  <text class="xsc" x="1210" y="540">demand number</text>
+  <text class="csc" x="1210" y="584">D-0001</text>
+  <text class="xsc" x="1210" y="676">ui/message</text>
+  <text class="xsc" x="1210" y="710">to the agent</text>
+
+  <rect x="1444" y="60" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1483" y="87">Ex 2</text>
+  <text class="hc" x="1650" y="140">Food Catalog</text>
+  <text class="hc" x="1650" y="182">MCP server</text>
+  <text class="csc" x="1650" y="216">food-catalog-mcp-apps</text>
+  <text class="csc" x="1650" y="244">.azurewebsites.net/api/mcp</text>
+  <rect x="1444" y="262" width="412" height="46" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="1650" y="294">show_food_catalog</text>
+  <text class="xsc" x="1650" y="370">two tools declare a view;</text>
+  <text class="xsc" x="1650" y="404">URL only, no sign-in</text>
+  <rect x="1444" y="477" width="412" height="56" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="1650" y="514">open_demand_form</text>
+  <rect x="1444" y="592" width="412" height="56" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="1650" y="629">submit_demand</text>
+  <rect x="1444" y="672" width="412" height="56" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="1650" y="709">get_all_food_items</text>
+
+  <rect x="64" y="820" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="847">Ex 5</text>
+  <text class="ts" x="162" y="849">Same form, two builds</text>
+  <rect x="64" y="878" width="418" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="84" y="918">Adaptive Card</text>
+  <text class="xs" x="84" y="956">nine fixed number inputs,</text>
+  <text class="xs" x="84" y="990">JSON inside one topic</text>
+  <rect x="498" y="878" width="418" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="518" y="918">MCP app view</text>
+  <text class="xs" x="518" y="956">one HTML file on the server,</text>
+  <text class="xs" x="518" y="990">loads the dishes on open</text>
+
+  <rect x="1004" y="820" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1043" y="847">Ex 6</text>
+  <text class="ts" x="1102" y="849">Food Demand Agent package</text>
+  <rect x="1004" y="878" width="418" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="1024" y="918">Microsoft 365 Copilot Chat</text>
+  <text class="xs" x="1024" y="956">starter Submit demand,</text>
+  <text class="xs" x="1024" y="990">the form renders</text>
+  <rect x="1438" y="878" width="418" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="1458" y="918">Teams</text>
+  <text class="xs" x="1458" y="956">text only,</text>
+  <text class="xs" x="1458" y="990">no views</text>
+
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M456,375 L560,200" calcMode="linear" keyTimes="0;0.02;0.08;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.02;0.023;0.08;0.083;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M1444,285 L1340,285" calcMode="linear" keyTimes="0;0.08;0.14;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.08;0.083;0.14;0.143;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="560" y="40" width="780" height="320" rx="20" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.14;0.15;0.32;0.33;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M456,520 L560,560" calcMode="linear" keyTimes="0;0.36;0.42;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.36;0.363;0.42;0.423;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M1444,505 L1340,505" calcMode="linear" keyTimes="0;0.44;0.5;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.44;0.443;0.5;0.503;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="604" y="626" width="250" height="56" rx="12" fill="none" stroke="#1a7f37" stroke-width="6" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.52;0.53;0.6;0.61;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M1340,620 L1444,620" calcMode="linear" keyTimes="0;0.61;0.67;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.61;0.613;0.67;0.673;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="12s" repeatCount="indefinite" path="M560,720 L456,680" calcMode="linear" keyTimes="0;0.72;0.78;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.72;0.723;0.78;0.783;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="88" y="620" width="344" height="96" rx="14" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.78;0.79;0.92;0.93;1" values="0;0;1;1;0;0"/>
+  </rect>
+</svg>

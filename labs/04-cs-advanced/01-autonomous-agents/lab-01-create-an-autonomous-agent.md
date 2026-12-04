@@ -4,7 +4,7 @@ In this lab, you are going to understand how to create an autonomous agent using
 
 ![A candidate PDF uploaded to SharePoint fires a Power Automate trigger that prompts the Autonomous HR Docs Processor, which calls add_employee on the HR MCP server and SendEmail on the Email Management MCP Server.](../../../demos/04-cs-advanced/pptx/images/01-01-autonomous-triggers.svg)
 
-> **Note:** This lab uses the same server as [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md), the HR MCP server in [`src/hr-mcp-server`](../../../src/hr-mcp-server). It is a .NET 10 application built on the MCP C# SDK that manages employees in a SQL database. Nothing new needs to be built here, you register the server as a tool, this time in an agent that runs without a user in the loop.
+> **Note:** This lab uses the same server as [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md), the HR MCP server in [`src/hr-mcp-server`](../../../src/hr-mcp-server). It is a .NET 10 application built on the MCP C# SDK that manages employees in a SQL database. Nothing new needs to be built here, you register the server as a tool, this time in an agent that runs without a user in the loop.
 
 In this lab you will learn:
 
@@ -59,7 +59,7 @@ Before proceeding, ensure you have the following:
 - **Power Platform Environment**: a Copilot Studio environment where you can create agents
 - **Sample Resume Files**: at least 2 or 3 resume text files with candidate data
 
-The server used in [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md) is deployed for this class, so you run nothing on your machine. Use this URL when you register the MCP tool:
+The server used in [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md) is deployed for this class, so you run nothing on your machine. Use this URL when you register the MCP tool:
 
 ```text
 https://lab-human-resource-mcp.azurewebsites.net
@@ -126,7 +126,7 @@ In case of any configuration changes, select **Save** to confirm them.
 Your autonomous agent needs access to the HR MCP server tools to create employee records. Navigate to the **Tools** section and select **Add tool**.
 
 1. Choose **Model Context Protocol** group
-2. Search for `HR MCP`. If the **HR MCP Server** is in the list, for example because you registered it in [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md), select it. Otherwise select the **Add new MCP** tile at the top of the **Add tool** dialog and fill in the **Add a Model Context Protocol server** form:
+2. Search for `HR MCP`. If the **HR MCP Server** is in the list, for example because you registered it in [Give an Agent MCP Tools on the Hosted Server](../../03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md), select it. Otherwise select the **Add new MCP** tile at the top of the **Add tool** dialog and fill in the **Add a Model Context Protocol server** form:
 
 | Field | Value |
 | --- | --- |

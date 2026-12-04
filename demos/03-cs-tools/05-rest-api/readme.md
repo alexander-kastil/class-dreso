@@ -2,7 +2,7 @@
 
 Thousands of prebuilt connectors still leave gaps: the in-house asset database, the facilities booking API, a partner's order service. When no connector exists, a Standard agent in Copilot Studio (Learn: standard harness) has three ways to reach a REST API directly. A custom connector wraps the API once for the whole Power Platform, a REST API tool turns an API description into agent tools in one wizard, and an HTTP request node calls an endpoint from inside a topic.
 
-This topic teaches all three and when each one fits. You learn what an OpenAPI description gives each path, how a custom connector carries Microsoft Entra ID sign-in so every call runs as the real user, how the REST API tool wizard turns operations into tools the orchestrator can choose, and what the HTTP request node is for. Model Context Protocol, the fourth way to reach a service, has its own topic in [MCP Servers as Agent Tools](../06-mcp/readme.md).
+This topic is presented as theory only, because REST is the legacy integration path: it explains how the APIs you already have reach an agent, and it ends with the way forward, an MCP facade in front of them. It teaches all three and when each one fits. You learn what an OpenAPI description gives each path, how a custom connector carries Microsoft Entra ID sign-in so every call runs as the real user, how the REST API tool wizard turns operations into tools the orchestrator can choose, and what the HTTP request node is for. Model Context Protocol, the fourth way to reach a service, has its own topic in [MCP Servers as Agent Tools](../07-mcp/readme.md).
 
 ## Three ways to call an API
 
@@ -70,18 +70,35 @@ The node suits quick, deterministic calls inside a designed conversation, such a
 | The same API in agents, flows, and apps | A custom connector |
 | A quick start from an existing OpenAPI file, for one agent | A REST API tool |
 | One call at a fixed step of a topic, response shaped by Power Fx | An HTTP request node |
-| A service that publishes an MCP server | An MCP tool, see [MCP Servers as Agent Tools](../06-mcp/readme.md) |
+| A service that publishes an MCP server | An MCP tool, see [MCP Servers as Agent Tools](../07-mcp/readme.md) |
+| A legacy API that many agents and clients will share | An MCP facade in front of it, see the next section |
 
 Two habits keep the first real call clean. When a connector call replaces a stub, such as the sample-stock node that fills `Topic.foodStock` in the prompt demo, give the stub the API's shape from the start, because the node refuses to save the API's list into a variable of a different shape; otherwise let the node create a new variable and rename it. An API on a free-tier web app starts cold, so its first tool call can time out while the app starts: open the API once before you demo it.
 
+## An MCP facade in front of a legacy API
+
+A legacy API does not have to change to join the MCP world. A facade is a small service that exposes a handful of MCP tools and answers each one by calling the legacy API behind it. The agent talks MCP to the facade; the facade talks REST to the system that was there before.
+
+The food catalog service in this repository already works this way. One ASP.NET Core app serves its REST endpoints and an MCP endpoint at `/api/mcp` side by side, so the same catalog reaches a custom connector and an MCP client. The facade holds the tool descriptions, which is why every MCP client reads the same ones.
+
+| | Pros | Cons |
+|---|------|------|
+| Reach | One server for every MCP client: Copilot Studio, Microsoft 365 Copilot, Copilot Cowork, Microsoft Foundry and Claude | Client support for MCP Apps, elicitation and tasks differs per client |
+| Change | Tools are discovered at runtime, so a new operation needs no connector re-import | Another service to host, secure and monitor |
+| Design | A few task-shaped tools written for the model replace one tool per operation | A badly shaped tool set is now your design, not the API's |
+| Experience | MCP Apps and elicitation put views and questions on top of the same tools | Per-user sign-in has to pass through the facade to the legacy API |
+| Control | Descriptions and tool names live in one place | In the Standard harness MCP tools need generative orchestration and cannot be called from a topic; governance runs through the custom connector and data policies |
+
+Choose the facade when several agents or clients need the same managed toolset, or when the API changes often. Keep the custom connector or REST API tool when one Standard agent needs a stable API once, or a topic must call it at a fixed step. The next topic, [MCP Servers as Agent Tools](../07-mcp/readme.md), shows the MCP side of this hand-over.
+
 ## Hands-On Demos
 
-- [Give the Canteen Agent Live Stock from a REST API](demo-food-catalog-rest-connector.md): the presenter turns the food catalog's OpenAPI file into the CS-Food Catalog custom connector, gives CS-Food Stock Buddy three tools from it, and replaces the sample stock with the live list.
-- [Call a Public API from a Topic and as a REST API Tool](demo-rest-api-tool.md) (optional): the presenter calls a public holiday API with an HTTP request node in a topic, then describes the same endpoint in OpenAPI and adds it as a REST API tool the orchestrator chooses on its own.
+- [Give the Canteen Agent Live Stock from a REST API](demo-food-catalog-rest-connector.md) (optional, self-study): the presenter turns the food catalog's OpenAPI file into the CS-Food Catalog custom connector, gives CS-Food Stock Buddy three tools from it, and replaces the sample stock with the live list.
+- [Call a Public API from a Topic and as a REST API Tool](demo-rest-api-tool.md) (optional, self-study): the presenter calls a public holiday API with an HTTP request node in a topic, then describes the same endpoint in OpenAPI and adds it as a REST API tool the orchestrator chooses on its own.
 
 ## Hands-On Lab
 
-- [Call a Hosted REST API from an Agent](../../../labs/03-cs-tools/05-rest-api/lab-01-call-a-secured-rest-api.md): learners put the HR API deployed for the class behind a custom connector, test it, and call it from an agent, with nothing to run on their own machine.
+- [Call a Hosted REST API from an Agent](../../../labs/03-cs-tools/05-rest-api/lab-01-call-a-secured-rest-api.md) (optional, self-study): learners put the HR API deployed for the class behind a custom connector, test it, and call it from an agent, with nothing to run on their own machine.
 
 ## Key Topics covered in this module
 

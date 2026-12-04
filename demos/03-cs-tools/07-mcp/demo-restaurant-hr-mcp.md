@@ -252,4 +252,4 @@ You rebuilt the Restaurant HR Manager as CS-Restaurant HR Manager, gave it the t
 - prove in the activity map that the orchestrator reads before it writes and asks before it changes data
 - close an instruction gap with a connector tool and keep a confirmation in front of every write
 
-Next, [Computer Use: Apps Without APIs](../07-computer-use/readme.md) reaches systems that offer no API and no MCP server at all.
+Next, [Computer Use: Apps Without APIs](../06-computer-use/readme.md) reaches systems that offer no API and no MCP server at all.

@@ -65,7 +65,7 @@ You then publish and maintain what you build: environments and solutions, Micros
 | 09:00 to 10:10 | Module 4 continued (theory) | theory |
 | 10:10 to 10:25 | Break | break |
 | 10:25 to 11:15 | [Lab: Call a Secured REST API from an Agent](labs/03-cs-tools/05-rest-api/lab-01-call-a-secured-rest-api.md) | lab |
-| 11:15 to 11:55 | [Lab: Give an Agent MCP Tools](labs/03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md) | lab |
+| 11:15 to 11:55 | [Lab: Give an Agent MCP Tools](labs/03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md) | lab |
 | 11:55 to 12:55 | Lunch | lunch |
 | 12:55 to 14:05 | Module 5 (theory) | theory |
 | 14:05 to 14:20 | Break | break |

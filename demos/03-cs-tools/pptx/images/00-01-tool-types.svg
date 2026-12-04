@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
   <title id="t">Six tool types one Copilot Studio agent can call</title>
-  <desc id="d">A Copilot Studio agent in the centre reaches six tool types. On the left: a prompt action runs an AI Builder prompt to summarize, classify or extract; a connector reaches SharePoint, Outlook, Salesforce, SQL or a custom service; the Document Processing managed agent handles invoices, contracts and receipts. On the right: an MCP server offers a shared, versioned toolset many agents can share; a REST API tool reaches any REST endpoint from an OpenAPI description; computer use drives websites and desktop apps that have no API.</desc>
+  <desc id="d">A Copilot Studio agent in the centre reaches six tool types. On the left: a prompt action runs an AI Builder prompt to summarize, classify or extract; a connector reaches SharePoint, Outlook, Salesforce, SQL or a custom service; the Document Processing managed agent handles invoices, contracts and receipts. On the right, the two legacy paths first: a REST API tool reaches any REST endpoint from an OpenAPI description; computer use drives websites and desktop apps that have no API; last, an MCP server offers a shared, versioned toolset many agents can share.</desc>
   <rect width="1920" height="1080" fill="#ffffff"/>
   <defs>
     <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
@@ -35,9 +35,9 @@
       <text x="104" y="218">Prompt action</text>
       <text x="104" y="473">Connector</text>
       <text x="104" y="728">Document Processing</text>
-      <text x="1324" y="218">MCP server</text>
-      <text x="1324" y="473">REST API tool</text>
-      <text x="1324" y="728">Computer use</text>
+      <text x="1324" y="218">REST API tool</text>
+      <text x="1324" y="473">Computer use</text>
+      <text x="1324" y="728">MCP server</text>
     </g>
     <g font-size="28" fill="#57606a">
       <text x="104" y="266">AI Builder prompt:</text>
@@ -46,12 +46,12 @@
       <text x="104" y="563">Salesforce, SQL, or custom</text>
       <text x="104" y="776">managed agent:</text>
       <text x="104" y="818">invoices, contracts, receipts</text>
-      <text x="1324" y="266">shared, versioned toolset</text>
-      <text x="1324" y="308">that many agents can share</text>
-      <text x="1324" y="521">any REST endpoint from</text>
-      <text x="1324" y="563">an OpenAPI description</text>
-      <text x="1324" y="776">websites and desktop apps</text>
-      <text x="1324" y="818">that have no API</text>
+      <text x="1324" y="266">any REST endpoint from</text>
+      <text x="1324" y="308">an OpenAPI description</text>
+      <text x="1324" y="521">websites and desktop apps</text>
+      <text x="1324" y="563">that have no API</text>
+      <text x="1324" y="776">shared, versioned toolset</text>
+      <text x="1324" y="818">that many agents can share</text>
     </g>
   </g>
 </svg>

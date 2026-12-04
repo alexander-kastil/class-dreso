@@ -1,12 +1,12 @@
 # Prompt: alternative MCP lab with the GitHub MCP server
 
-Use the create-class skills to create an alternative lab for the MCP topic of module `03-cs-tools`, in `labs/03-cs-tools/06-mcp/`. Read the skills first and follow their conventions for structure, naming, language versions and images.
+Use the create-class skills to create an alternative lab for the MCP topic of module `03-cs-tools`, in `labs/03-cs-tools/07-mcp/`. Read the skills first and follow their conventions for structure, naming, language versions and images.
 
 ## Context
 
-- The existing lab `labs/03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md` (and `-de.md`) registers the class HR MCP server, which needs no authentication. Keep its structure and tone: intro that states the lesson, **Estimated time**, **What you will learn**, **The moving parts** (mermaid), a tools table, **Prerequisites**, exercises with numbered steps and copyable `text` blocks, **Checkpoint**, **Troubleshooting**, **Reference**.
+- The existing lab `labs/03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md` (and `-de.md`) registers the class HR MCP server, which needs no authentication. Keep its structure and tone: intro that states the lesson, **Estimated time**, **What you will learn**, **The moving parts** (mermaid), a tools table, **Prerequisites**, exercises with numbered steps and copyable `text` blocks, **Checkpoint**, **Troubleshooting**, **Reference**.
 - The new lab is the alternative for tenants that do not want the custom HR server: participants build a Copilot Studio agent named **GitHub Project Buddy** that uses the remote GitHub MCP server (`https://api.githubcopilot.com/mcp/`). Each participant signs in with their own GitHub account, so the lab also teaches per-user OAuth connections, which lab 01 skips.
-- Sample data and setup are in `labs/03-cs-tools/06-mcp/github-mcp/`:
+- Sample data and setup are in `labs/03-cs-tools/07-mcp/github-mcp/`:
   - `project-seed.json`: a room booking app with 3 epics and their sub-issues, a bug, a docs task and a CI task; labels `epic`, `feature`, `bug`, `documentation`, `devops`, `frontend`, `backend`; milestones Sprint 1 to 3; a project board **Room Booking App** with the fields Status, Priority (P0 to P2), Estimate and Target date.
   - `setup-project.sh`: gh CLI + jq script that creates all of it; safe to run again.
   - `requirements.md`: what participants, the tenant and the person running the script need.
@@ -14,10 +14,10 @@ Use the create-class skills to create an alternative lab for the MCP topic of mo
 
 ## Files to create or change
 
-1. `labs/03-cs-tools/06-mcp/lab-02-manage-a-software-project-with-the-github-mcp-server.md`
+1. `labs/03-cs-tools/07-mcp/lab-02-manage-a-software-project-with-the-github-mcp-server.md`
 2. The German version with the `-de.md` suffix. German texts use the generic masculine, no gender-inclusive forms.
 3. A row for the new lab in the table of `labs/03-cs-tools/readme.md`, with the total minutes updated.
-4. One SVG diagram in `labs/03-cs-tools/06-mcp/_images/` in the style of the existing ones, showing the agent, the per-user GitHub connection, the GitHub MCP server and the repository with issues and the board.
+4. One SVG diagram in `labs/03-cs-tools/07-mcp/_images/` in the style of the existing ones, showing the agent, the per-user GitHub connection, the GitHub MCP server and the repository with issues and the board.
 
 ## Lab outline
 

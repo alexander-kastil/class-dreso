@@ -15,8 +15,8 @@ Every lab from Copilot Studio Basics to Publishing & Maintaining builds in a Pow
 | 03-04-[Give the HR Agent Live SharePoint and Excel Data with Connector Tools](../labs/03-cs-tools/03-connectors/lab-02-sharepoint-and-excel-connector-tools.md) | Power Platform -> Environment Maker<br>SharePoint -> Product Support Owners |
 | 03-05-[Calculate a Start Date with an Agent Flow](../labs/03-cs-tools/04-agent-flows/lab-01-calculate-a-start-date-with-an-agent-flow.md) | Power Platform -> Environment Maker |
 | 03-06-[Call a Hosted REST API from an Agent](../labs/03-cs-tools/05-rest-api/lab-01-call-a-secured-rest-api.md) | Power Platform -> Environment Maker |
-| 03-07-[Give an Agent MCP Tools on the Hosted Server](../labs/03-cs-tools/06-mcp/lab-01-give-an-agent-mcp-tools.md) | Power Platform -> Environment Maker |
-| 03-08-[Run a Food Shop Back Office with Computer Use](../labs/03-cs-tools/07-computer-use/lab-01-run-the-food-shop-with-computer-use.md) | Power Platform -> Environment Maker |
+| 03-07-[Run a Food Shop Back Office with Computer Use](../labs/03-cs-tools/06-computer-use/lab-01-run-the-food-shop-with-computer-use.md) | Power Platform -> Environment Maker |
+| 03-08-[Give an Agent MCP Tools on the Hosted Server](../labs/03-cs-tools/07-mcp/lab-01-give-an-agent-mcp-tools.md) | Power Platform -> Environment Maker |
 | 04-01-[Create an Autonomous Agent](../labs/04-cs-advanced/01-autonomous-agents/lab-01-create-an-autonomous-agent.md) | Power Platform -> Environment Maker<br>SharePoint -> DresoCopilotTraining Members |
 | 04-02-[Route Work from a Parent Agent to a Child Agent](../labs/04-cs-advanced/03-multi-agent/lab-01-parent-and-child-agents.md) | Power Platform -> Environment Maker |
 | 04-03-[Recommend a Supplier with a Deep Reasoning Agent](../labs/04-cs-advanced/02-deep-reasoning/lab-01-supplier-recommendation.md) | Power Platform -> Environment Maker |
