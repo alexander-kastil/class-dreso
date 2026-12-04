@@ -159,9 +159,9 @@ Verwenden Sie das folgende Modell:
   "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
   "developer": {
     "name": "Grey Logistics",
-    "websiteUrl": "https://github.com/alexander-kastil/copilot-studio-agents",
-    "privacyUrl": "https://github.com/alexander-kastil/copilot-studio-agents",
-    "termsOfUseUrl": "https://github.com/alexander-kastil/copilot-studio-agents"
+    "websiteUrl": "https://github.com/alexander-kastil/class-dreso",
+    "privacyUrl": "https://github.com/alexander-kastil/class-dreso",
+    "termsOfUseUrl": "https://github.com/alexander-kastil/class-dreso"
   },
   "name": {
     "short": "Grey Logistics",
@@ -341,7 +341,7 @@ Verwenden Sie den folgenden Prompt unverändert mit GitHub Copilot:
 You are GitHub Copilot acting as a senior Microsoft 365 + Copilot Cowork plugin engineer.
 
 Goal: Build a **new Copilot Cowork plugin** in this repository, following the same project structure and engineering style as:
-- https://github.com/alexander-kastil/copilot-studio-agents/tree/master/labs/02-cowork/lab-04-grey-logistics-plugin
+- https://github.com/alexander-kastil/class-dreso/tree/master/labs/06-cowork/lab-04-grey-logistics-plugin
 
 and grounded in official guidance from:
 - https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development

@@ -56,7 +56,7 @@ Skip adding any new members to the site and select **Finish** when the site prov
 
 ### Step 2: Upload the sample documents
 
-Download this zip file of a few files (Word, PowerPoint, PDF) by selecting this [link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/src/assets/hr-documents&filename=hr-documents) and unzip the file somewhere on your local file system.
+Download this zip file of a few files (Word, PowerPoint, PDF) by selecting this [link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/src/assets/hr-documents&filename=hr-documents) and unzip the file somewhere on your local file system.
 
 Go back to the SharePoint site that you just created and, in the **Documents** web part, select **See all** to view the document library page.
 

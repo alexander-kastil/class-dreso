@@ -41,7 +41,7 @@ Once created, configure the library permissions to ensure your autonomous agent 
 
 ### Step 2: Preparing Sample Resume Files
 
-For testing purposes, download [resumes.zip](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/labs/05-cs-advanced/01-autonomous-agents/lab-01-create-an-autonomous-agent/resumes&filename=resumes) and unzip the folder. It holds each resume twice, as a PDF and as a text file (`.txt`); this lab uses the `.txt` files.
+For testing purposes, download [resumes.zip](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/labs/04-cs-autonomous-agentic/01-autonomous-agents/lab-01-create-an-autonomous-agent/resumes&filename=resumes) and unzip the folder. It holds each resume twice, as a PDF and as a text file (`.txt`); this lab uses the `.txt` files.
 The downloaded files describe hypothetical candidates including information such as:
 
 - Full name

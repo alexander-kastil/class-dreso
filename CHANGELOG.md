@@ -18,3 +18,11 @@
 - The permissions table in `setup/permissions.md` covers labs 03 to 07. The Lab column reads `module-labno-title` as in the module readmes, column 2 lists only the roles and groups each lab needs, prefixed with the system (Power Platform, Entra ID, SharePoint), and the Granted by column is removed.
 - The MCP demos of module 03 are sorted into one folder per topic (own MCP server, MCP apps, elicitation and tasks, MCP in Copilot Studio, REST API as theory), and Computer Use: Apps Without APIs moves ahead of the MCP tools.
 - The readme of `demos/05-cs-evaluations` reflects the module's demos.
+- `demos/readme.md` has an updated schedule and timing table.
+- The module list names the five MCP subtopics of module 03.
+- Module 5 rows of the module list follow the topic order, and the Cowork title drops its stale "Module 2:" prefix.
+- Lab download links that pointed to the source repo `copilot-studio-agents` now point to this class repo, because a participant reported them.
+
+### Removed
+
+- The Advanced Channels topic (WhatsApp, Web & Direct Line) is removed from Module 5 with its demos, teaching readme and labs; its slide removals are recorded in `demos/05-cs-maintaining/pptx-delta-index.md`.

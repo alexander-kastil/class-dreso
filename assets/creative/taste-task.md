@@ -18,3 +18,5 @@
   Source: "did we remove the board tool related stuff from the lab? then why are you still mention it"
 - A mismatch the owner asks about gets fixed, not reported.
   Source: "i dont want repots - fix it"
+- A question put to the owner says what the assistant wants done, instead of handing the choice back bare.
+  Source: "Module 6 now goes from topic 03 straight to 05-agentic-building, because your CLAUDE.md says not to renumber. Should I renumber it to 04? what do you want"

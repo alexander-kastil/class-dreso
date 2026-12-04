@@ -85,7 +85,7 @@ Danach öffnet sich eine Seite, auf der Sie das Tool konfigurieren. Dort geben S
 - Completion: legt fest, wie das Tool Request und Response an den User behandelt.
 
 Bevor Sie das Tool konfigurieren, bereiten Sie die Excel-Tabelle mit der Liste der Kandidatinnen und Kandidaten vor.
-Laden Sie über diesen [Link](https://github.com/alexander-kastil/copilot-studio-agents/blob/master/src/assets/candidates/Sample-list-of-candidates.xlsx?raw=true) eine Excel-Beispieldatei herunter.
+Laden Sie über diesen [Link](https://github.com/alexander-kastil/class-dreso/blob/master/src/assets/candidates/Sample-list-of-candidates.xlsx?raw=true) eine Excel-Beispieldatei herunter.
 
 Laden Sie die heruntergeladene Datei selbst in die Bibliothek **Documents** einer SharePoint Teams Site im selben Tenant hoch, in dem Sie Ihren Agent mit Copilot Studio bauen. Microsoft 365 Copilot hat das Dokument erzeugt, damit eine fiktive Liste von Kandidatinnen und Kandidaten vorliegt.
 

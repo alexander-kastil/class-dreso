@@ -41,7 +41,7 @@ Konfigurieren Sie nach dem Erstellen die Berechtigungen der Bibliothek, damit Ih
 
 ### Schritt 2: Beispiel-Lebensläufe vorbereiten
 
-Laden Sie zum Testen [resumes.zip](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/labs/05-cs-advanced/01-autonomous-agents/lab-01-create-an-autonomous-agent/resumes&filename=resumes) herunter und entpacken Sie den Ordner. Er enthält jeden Lebenslauf zweimal, als PDF und als Textdatei (`.txt`); dieses Lab verwendet die `.txt`-Dateien.
+Laden Sie zum Testen [resumes.zip](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/labs/04-cs-autonomous-agentic/01-autonomous-agents/lab-01-create-an-autonomous-agent/resumes&filename=resumes) herunter und entpacken Sie den Ordner. Er enthält jeden Lebenslauf zweimal, als PDF und als Textdatei (`.txt`); dieses Lab verwendet die `.txt`-Dateien.
 Die heruntergeladenen Dateien beschreiben fiktive Kandidaten mit Informationen wie:
 
 - Vollständiger Name

@@ -60,7 +60,7 @@ You help employees to find information about HR related policies
 A public website for careers with information about benefits, culture, diversity and inclusion, and hiring tips.
 ```
 
-6. Laden Sie die [HR-Dokumente](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/src/assets/hr-documents&filename=hr-documents) herunter, entpacken Sie sie und laden Sie sie in die Bibliothek **Documents** einer SharePoint Teams Site in Ihrem Tenant hoch, die keine anderen Dokumente enthält: Der Agent durchsucht die ganze Site, daher fließen auch andere Dateien dort in seine Antworten ein. Kopieren Sie die URL der Site.
+6. Laden Sie die [HR-Dokumente](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/src/assets/hr-documents&filename=hr-documents) herunter, entpacken Sie sie und laden Sie sie in die Bibliothek **Documents** einer SharePoint Teams Site in Ihrem Tenant hoch, die keine anderen Dokumente enthält: Der Agent durchsucht die ganze Site, daher fließen auch andere Dateien dort in seine Antworten ein. Kopieren Sie die URL der Site.
 7. Wählen Sie im Abschnitt **Knowledge** den Befehl **Add knowledge** > **SharePoint**, geben Sie die URL der Site ein und wählen Sie **Add**. Nennen Sie die Quelle `HR Documents`, fügen Sie die folgende Beschreibung ein und wählen Sie **Add to agent**.
 
 ```txt

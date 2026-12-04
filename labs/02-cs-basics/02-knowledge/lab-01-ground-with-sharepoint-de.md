@@ -53,7 +53,7 @@ In dieser Übung fügen Sie Ihrem Agent Dokumente (Word und PDF) aus Microsoft S
 
 ### Schritt 1: SharePoint Online Dokumente als Knowledge Base hinzufügen
 
-Laden Sie über diesen [Link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/src/assets/hr-documents&filename=hr-documents) eine ZIP-Datei mit einigen Dateien (Word, PowerPoint, PDF) herunter.
+Laden Sie über diesen [Link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/src/assets/hr-documents&filename=hr-documents) eine ZIP-Datei mit einigen Dateien (Word, PowerPoint, PDF) herunter.
 
 Entpacken Sie die Dateien und laden Sie sie in die Bibliothek **Documents** einer SharePoint Teams Site im selben Tenant hoch, in dem Sie Ihren Agent mit Copilot Studio bauen. Microsoft 365 Copilot hat diese Dokumente erzeugt, damit der Agent eine zusätzliche Knowledge Base hat.
 
