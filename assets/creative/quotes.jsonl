@@ -2,3 +2,25 @@
 {"at":"2026-12-04T10:51:29.870Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"commit all changes when done"}
 {"at":"2026-12-04T11:58:52.135Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"Did you send the mail, commit and push"}
 {"at":"2026-12-04T11:59:57.278Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"Commit and push and send mail ... we will test later"}
+{"at":"2026-12-04T12:01:33.981Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"Add malgo"}
+{"at":"2026-12-04T12:53:28.993Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"now what login do you need"}
+{"at":"2026-12-04T12:57:31.709Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"wtf ... go on"}
+{"at":"2026-12-04T12:57:54.216Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"i am logged in and the connector is added"}
+{"at":"2026-12-04T13:07:31.759Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"and we need a horizontal bar indicating how much text is left for the current slide as vertical bar going to 100% \"C:\\Users\\ALEXAN~1\\AppData\\Local\\Temp\\claude-harness-images\\img_20261204_140730.png\""}
+{"at":"2026-12-04T13:10:04.054Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"and on the left side of the page we need a 10/40 indication that shows we have 10 ov 40 minutes from the whole module"}
+{"at":"2026-12-04T13:10:29.534Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"and this text should be centered \"C:\\Users\\ALEXAN~1\\AppData\\Local\\Temp\\claude-harness-images\\img_20261204_141028.png\""}
+{"at":"2026-12-04T13:11:04.789Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"who the fuck toled you to move the pager??? Fucking asshole!!!"}
+{"at":"2026-12-04T13:12:10.239Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"@teleprompter's first report covers only the bar, and the bar is what pushed the pager left. The fix (pager back exactly where it was), the 10/40 readout and the centered text are still queued for it. I'll check the pager's position on disk when it reports. you never heard of flexbox ???"}
+{"at":"2026-12-04T13:12:43.230Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"and the whole layout is css grid"}
+{"at":"2026-12-04T13:13:09.607Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"move it to the player folder D:\\git-classes\\class-dreso\\player"}
+{"at":"2026-12-04T13:13:48.229Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"i asked for this to be centered ... 10 minutes ago!!!"}
+{"at":"2026-12-04T13:13:50.021Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"\"C:\\Users\\ALEXAN~1\\AppData\\Local\\Temp\\claude-harness-images\\img_20261204_141348.png\""}
+{"at":"2026-12-04T13:17:11.156Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"will you center this fucking text vertically and horizontally now!!!"}
+{"at":"2026-12-04T13:17:28.993Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"in it area"}
+{"at":"2026-12-04T13:18:22.447Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"is this centered for you!!!! \"C:\\Users\\ALEXAN~1\\AppData\\Local\\Temp\\claude-harness-images\\img_20261204_141821.png\""}
+{"at":"2026-12-04T13:18:53.337Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"and the splitter should be draggable"}
+{"at":"2026-12-04T13:18:58.489Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"up / down"}
+{"at":"2026-12-04T13:19:30.076Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"an open should point to where the transcripts are ..."}
+{"at":"2026-12-04T13:19:49.820Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"each transcript and presentation should be a pair"}
+{"at":"2026-12-04T13:20:28.932Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"make a meta file *.trans that we load that points to the presentation and the transcript file"}
+{"at":"2026-12-04T13:21:39.266Z","session":"657fdb4b-d50d-4b18-8f77-ae9aa3ed8b88","text":"sctually i just noticed the player should be moved in that repo D:\\git-classes\\Build Cloud Native Apps"}

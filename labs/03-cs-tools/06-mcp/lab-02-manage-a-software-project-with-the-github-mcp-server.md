@@ -130,9 +130,11 @@ Select **Github MCP Server** (publisher GitHub). It is a ready-made entry: you n
 
 **Connection** shows **Not connected**. Select **Create new connection**; the dialog **Connect to GitHub** opens with an optional **Display name**. Select **Create**: a GitHub sign-in window opens. Sign in with your own GitHub account and authorize the access.
 
+Back in the **Add tool** dialog, the **Add** button in the footer is grey until the connection is connected. Select **Add**: the tool appears in your **Tools** list as "Github MCP Server".
+
 This is the step the lab is about: the connection carries your GitHub identity, so what the agent may do from now on is exactly what your account may do.
 
-> TODO: run the rest of this step and replace this note: the final button after the sign-in (Microsoft Learn names it **Add to agent** in one article and **Add and configure** in another), a check that a second GitHub account gets its own connection, and a screenshot of the GitHub authorization screen.
+> TODO: check that a second GitHub account gets its own connection, and add a screenshot of the GitHub authorization screen.
 
 ### Step 3: Compare the tools with lab 01
 
@@ -140,15 +142,18 @@ Select the new tool in the **Tools** list to open its details page. The **Tools*
 
 Compare it with lab 01. The HR server listed six tools, all written for one purpose. The GitHub server lists many tools across repositories, issues, pull requests and users, and you can switch off the ones you do not want: turn off **Allow all** to get a toggle per tool, select **Save**, and select **Publish**.
 
-Look for the tools of the table above. `projects_list`, `projects_get` and `projects_write` may be missing, because they belong to the `projects` toolset that GitHub switches on or off; Exercise 5 deals with that.
+Look for the tools of the table above. The details page lists 50 tools, all switched on under **Allow all**. `list_issues`, `issue_read`, `issue_write`, `sub_issue_write` and `add_issue_comment` are in the list; `projects_list`, `projects_get` and `projects_write` are not, because the `projects` toolset is off. If the list is empty or incomplete, reload the page; Exercise 5 deals with the missing board tools.
 
-> TODO: add the number of tools the details page shows, whether the three `projects_*` tools are in the list, and a screenshot of the list.
+> TODO: add a screenshot of the tools list. The captured one shows the profile picture of the signed-in user, so take a new one with a neutral profile.
+
 
 ---
 
 ## Exercise 3: Read the project
 
 Select **Publish**, then use the test panel. The agent asks you to connect if the connection is not ready; select **Open connection manager**, connect there and select **Retry**.
+
+> **Note:** The first answers take about 30 seconds each, because the agent first calls the tool and then writes the answer.
 
 The first prompt reads with `list_issues`:
 
@@ -223,9 +228,14 @@ The board tools are only available when the `projects` toolset is on. Ask the ag
 Show the project board Room Booking App of alexander-kastil with all its items and fields.
 ```
 
-If the agent answers with project data from `projects_list`, the toolset is on and you continue below. If it says it has no such tool, use the fallback: add a second tool with the **Add new MCP** tile, with the server name `GitHub MCP Server Projects`, the server URL `https://api.githubcopilot.com/mcp/x/projects` and, as authentication, **OAuth 2.0** with the values of a GitHub OAuth App that your trainer provides.
+With the ready-made server the agent cannot answer this. It replies that it could not retrieve the GitHub Projects board, because the `projects` toolset is off. Add a second tool that serves only that toolset.
 
-> TODO: this fallback is not run. Check whether the ready-made server offers the `projects_*` tools, whether Copilot Studio accepts the `/x/projects` URL, which OAuth 2.0 type and values GitHub needs (the wizard shows a Redirect URL when you save), and who creates the OAuth App for the class; requirements.md does not say. The GitHub documentation describes the `/x/<toolset>` URL and the `X-MCP-Toolsets` header; the wizard has no field for a header.
+1. Select **Add a tool**, then **Add new MCP**. The wizard **Add a Model Context Protocol server** opens.
+1. Enter the server name `GitHub MCP Server Projects`, the server description `Reads and manages the project boards of GitHub repositories` and the server URL `https://api.githubcopilot.com/mcp/x/projects`.
+1. As Authentication select **OAuth 2.0** and as Type **Dynamic discovery**. This type needs no client ID and no secret. Select **Create**.
+1. In the **Add tool** dialog the **Connection** list says "No connections available", because the connection of Exercise 2 is not reused. Select **Create new connection** and sign in with your GitHub account again.
+
+> TODO: this part is not run. Run the new sign-in, check that `projects_list`, `projects_get` and `projects_write` then appear on the details page, run the board prompts below and replace this note. The `X-MCP-Toolsets` header of the GitHub documentation cannot be set in the wizard, so the URL path is the way.
 
 Then move one item, change a field and filter by priority:
 
@@ -251,9 +261,11 @@ Expected: the items for #4, #7 and #12.
 
 ## Exercise 6: Publish to Microsoft 365 Copilot
 
-Select **Channels**, then the **Microsoft 365 and Microsoft Teams** card. Select **Add channel**, tick **Make agent available in Microsoft 365 Copilot**, select **Save**, and select **Publish** again.
+Select **Channels** (in the overflow menu **+7**), then the **Microsoft 365 and Microsoft Teams** card. **Make agent available in Microsoft 365 Copilot** is already ticked; if it is not, tick it.
 
-Then select **See agent in Microsoft 365**. Microsoft 365 Copilot opens with your agent. If it shows an **Add** button, select it.
+Select **Add channel**: the message "The channel was added" appears. **Save** stays grey when nothing changed. Select **Publish** again.
+
+Then select **See agent in Microsoft 365**. A sign-in opens that needs no input and ends on the Microsoft 365 Copilot home page. Find your agent there; if it shows an **Add** button, select it.
 
 Run a prompt such as:
 
@@ -270,7 +282,8 @@ You are asked to connect again. That is expected: the connection you created in 
 
 Expected: the agent lists #4, #6, #7 and #8.
 
-> TODO: the connection steps are taken from lab 01, where they were run against a server without authentication. Run them against the GitHub MCP server and correct the dialog names, and add a screenshot of the GitHub authorization screen in Microsoft 365 Copilot.
+> TODO: not run. After the last step the agent did not show up under Agents or in a plugin search within a minute and a reload, so the chat could not be tested. Check the agent's availability in Microsoft 365 Copilot, run the prompt, correct the dialog names of the connection steps (they come from lab 01, where the server needs no sign-in) and add a screenshot of the GitHub authorization screen.
+
 
 ---
 
@@ -288,7 +301,7 @@ Expected: the agent lists #4, #6, #7 and #8.
 | Symptom | Cause |
 | --- | --- |
 | The GitHub sign-in window does not open or ends in an error | The browser blocks the popup; allow popups for Copilot Studio and select **Create** again |
-| The agent says it has no tool for the project board | The `projects` toolset is off; add the `/x/projects` tool of Exercise 5, and make sure the sign-in included the `project` scope |
+| The agent says it has no tool for the project board | The `projects` toolset is off; add the `/x/projects` tool of Exercise 5 |
 | A write returns 403 or "Resource not accessible" | Your GitHub account has no write access to the repository or the board; ask the owner to add you as a collaborator, and for the board in **Settings > Manage access** with the Write role |
 | The agent creates or closes an issue without asking | The instructions lack the confirmation rule; add it in Exercise 1 and publish again |
 | The agent never calls a tool | The agent was not published after adding the tool, generative orchestration is off, or the connection is missing |

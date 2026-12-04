@@ -130,9 +130,11 @@ Wählen Sie **Github MCP Server** (Publisher GitHub). Das ist ein vorgefertigter
 
 **Connection** zeigt **Not connected**. Wählen Sie **Create new connection**; der Dialog **Connect to GitHub** öffnet sich mit einem optionalen **Display name**. Wählen Sie **Create**: Ein GitHub-Anmeldefenster öffnet sich. Melden Sie sich mit Ihrem eigenen GitHub Account an und autorisieren Sie den Zugriff.
 
+Im Dialog **Add tool** ist die Schaltfläche **Add** in der Fußzeile grau, bis die Connection verbunden ist. Wählen Sie **Add**: Das Tool erscheint in Ihrer Liste **Tools** als "Github MCP Server".
+
 Das ist der Schritt, um den es in diesem Lab geht: Die Connection trägt Ihre GitHub-Identität, deshalb darf der Agent ab jetzt genau das, was Ihr Account darf.
 
-> TODO: Den Rest dieses Schritts durchlaufen und diese Notiz ersetzen: die letzte Schaltfläche nach der Anmeldung (Microsoft Learn nennt sie in einem Artikel **Add to agent** und in einem anderen **Add and configure**), die Prüfung, dass ein zweiter GitHub Account eine eigene Connection erhält, und ein Screenshot des GitHub-Autorisierungsbildschirms.
+> TODO: Prüfen, dass ein zweiter GitHub Account eine eigene Connection erhält, und einen Screenshot des GitHub-Autorisierungsbildschirms ergänzen.
 
 ### Schritt 3: Die Tools mit Lab 01 vergleichen
 
@@ -140,15 +142,18 @@ Wählen Sie das neue Tool in der Liste **Tools**, um seine Detailseite zu öffne
 
 Vergleichen Sie das mit Lab 01. Der HR Server listete sechs Tools, alle für einen einzigen Zweck geschrieben. Der GitHub Server listet viele Tools für Repositories, Issues, Pull Requests und User, und Sie können die ausschalten, die Sie nicht möchten: Schalten Sie **Allow all** aus, um einen Schalter pro Tool zu erhalten, wählen Sie **Save** und wählen Sie **Publish**.
 
-Suchen Sie die Tools der Tabelle oben. `projects_list`, `projects_get` und `projects_write` können fehlen, weil sie zum Toolset `projects` gehören, das GitHub ein- oder ausschaltet; Übung 5 behandelt das.
+Suchen Sie die Tools der Tabelle oben. Die Detailseite listet 50 Tools, alle eingeschaltet unter **Allow all**. `list_issues`, `issue_read`, `issue_write`, `sub_issue_write` und `add_issue_comment` stehen in der Liste; `projects_list`, `projects_get` und `projects_write` fehlen, weil das Toolset `projects` aus ist. Ist die Liste leer oder unvollständig, laden Sie die Seite neu; Übung 5 behandelt die fehlenden Board-Tools.
 
-> TODO: Die Anzahl der Tools auf der Detailseite ergänzen, ob die drei `projects_*` Tools in der Liste stehen, und einen Screenshot der Liste.
+> TODO: Einen Screenshot der Tool-Liste ergänzen. Der aufgenommene zeigt das Profilbild des angemeldeten Users, nehmen Sie also einen neuen mit einem neutralen Profil auf.
+
 
 ---
 
 ## Übung 3: Das Projekt lesen
 
 Wählen Sie **Publish** und nutzen Sie dann das Test Panel. Der Agent bittet Sie, sich zu verbinden, falls die Connection noch nicht bereit ist; wählen Sie **Open connection manager**, verbinden Sie sich dort und wählen Sie **Retry**.
+
+> **Hinweis:** Die ersten Antworten dauern etwa 30 Sekunden, weil der Agent zuerst das Tool aufruft und dann die Antwort schreibt.
 
 Der erste Prompt liest mit `list_issues`:
 
@@ -223,9 +228,14 @@ Die Board-Tools sind nur verfügbar, wenn das Toolset `projects` eingeschaltet i
 Show the project board Room Booking App of alexander-kastil with all its items and fields.
 ```
 
-Antwortet der Agent mit Projektdaten aus `projects_list`, ist das Toolset an, und Sie machen unten weiter. Sagt er, er habe kein solches Tool, nutzen Sie den Ausweg: Fügen Sie mit der Kachel **Add new MCP** ein zweites Tool hinzu, mit dem Server name `GitHub MCP Server Projects`, der Server URL `https://api.githubcopilot.com/mcp/x/projects` und als Authentication **OAuth 2.0** mit den Werten einer GitHub OAuth App, die Ihr Trainer bereitstellt.
+Mit dem vorgefertigten Server kann der Agent das nicht beantworten. Er antwortet, dass er das GitHub Projects Board nicht abrufen konnte, weil das Toolset `projects` aus ist. Fügen Sie ein zweites Tool hinzu, das nur dieses Toolset bereitstellt.
 
-> TODO: Dieser Ausweg ist nicht durchlaufen. Prüfen, ob der vorgefertigte Server die `projects_*` Tools anbietet, ob Copilot Studio die URL `/x/projects` akzeptiert, welchen OAuth 2.0 Typ und welche Werte GitHub braucht (der Wizard zeigt beim Speichern eine Redirect URL) und wer die OAuth App für den Kurs anlegt; requirements.md sagt dazu nichts. Die GitHub-Dokumentation beschreibt die URL `/x/<toolset>` und den Header `X-MCP-Toolsets`; der Wizard hat kein Feld für einen Header.
+1. Wählen Sie **Add a tool**, dann **Add new MCP**. Der Wizard **Add a Model Context Protocol server** öffnet sich.
+1. Geben Sie den Server name `GitHub MCP Server Projects`, die Server description `Reads and manages the project boards of GitHub repositories` und die Server URL `https://api.githubcopilot.com/mcp/x/projects` ein.
+1. Wählen Sie als Authentication **OAuth 2.0** und als Type **Dynamic discovery**. Dieser Typ braucht weder eine Client ID noch ein Secret. Wählen Sie **Create**.
+1. Im Dialog **Add tool** meldet die Liste **Connection** "No connections available", weil die Connection aus Übung 2 nicht wiederverwendet wird. Wählen Sie **Create new connection** und melden Sie sich erneut mit Ihrem GitHub Account an.
+
+> TODO: Dieser Teil ist nicht durchlaufen. Die neue Anmeldung durchführen, prüfen, dass `projects_list`, `projects_get` und `projects_write` danach auf der Detailseite erscheinen, die Board-Prompts unten ausführen und diese Notiz ersetzen. Der Header `X-MCP-Toolsets` aus der GitHub-Dokumentation lässt sich im Wizard nicht setzen, deshalb ist der URL-Pfad der Weg.
 
 Verschieben Sie dann einen Eintrag, ändern Sie ein Feld und filtern Sie nach Priorität:
 
@@ -251,11 +261,13 @@ Erwartet: die Einträge für #4, #7 und #12.
 
 ## Übung 6: In Microsoft 365 Copilot veröffentlichen
 
-Wählen Sie **Channels** und dann die Karte **Microsoft 365 and Microsoft Teams**. Wählen Sie **Add channel**, setzen Sie das Häkchen bei **Make agent available in Microsoft 365 Copilot**, wählen Sie **Save** und wählen Sie erneut **Publish**.
+Wählen Sie **Channels** (im Überlaufmenü **+7**) und dann die Karte **Microsoft 365 and Microsoft Teams**. **Make agent available in Microsoft 365 Copilot** ist bereits angehakt; ist es das nicht, setzen Sie das Häkchen.
 
-Wählen Sie dann **See agent in Microsoft 365**. Microsoft 365 Copilot öffnet sich mit Ihrem Agent. Zeigt Microsoft 365 Copilot eine Schaltfläche **Add**, wählen Sie sie.
+Wählen Sie **Add channel**: Die Meldung "The channel was added" erscheint. **Save** bleibt grau, wenn sich nichts geändert hat. Wählen Sie erneut **Publish**.
 
-Führen Sie einen Prompt aus wie:
+Wählen Sie dann **See agent in Microsoft 365**. Eine Anmeldung öffnet sich, die keine Eingabe braucht, und endet auf der Startseite von Microsoft 365 Copilot. Suchen Sie dort Ihren Agent; zeigt er eine Schaltfläche **Add**, wählen Sie sie.
+
+Führen Sie einen Prompt aus wie:Führen Sie einen Prompt aus wie:
 
 ```text
 Which issues are open in milestone Sprint 2?
@@ -270,7 +282,8 @@ Sie werden erneut aufgefordert, sich zu verbinden. Das ist so gewollt: Die Conne
 
 Erwartet: Der Agent listet #4, #6, #7 und #8.
 
-> TODO: Die Schritte für die Connection stammen aus Lab 01, wo sie gegen einen Server ohne Authentication gelaufen sind. Gegen den GitHub MCP Server durchlaufen, die Dialognamen korrigieren und einen Screenshot des GitHub-Autorisierungsbildschirms in Microsoft 365 Copilot ergänzen.
+> TODO: Nicht durchlaufen. Nach dem letzten Schritt tauchte der Agent innerhalb einer Minute und nach einem Neuladen weder unter Agents noch in einer Plugin-Suche auf, der Chat ließ sich also nicht testen. Die Verfügbarkeit des Agents in Microsoft 365 Copilot prüfen, den Prompt ausführen, die Dialognamen der Connection-Schritte korrigieren (sie stammen aus Lab 01, wo der Server keine Anmeldung braucht) und einen Screenshot des GitHub-Autorisierungsbildschirms ergänzen.
+
 
 ---
 
@@ -288,7 +301,7 @@ Erwartet: Der Agent listet #4, #6, #7 und #8.
 | Symptom | Ursache |
 | --- | --- |
 | Das GitHub-Anmeldefenster öffnet sich nicht oder endet mit einem Fehler | Der Browser blockiert das Popup; erlauben Sie Popups für Copilot Studio und wählen Sie erneut **Create** |
-| Der Agent sagt, er habe kein Tool für das Project Board | Das Toolset `projects` ist aus; fügen Sie das Tool `/x/projects` aus Übung 5 hinzu und stellen Sie sicher, dass die Anmeldung den Scope `project` enthielt |
+| Der Agent sagt, er habe kein Tool für das Project Board | Das Toolset `projects` ist aus; fügen Sie das Tool `/x/projects` aus Übung 5 hinzu |
 | Ein Schreibzugriff liefert 403 oder "Resource not accessible" | Ihr GitHub Account hat keinen Schreibzugriff auf das Repository oder das Board; bitten Sie den Eigentümer, Sie als Collaborator hinzuzufügen, und für das Board unter **Settings > Manage access** mit der Rolle Write |
 | Der Agent legt ein Issue an oder schließt es, ohne zu fragen | In den Instructions fehlt die Bestätigungsregel; ergänzen Sie sie in Übung 1 und veröffentlichen Sie erneut |
 | Der Agent ruft nie ein Tool auf | Der Agent wurde nach dem Hinzufügen des Tools nicht veröffentlicht, die Generative Orchestration ist aus, oder die Connection fehlt |
