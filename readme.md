@@ -10,7 +10,7 @@ Copilot Studio Basics teaches you to create and configure Standard agents, groun
 
 Microsoft Copilot harness agents come next, built side by side with the Standard agents of the earlier modules: the unified Build surface and its orchestrator, Agent Skills in the open SKILL.md format, tools, MCP, and the Workflows designer, grounding with Work IQ, Foundry IQ, and Fabric IQ, testing agents with evaluations, and building apps. 
 
-You then run and govern what you build: monitoring and evaluations, publishing and channels, environments, ALM with solutions, pipelines and Git, and Agent 365 in the Microsoft 365 admin center, each for Standard and Copilot harness agents. Optionally you hand the authoring itself to a coding agent: Claude Code with the Copilot Studio plugins clones an agent to `.mcs.yml` files, adds and validates a topic, publishes and tests it, and migrates a Standard agent to the Microsoft Copilot harness, all from the terminal and every change a file you can diff.
+You then publish and maintain what you build: environments and solutions, Microsoft channels, ALM, and source control. Finally you hand the authoring itself to a coding agent: Claude Code with the Copilot Studio plugins clones an agent to `.mcs.yml` files, adds and validates a topic, publishes and tests it, and migrates a Standard agent to the Microsoft Copilot harness, all from the terminal and every change a file you can diff.
 
 ## Duration
 
@@ -32,7 +32,7 @@ You then run and govern what you build: monitoring and evaluations, publishing a
 | --- | --- |
 | [Module 1:Introduction to Copilot Cowork & Copilot Studio](demos/01-intro/readme.md) | 3 |
 | [Module 3: Copilot Studio Basics](demos/02-cs-basics/readme.md) | 6 |
-| [Module 4: Extending Copilot Studio Agents with Tools](demos/03-cs-tools/readme.md) | 7 |
+| [Module 4: Extending Copilot Studio Agents with Tools](demos/03-cs-tools/readme.md) | 6 |
 | [Module 5: Autonomous & Multi-Agent Copilot Studio Agents](demos/04-agents-in-depth/readme.md) | 5 |
 | [Module 6: Publishing & Maintaining Copilot Studio Agents](demos/05-maintaining/readme.md) | 5 |
 | [Module 2: Microsoft 365 Copilot Cowork](demos/06-cowork/readme.md) | 7 |
@@ -55,7 +55,7 @@ You then run and govern what you build: monitoring and evaluations, publishing a
 | 14:15 to 14:30 | Break | break |
 | 14:30 to 16:10 | Module 4 (theory) | theory |
 | 16:10 to 16:20 | [Lab: Invoke Prompts from a Copilot Studio Agent](labs/03-cs-tools/01-prompts/lab-01-build-a-prompt-tool.md) | lab |
-| 16:20 to 16:35 | [Lab: Define Tools with Power Platform Connectors](labs/03-cs-tools/03-connectors/lab-01-connector-and-flow-tools.md) | lab |
+| 16:20 to 16:35 | [Lab: Define Tools with Power Platform Connectors](labs/03-cs-tools/02-connectors/lab-01-connector-and-flow-tools.md) | lab |
 
 ### Day 2: Integrations, Advanced Agents & Testing
 
@@ -63,8 +63,8 @@ You then run and govern what you build: monitoring and evaluations, publishing a
 | --- | --- | --- |
 | 09:00 to 10:10 | Module 4 continued (theory) | theory |
 | 10:10 to 10:25 | Break | break |
-| 10:25 to 11:15 | [Lab: Call a Secured REST API from an Agent](labs/03-cs-tools/05-rest-api/lab-01-call-a-secured-rest-api.md) | lab |
-| 11:15 to 11:55 | [Lab: Give an Agent MCP Tools](labs/03-cs-tools/07-mcp/01-own-mcp-server/lab-01-give-an-agent-mcp-tools.md) | lab |
+| 10:25 to 11:15 | [Lab: Call a Secured REST API from an Agent](labs/03-cs-tools/04-rest-api/lab-01-call-a-secured-rest-api.md) | lab |
+| 11:15 to 11:55 | Lab: Give an Agent MCP Tools | lab |
 | 11:55 to 12:55 | Lunch | lunch |
 | 12:55 to 14:05 | Module 5 (theory) | theory |
 | 14:05 to 14:20 | Break | break |
@@ -78,7 +78,7 @@ You then run and govern what you build: monitoring and evaluations, publishing a
 | Time | Item | Type |
 | --- | --- | --- |
 | 09:00 to 09:25 | [Lab: Evaluate a Standard Agent with Test Sets](labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md) | lab |
-| 09:25 to 09:35 | Module 6 continued (theory) | theory |
+| 09:25 to 09:35 | Module 7 (theory) | theory |
 | 09:35 to 10:30 | Module 2 (theory) | theory |
 | 10:30 to 10:45 | Break | break |
 | 10:45 to 11:35 | Module 2 continued (theory) | theory |

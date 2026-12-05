@@ -164,7 +164,7 @@ Expected: the node shows `claimID` set to the formula, and the variable type is 
 
 ## Exercise 4: Turn the card dates into timestamps
 
-An `Input.Date` field returns a plain date such as `2026-11-03`. A Dataverse **Date and time** column takes a full ISO 8601 timestamp, so each date gets a time and a UTC marker appended with the `&` operator.
+An `Input.Date` field returns a plain date such as `2026-11-03`. A Dataverse **Date and time** column, which the next demo writes to, takes a full ISO 8601 timestamp, so each date gets a time and a UTC marker appended with the `&` operator.
 
 1. Add a **Set a variable value** node that creates `departureDateIso` with this formula.
 
@@ -243,3 +243,5 @@ You rebuilt the expense pilot as CS-Travel Expense Refund and turned raw card in
 - collect several values at once with an **Ask with Adaptive Card** node pasted as JSON
 - generate an identifier with `Text(GUID())` and build strings with `&`
 - check formula results in the **Test** tab of the **Variables** panel
+
+Next, Save Expense Claims to Dataverse writes this claim to a Dataverse table through an agent flow.

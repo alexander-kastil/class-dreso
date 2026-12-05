@@ -2,7 +2,7 @@
 
 An advanced agent has many moving parts: a planner that picks between topics, tools, knowledge and other agents, connected agents that each run their own logic, and settings such as web search that quietly change where an answer comes from. Any of them can break a reply that worked yesterday, and none of them tells you when it does. Evaluation turns "it seemed fine when I tried it" into a repeatable score you can compare before and after every change. This topic teaches test sets, test methods, the user profile, reading a run, and finding the component behind a failing case.
 
-Most of the topic walks the **Evaluation** tab of a Standard agent (Learn: standard harness), which carries the banner "This AI feature is currently in preview". Microsoft Copilot harness agents have their own **Evaluate** tab, also in preview, with the same test method family and tighter limits; [The Evaluate tab of a Copilot harness agent](#the-evaluate-tab-of-a-copilot-harness-agent) lists the differences.
+Most of the topic walks the **Evaluation** tab of a Standard agent (Learn: standard harness), which carries the banner "This AI feature is currently in preview". Microsoft Copilot harness agents have their own **Evaluate** tab, also in preview, with the same test method family and tighter limits; [The Evaluate tab of a Copilot harness agent](#the-evaluate-tab-of-a-copilot-harness-agent) lists the differences. The full **Evaluate** tab is taught in Test and Evaluate Copilot Studio Agents.
 
 ## Why chat-pane testing stops working
 

@@ -121,3 +121,5 @@ You took CS-HR Buddy live with the same sign-in, channels and connect setting as
 - publish a Standard agent, connect the channel and install it for yourself
 - share an agent for chat with a group and list it in the Teams app store without admin approval
 - roll out a change with one publish and force the new version with `start over`
+
+Next, Using Advanced Channels: WhatsApp, Web & Direct Line takes agents beyond Teams and Microsoft Copilot.

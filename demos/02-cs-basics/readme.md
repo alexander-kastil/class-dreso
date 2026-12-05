@@ -38,7 +38,7 @@ Standard agents are the ones many clients run in production today: you pick **Ag
 | [Collect Input with Adaptive Cards](../../labs/02-cs-basics/05-adaptive-cards/lab-01-collect-input-with-adaptive-cards.md) | A candidate's data collected in an Adaptive Card and confirmed with a formula card |
 | [Publish the HR Agent to Teams and Microsoft 365 Copilot](../../labs/02-cs-basics/06-publishing/lab-01-publish-to-teams-and-copilot.md) | The HR agent in Teams, plus a declarative agent with knowledge and a tool in Microsoft 365 Copilot Chat |
 
-Environments and solutions are taught in [Publishing, Maintaining & Governing Copilot Studio Agents](../05-maintaining/readme.md).
+Environments, solutions and advanced channels are taught in [Publishing, Maintaining & Governing Copilot Studio Agents](../05-maintaining/readme.md).
 
 ## Links & Resources
 

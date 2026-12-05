@@ -2,7 +2,7 @@
 
 An agent that only answers in the test panel helps nobody. Publishing makes your latest draft the live version, and channels decide where people meet it: in a Teams chat, in Microsoft 365 Copilot, on a SharePoint site, or on a web page. For most internal agents the first channel is Microsoft 365 and Microsoft Teams, because employees already work there and sign in with their Microsoft accounts.
 
-This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Moving agents between environments belongs to [Publishing, Environments & ALM](../../05-maintaining/03-publishing-environments-alm/readme.md).
+This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Advanced channels such as WhatsApp, mobile apps and Direct Line belong to Using Advanced Channels: WhatsApp, Web & Direct Line, and moving agents between environments to [Publishing, Environments & ALM](../../05-maintaining/03-publishing-environments-alm/readme.md).
 
 ![Publish registers the agent in the environment; adding the Teams + Microsoft 365 channel and copying the link from the availability options brings it into a chat in Microsoft Teams.](../pptx/images/06-01-publish-to-teams.svg)
 

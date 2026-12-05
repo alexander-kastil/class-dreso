@@ -185,4 +185,4 @@ You gave CS-Food Stock Buddy a prompt that turns demand and stock into order qua
 - hold stand-in data in a named **Set a variable value** node
 - feed a prompt from a topic with `JSON()` and read its answer from the output record's `text` field
 
-Next, the [REST API](../05-rest-api/readme.md) topic connects CS-Food Stock Buddy to the live food catalog and replaces Set sample stock with real stock.
+Next, the [REST API](../04-rest-api/readme.md) topic connects CS-Food Stock Buddy to the live food catalog and replaces Set sample stock with real stock.

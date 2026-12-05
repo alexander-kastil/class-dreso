@@ -1,6 +1,6 @@
 # Publishing & Maintaining Copilot Studio Agents
 
-Building an agent is only half the job; this module covers everything that happens after it works on your screen. You watch a published agent in production and trace a bad session to its cause, prove each fix with an evaluation, publish to the channels where people already work, give every stage its own environment, move the agent between them with solutions, pipelines and Git, and govern the whole agent estate in the Microsoft 365 admin center. Every topic covers Standard agents and Microsoft Copilot harness agents side by side; the last topic, building agents with coding agents, is optional.
+Building an agent is only half the job; this module covers everything that happens after it works on your screen. You watch a published agent in production and trace a bad session to its cause, prove each fix with an evaluation, publish to the channels where people already work, give every stage its own environment, move the agent between them with solutions, pipelines and Git, and govern the whole agent estate in the Microsoft 365 admin center. Topics 1 to 5 cover Standard agents and Microsoft Copilot harness agents side by side; the last topic, advanced channels for Standard agents, is optional.
 
 ## Topics
 
@@ -10,7 +10,8 @@ Building an agent is only half the job; this module covers everything that happe
 | 2 | [Agent Evaluation: Test Sets & Test Methods](02-evaluations/readme.md) | Test sets and their CSV template, the test methods, the user profile, reading a run and its activity, tracing a failing case to the component behind it, and the Evaluate tab of a Copilot harness agent |
 | 3 | [Publishing, Environments & ALM](03-publishing-environments-alm/readme.md) | The publish action, authentication and the channels of each harness, the organization's catalog, environment types and strategy, what each harness needs from its environment, routing, environment groups and advanced connector policies, custom solutions, managed versus unmanaged, pipelines, Dataverse Git integration and the Copilot Studio CLI |
 | 4 | [Agent 365: Agent Registry & Governance](04-agent-365/readme.md) | The Agents pages of the Microsoft 365 admin center: registry, requests and approvals, agent identity, the tools registry, automations, spend and the security integrations |
-| 5 | [Agentic Building: Copilot Studio Plugins for Coding Agents](05-agentic-building/readme.md) (optional) | Authoring, validating, pushing and testing agents from Claude Code with the `copilot-studio` and `mcs-assistant` plugins, and migrating a Standard agent to the Microsoft Copilot harness |
+| 5 | [Agentic Building: Copilot Studio Plugins for Coding Agents](05-agentic-building/readme.md) | Authoring, validating, pushing and testing agents from Claude Code with the `copilot-studio` and `mcs-assistant` plugins, and migrating a Standard agent to the Microsoft Copilot harness |
+| 6 | Using Advanced Channels: WhatsApp, Web & Direct Line (optional) | The demo and live website, web channel security, Direct Line for custom apps, and WhatsApp with its limits |
 
 ## The Lifecycle at a Glance
 

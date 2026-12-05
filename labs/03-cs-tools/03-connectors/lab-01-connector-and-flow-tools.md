@@ -1,7 +1,5 @@
 # Define Tools with Power Platform Connectors
 
-**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
-
 In this lab, you'll learn how to create Tools in Microsoft Copilot Studio. Tools are another core building block of an agent. With tools you can extend the capabilities of your agent by adding support for external Power Platform connectors (native or custom), external REST APIs, Power Automate flows, MCP (Model Context Protocol) servers, etc.
 
 
@@ -44,17 +42,17 @@ Expected: the **Overview** tab of HR Agent shows the description and the instruc
 
 In this exercise you are going to enhance the HR Agent to use Excel Online to retrieve a hypotethical list of candidates from an Excel spreadsheet stored in a SharePoint Online document library. Then you will add a tool to consume a Power Automate flow that can add new candidates to the same spreadsheet.
 
-![The HR agent in Copilot Studio with two tools: List HR candidates reads Candidates_Table through Excel Online (Business), and the agent flow behind Insert new candidate for HR adds a row to the same table. Generative orchestration can call both tools; the topic Add a new candidate to Excel calls the insert tool.](_images/hr-agent-excel-tools-overview.svg)
+![The HR agent in Copilot Studio with two tools: List HR candidates reads Candidates_Table through Excel Online (Business), and the agent flow behind Insert new candidate for HR adds a row to the same table. Generative orchestration can call both tools; the topic Add a new candidate to Excel calls the insert tool.](../02-connectors/_images/hr-agent-excel-tools-overview.svg)
 
 ### Step 1: Consuming a Power Platform connector
 
 To create a new tool, in the upper side of the screen select the 1️⃣ **Tools** tab, then select 2️⃣ **+ Add a tool** to start creating a new tool.
 
-![The interface of Microsoft Copilot Studio when creating a new tool. There is the **Tools** tab highlighted, with the **+ Add a tool** command.](_images/create-action-excel-connector-01.png)
+![The interface of Microsoft Copilot Studio when creating a new tool. There is the **Tools** tab highlighted, with the **+ Add a tool** command.](../02-connectors/_images/create-action-excel-connector-01.png)
 
 A dialog window titled **Add tool** pops up allowing you to choose what kind of tool to create. By default, the **Popular** tab shows tools like those that allow you to interact with Excel Online content or other common services. 
 
-![The interface of Microsoft Copilot Studio when creating a new tool. There is the list of "Featured" tools and the command "+ New tool" to create a new tool.](_images/create-action-excel-connector-02a.png)
+![The interface of Microsoft Copilot Studio when creating a new tool. There is the list of "Featured" tools and the command "+ New tool" to create a new tool.](../02-connectors/_images/create-action-excel-connector-02a.png)
 
 You can also create a new tool from scratch with the **Add new** tiles **Computer use**, **Workflows**, **Prompt** and **MCP**; **See more** adds **REST API** and **Custom connector**. The options are:
 
@@ -65,17 +63,17 @@ You can also create a new tool from scratch with the **Add new** tiles **Compute
 - REST API: allows consuming an external REST API. You can find additional details [here](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-rest-api).
 - Model Context Protocol: to consume tools from an external Model Context Protocol (MCP) server.
 
-![The dialog to create a new tool with the available options: Prompt, Agent flow, Custom connector, REST API, Model Context Protocol. There is also a "Back" command to go back to the Featured tools.](_images/create-action-excel-connector-02.png)
+![The dialog to create a new tool with the available options: Prompt, Agent flow, Custom connector, REST API, Model Context Protocol. There is also a "Back" command to go back to the Featured tools.](../02-connectors/_images/create-action-excel-connector-02.png)
 
 If you don't find the option you are looking for in the list of popular items, simply switch to the **All** group and search by text what you are looking for.
 
 To complete the current step, choose the tool **Excel Online (Business)** and then select **List rows present in a table**. If no connection is preselected, open the **Connection** dropdown, select **Create new connection** and then **Create**. A **Connect to Excel Online (Business)** dialog asks for an optional **Display name**, and then an account picker opens.
 
-![The dialog to connect to the target Power Platform connector with details about the connection, if any, or a button to create a new connection. There is also a back button to start over.](_images/create-action-excel-connector-03.png)
+![The dialog to connect to the target Power Platform connector with details about the connection, if any, or a button to create a new connection. There is also a back button to start over.](../02-connectors/_images/create-action-excel-connector-03.png)
 
 You will need to login with your account and to allow access to Excel Online (Business). Once the connection is configured, select **Add and configure** to add the tool and open its settings.
 
-![The dialog to add the actual tool to the agent. There are commands to **Add to agent** or **Add and configure** the tool. There is also a back button to start over.](_images/create-action-excel-connector-03b.png)
+![The dialog to add the actual tool to the agent. There are commands to **Add to agent** or **Add and configure** the tool. There is also a back button to start over.](../02-connectors/_images/create-action-excel-connector-03b.png)
 
 Next, you get a page to configure the actual tool. You need to provide:
 
@@ -95,7 +93,7 @@ The whole class shares one library and this lab writes rows into the file, so re
 
 Now go back to Microsoft Copilot Studio and finalize the tool configuration.
 
-![The dialog to configure the tool with the Name, description, inputs, and completion.](_images/create-action-excel-connector-04.png)
+![The dialog to configure the tool with the Name, description, inputs, and completion.](../02-connectors/_images/create-action-excel-connector-04.png)
 
 Use the following settings:
 
@@ -105,7 +103,7 @@ Use the following settings:
 Then select **Inputs** in the sections on the left and start configuring the input arguments.
 By default, all the mandatory input arguments have been configured so that their value will be `Dynamically fill with AI` as you can notice in the **Fill using** column of each input argument.
 
-![The tab to configure the input arguments of the tool. There is a list of arguments with specific settings for each of them and with "Fill as" with value "Dynamically fill with AI".](_images/create-action-excel-connector-05.png)
+![The tab to configure the input arguments of the tool. There is a list of arguments with specific settings for each of them and with "Fill as" with value "Dynamically fill with AI".](../02-connectors/_images/create-action-excel-connector-05.png)
 
 **Location**, **Document Library** and **File** already default to `Custom value`; only **Table** starts as `Dynamically fill with AI`. Select its **Fill using** setting and switch it to `Custom value` too, so that all of the input arguments have static values.
 
@@ -118,7 +116,7 @@ Use the following static values:
 
 You can browse the sites, libraries, files, and tables through the native UI of Microsoft Copilot Studio.
 
-![The tab to configure the input arguments of the tool. There is a list of arguments with specific settings for each of them.](_images/create-action-excel-connector-06.png)
+![The tab to configure the input arguments of the tool. There is a list of arguments with specific settings for each of them.](../02-connectors/_images/create-action-excel-connector-06.png)
 
 Now select the **Save** button in the upper right corner of the screen to save the updated tool.
 
@@ -136,11 +134,11 @@ Something really nice of Copilot Studio when using the generative orchestration 
 
 Since the Power Platform connector requires a valid connection in place, the test panel can show a **Connect to continue** card with **Allow** and **Cancel** before the agent consumes the external data source. If it appears, select **Allow**.
 
-![The agent serving the suggested prompt. There is the Activity map in the main body of the page, with all the manually defined input arguments. There is also, in the test panel a prompt to connect to the external connector.](_images/create-action-excel-connector-09.png)
+![The agent serving the suggested prompt. There is the Activity map in the main body of the page, with all the manually defined input arguments. There is also, in the test panel a prompt to connect to the external connector.](../02-connectors/_images/create-action-excel-connector-09.png)
 
 With the connection from Step 1 already in place, **Allow** runs the tool right away and no new browser tab opens.
 
-![The test panel with the output of the tool showing a list of candidates retrieved from the Excel spreadsheet.](_images/create-action-excel-connector-10.png)
+![The test panel with the output of the tool showing a list of candidates retrieved from the Excel spreadsheet.](../02-connectors/_images/create-action-excel-connector-10.png)
 
 Well done, so far! You can now move to the next step.
 
@@ -150,11 +148,11 @@ In this step you are going to create a tool to consume a Power Automate flow. Le
 
 To create such a tool, in the upper side of the screen select the **Tools** tab, then select **+ Add a tool** to start creating a new tool. This time, select the **Add new Workflows** tile. A new page will be opened, navigating to a the **Agent flows** designer and rendering a new flow.
 
-![The initial design of the Agent flow to define a custom tool for an agent. There is a trigger action with name "When an agent calls the flow" and there is a closing action with name "Respond to the agent".](_images/create-action-flow-connector-01.png)
+![The initial design of the Agent flow to define a custom tool for an agent. There is a trigger action with name "When an agent calls the flow" and there is a closing action with name "Respond to the agent".](../02-connectors/_images/create-action-flow-connector-01.png)
 
 The flow has an initial triggering action with name `When an agent calls the flow` and a final action with name `Respond to the agent`. The overall idea is that you can define your own business process between these two flow actions and the Copilot Studio tool will trigger the business process for you, eventually providing one or more input arguments and providing a response back to the agent. Select the first action to edit it: the trigger expands inline, and **Open panel** on an action shows its parameters and its code view. You can configure a set of input arguments for the flow, so that Copilot Studio will be able to feed the flow through the action upon activation.
 
-![The properties of the trigger action with four input arguments for firstname, lastname, role, and expertise. There is also the list of supported type for input arguments.](_images/create-action-flow-connector-02.png)
+![The properties of the trigger action with four input arguments for firstname, lastname, role, and expertise. There is also the list of supported type for input arguments.](../02-connectors/_images/create-action-flow-connector-02.png)
 
 For the sake of being able to add new candidates, add four input parameters to the trigger one by one with **Add an input** > **Text**, and give each one a description such as `The candidate's first name`, so that the agent fills the right value into each input:
 
@@ -168,7 +166,7 @@ Configure the new flow action in order to target the Excel spreadsheet with the 
 
 Rename the action into `Add new candidate row`. In the following screenshot you can see how the action is configured.
 
-![The properties of the flow action to add a new row to the Excel spreadsheet table. There are the coordinates of the target file and the column fields mapping to the input argument of the triggering action invoked by Copilot.](_images/create-action-flow-connector-03.png)
+![The properties of the flow action to add a new row to the Excel spreadsheet table. There are the coordinates of the target file and the column fields mapping to the input argument of the triggering action invoked by Copilot.](../02-connectors/_images/create-action-flow-connector-03.png)
 
 Now select the final action `Respond to the agent`, edit its properties and add an output parameter with **Add an output** > **Text** with name `Result`. Set the value of the output parameter to a formula that renders a message like the following one, and press **Tab** after you enter it, because **Save draft** drops a value that still has the focus:
 
@@ -176,13 +174,13 @@ Now select the final action `Respond to the agent`, edit its properties and add 
 The candidate @{triggerBody()?['text']} @{triggerBody()?['text_1']} was inserted into the HR Excel spreadsheet as @{triggerBody()?['text_2']} with expertise @{triggerBody()?['text_3']}.
 ```
 
-![The properties of the flow action `Respond to the agent`. There is an output parameter with a calculated value based on the input parameters provided and confirming that the candidate was inserted into the target list.](_images/create-action-flow-connector-04.png)
+![The properties of the flow action `Respond to the agent`. There is an output parameter with a calculated value based on the input parameters provided and confirming that the candidate was inserted into the target list.](../02-connectors/_images/create-action-flow-connector-04.png)
 
 Now **Save draft**, update the name of the flow in the **Overview** tab with **Details** > **Edit** (after the first save the flow is still named **Untitled**, and its trigger is named `manual`).
 
 You can use a name like for example `Insert new candidate for HR`. Publish the flow and go back to the agent where you were editing the tool. Open again the dialog window to add a new tool, select **Workflows** as the filter and you will be able to see the new Agent flow that you just created. If not, try searching for its name.
 
-![The list of tools with the new flow available in the group of **Workflows** items.](_images/create-action-flow-connector-05.png)
+![The list of tools with the new flow available in the group of **Workflows** items.](../02-connectors/_images/create-action-flow-connector-05.png)
 
 Select the new tool, in the next dialog window select **Add and configure** to configure its settings as like as you did in Step 1, and play with it. For example, use the following settings:
 
@@ -199,7 +197,7 @@ the lastname is White, the role is "HR Administrator", and the expertise is "Com
 
 As like as it was with the previous Step, the first time you use the tool you need to connect to Excel Online in order to consume the connector. If that is the case, select **Allow** on the **Connect to continue** card to execute the actual tool.
 
-![The Activity map while invoking the new tool. The agent is prompting the user to connect and then retry invoking the tool.](_images/create-action-flow-connector-06.png)
+![The Activity map while invoking the new tool. The agent is prompting the user to connect and then retry invoking the tool.](../02-connectors/_images/create-action-flow-connector-06.png)
 
 After the execution of the tool, you will see the agent replying back to you with the response message that you defined in the Power Automate flow. Moreover, the new candidate will be added to the table in the Excel spreadsheet.
 
@@ -268,11 +266,11 @@ Here follows the JSON of the adaptive card that you can use to collect the input
 
 Then add a new tool from the group **Add a tool**, select the tab **Tool**, and select the tool that you just created in [Exercise 1 - Step 3](#step-3-consuming-an-agent-flow).
 
-![The topic designer while adding a new tool from the current agent. There is the list of all the tools defined in the agent, available under the group **Add a tool**.](_images/use-action-in-topic-01.png)
+![The topic designer while adding a new tool from the current agent. There is the list of all the tools defined in the agent, available under the group **Add a tool**.](../02-connectors/_images/use-action-in-topic-01.png)
 
 Now you need to map the input arguments of the tool with the variables collected by the user via the adaptive card.
 
-![The tool configuration when setting the values for the input arguments expected by the tool definition. There is a "+ Set value" command and a list of input (text, text_1, text_2, and text_3) mapping to the actual input arguments of the Agent flow.](_images/use-action-in-topic-02a.png)
+![The tool configuration when setting the values for the input arguments expected by the tool definition. There is a "+ Set value" command and a list of input (text, text_1, text_2, and text_3) mapping to the actual input arguments of the Agent flow.](../02-connectors/_images/use-action-in-topic-02a.png)
 
 The tool node starts with **Inputs (0)**. Select **Set value** once per input argument, then **Select variable** for each, as follows:
 
@@ -281,12 +279,12 @@ The tool node starts with **Inputs (0)**. Select **Set value** once per input ar
 - text_2: represents the current role
 - text_3: represents the expertise
 
-![Each candidate value passes through three names: the adaptive card ids firstname, lastname, current_role and expertise feed the tool inputs text, text_1, text_2 and text_3, which reach the flow inputs Firstname, Lastname, Role and Expertise.](_images/topic-to-flow-input-mapping.svg)
+![Each candidate value passes through three names: the adaptive card ids firstname, lastname, current_role and expertise feed the tool inputs text, text_1, text_2 and text_3, which reach the flow inputs Firstname, Lastname, Role and Expertise.](../02-connectors/_images/topic-to-flow-input-mapping.svg)
 
 Then, using data binding in Copilot Studio, configure every input argument to the corresponding topic level variables, collected by the user through the **Ask with adaptive card** action.
 At the end, the tool action will look like in the following image.
 
-![The tool and all of its input arguments configured to match the corresponding topic variables with values collected by the user through an adaptive card.](_images/use-action-in-topic-02b.png)
+![The tool and all of its input arguments configured to match the corresponding topic variables with values collected by the user through an adaptive card.](../02-connectors/_images/use-action-in-topic-02b.png)
 
 Add an action to **End current topic** and save it.
 
@@ -298,8 +296,8 @@ Add a new a new row to the persistence storage
 
 Fill the adaptive card and submit the request. The tool will be triggered via the topic and you will have yet another new candidate in the Excel spreadsheet.
 
-![The interaction with the topic to create a new candidate row in the Excel spreadsheet and the update table in Excel.](_images/use-action-in-topic-02.png)
+![The interaction with the topic to create a new candidate row in the Excel spreadsheet and the update table in Excel.](../02-connectors/_images/use-action-in-topic-02.png)
 
 Now your agent supports tools. In the next lab you will learn how to use Copilot Studio to create Declarative Agents for Microsoft 365 Copilot Chat.
 
-Continue with [Call a Hosted REST API from an Agent](../05-rest-api/lab-01-call-a-secured-rest-api.md).
+Continue with [Call a Hosted REST API from an Agent](../04-rest-api/lab-01-call-a-secured-rest-api.md).

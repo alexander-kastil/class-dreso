@@ -1,6 +1,6 @@
 # Autonomous & Multi-Agent Copilot Studio Agents
 
-These labs take the Standard agent from answering questions to acting on its own, delegating to other agents and reasoning through a hard decision. The theory and demos for each topic are in [demos/05-cs-advanced](../../demos/04-agents-in-depth/readme.md).
+These labs take the Standard agent from answering questions to acting on its own, delegating to other agents and reasoning through a hard decision. The theory and demos for each topic are in [demos/05-agents-in-depth](../../demos/04-agents-in-depth/readme.md).
 
 | Lab | Deutsch | Focus | Minutes |
 |-----|---------|-------|---------|

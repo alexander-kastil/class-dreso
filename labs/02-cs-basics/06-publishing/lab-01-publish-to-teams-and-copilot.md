@@ -1,7 +1,5 @@
 # Publish the HR Agent to Teams and Microsoft 365 Copilot
 
-**Requirements & Setup:** [Billing plan](../../../setup/03-billing-plan-power-platform.md) · [SharePoint site](../../../setup/04-sharepoint-site.md) · [Permissions](../../../setup/permissions.md)
-
 In this lab, you publish the HR agent to Microsoft 365 Copilot, then build a declarative agent for Microsoft 365 Copilot Chat with its own knowledge and a tool. Nothing is installed in Microsoft Teams.
 
 ## Choose Your Path
@@ -256,4 +254,4 @@ Well done! You were able to consume an external connector from a Copilot Studio 
 
 > **Tip:** To learn more about creating Declarative Agents for Microsoft 365 Copilot with Microsoft Copilot Studio, you can refer to [Agent Academy - Recruit - Mission 03: Deploy a Declarative Agent for Microsoft 365 Copilot](https://microsoft.github.io/agent-academy/recruit/03-create-a-declarative-agent-for-M365Copilot/).
 
-Continue with [Define Tools with Power Platform Connectors](../../03-cs-tools/03-connectors/lab-01-connector-and-flow-tools.md).
+Continue with [Define Tools with Power Platform Connectors](../../03-cs-tools/02-connectors/lab-01-connector-and-flow-tools.md).

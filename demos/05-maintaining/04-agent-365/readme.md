@@ -53,7 +53,7 @@ Management rules in **Settings** apply the same actions in bulk: install agents 
 
 An agent is only as safe as the tools it can call. **Tools**, **Registry** lists the plugins, skills, MCP servers and connectors in the tenant, and an admin blocks or unblocks each one. Blocking a plugin leaves its MCP servers available to other plugins that use them, so a risky server is blocked as a server. Approving an MCP server and the Entra consent for the permissions it requests are two separate steps, and the usage view for Power Platform connectors is in preview.
 
-This is the admin side of the approval path a maker sees when adding an MCP server to an agent, as taught in [Copilot Studio MCP: Runtime Discovery](../../03-cs-tools/07-mcp/04-mcp-in-copilot-studio/readme.md).
+This is the admin side of the approval path a maker sees when adding an MCP server to an agent, as taught in [Copilot Studio MCP: Runtime Discovery](../../03-cs-tools/06-mcp/04-mcp-in-copilot-studio/readme.md).
 
 ## Risk and security signals
 

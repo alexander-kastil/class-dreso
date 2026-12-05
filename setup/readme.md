@@ -19,8 +19,6 @@ Tenant requirements and one-time admin setup for the class: Copilot Credits, spe
 | 11 | [Copilot Studio plugins for coding agents](../demos/05-maintaining/05-agentic-building/readme.md#install) | The two Microsoft plugins for Claude Code, GitHub Copilot CLI and VS Code: `copilot-studio` for Standard agents and `mcs-assistant` for Microsoft Copilot harness agents, their two marketplaces, the Power Platform CLI prerequisite and switching plugins per module |
 | 12 | [Permissions beyond SharePoint site membership](permissions.md) | The labs that need more than membership of the class SharePoint site, what each one needs and which admin role grants it |
 | 13 | [Hosted apps for the REST API and MCP labs](connectors.md) | The two hosted apps the REST API tool and the MCP tool call, their addresses and what the agent uses from them |
-| 14 | [Foundry IQ Knowledge Base for the Microsoft IQ Lab](foundry-iq-knowledge-base.md) | The class knowledge base `aurora-sourcing-kb` on an Azure AI Search service, read access for the class accounts through **Search Index Data Reader**, and its hourly cost |
-| 15 | [Foundry Project for the Foundry Agent Labs](foundry-project.md) | The shared Foundry project with a `gpt-5-mini` deployment and the **Foundry User** role for the class accounts, for the two optional Foundry labs |
 
 ## Booking terms: monthly or annual
 

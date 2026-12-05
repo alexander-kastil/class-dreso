@@ -1,6 +1,6 @@
 # Agentic Building: Copilot Studio Plugins for Coding Agents
 
-[Publishing, Environments & ALM](../03-publishing-environments-alm/readme.md) put agents under source control; this optional topic hands the authoring itself to a coding agent. Microsoft publishes two open-source plugins that let Claude Code, GitHub Copilot CLI and VS Code clone a Copilot Studio agent to `.mcs.yml` files, edit it, validate it, push it back and test it from the terminal. The class needs both: one for the Standard agents of modules 3 to 5, one for the Microsoft Copilot harness agents of this topic.
+[Publishing, Environments & ALM](../03-publishing-environments-alm/readme.md) put agents under source control; this topic hands the authoring itself to a coding agent. Microsoft publishes two open-source plugins that let Claude Code, GitHub Copilot CLI and VS Code clone a Copilot Studio agent to `.mcs.yml` files, edit it, validate it, push it back and test it from the terminal. The class needs both: one for the Standard agents of modules 3 to 5, one for the Microsoft Copilot harness agents of module 6.
 
 ## What this topic covers
 
@@ -20,7 +20,7 @@
 | Agent type | Standard harness (classic orchestration) | Microsoft Copilot harness (agentic loop), plus migration from Standard |
 | Reaches Copilot Studio through | VS Code Copilot Studio extension | Power Platform CLI (`pac`) 2.9.3 or later |
 | Status on 22 Oct 2026 | Version 1.0.11, marked as an experimental research project | Version 1.0.2, work in progress, support through GitHub Issues only |
-| Used in | [03-cs-basics](../../02-cs-basics/readme.md), [04-cs-tools](../../03-cs-tools/readme.md), [05-cs-advanced](../../04-agents-in-depth/readme.md) | 06-cs-copilot-harness |
+| Used in | [03-cs-basics](../../02-cs-basics/readme.md), [04-cs-tools](../../03-cs-tools/readme.md), [05-agents-in-depth](../../04-agents-in-depth/readme.md) | 06-cs-copilot-harness |
 
 Both plugins come from the Microsoft Copilot Studio CAT team and are MIT licensed. Each repo is its own marketplace, so you add two marketplaces and install one plugin from each. Both warn that the YAML schema can change without notice, so review generated YAML before you push it to an environment.
 
@@ -152,7 +152,7 @@ Modules 3 to 5, Standard agents:
 }
 ```
 
-This topic, Microsoft Copilot harness agents and migration:
+Module 6, Microsoft Copilot harness agents and migration:
 
 ```json
 {

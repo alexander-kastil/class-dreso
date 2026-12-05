@@ -1,6 +1,6 @@
 # Foundry IQ Knowledge Base for the Microsoft IQ Lab
 
-The lab [Ground an Agent in the Hosted Foundry IQ Knowledge Base](../labs/03-cs-tools/07-mcp/05-microsoft-iq/lab-01-ground-an-agent-with-foundry-iq.md) connects every participant's agent to one knowledge base built for the class. Build it once before the session and give the class accounts read access, so participants sign in with their own identity and nobody shares a key.
+The lab [Ground an Agent in the Hosted Foundry IQ Knowledge Base](../labs/03-cs-tools/06-mcp/05-microsoft-iq/lab-01-ground-an-agent-with-foundry-iq.md) connects every participant's agent to one knowledge base built for the class. Build it once before the session and give the class accounts read access, so participants sign in with their own identity and nobody shares a key.
 
 ## What to Build
 
