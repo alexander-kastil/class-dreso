@@ -1,13 +1,13 @@
 ---
 slide: "03-01"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Publishing and Authentication"
 subtitle: "Draft, live version and who can sign in"
 layout: diagram
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/02-01-publish-channels.svg
 order: 9
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Publishing and Authentication

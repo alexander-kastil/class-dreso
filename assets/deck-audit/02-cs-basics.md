@@ -1,6 +1,6 @@
 # Deck Audit: 02-cs-basics
 
-Deck: `E:\Onedrive\OneDrive - Integrations IT Solutions\Classes\dreso\02-cs-basics.pptx` (29 slides, read only). Module: [demos/02-cs-basics](../../demos/02-cs-basics/readme.md), [labs/02-cs-basics](../../labs/02-cs-basics/readme.md), Schedule in [demos/readme.md](../../demos/readme.md#schedule).
+Deck: `E:\Onedrive\OneDrive - Integrations IT Solutions\Classes\dreso\02-cs-basics.pptx` (29 slides, read only). Module: [demos/02-cs-basics](../../demos/02-standard-agents/readme.md), [labs/02-cs-basics](../../labs/02-standard-agents/readme.md), Schedule in [demos/readme.md](../../demos/readme.md#schedule).
 
 Owner's rules (2026-12-05): "we present the theory not our labs ... Titles should be about the technical terms not marketing. Content should be presented general and not related to our labs. You can present the lab on one lab slide each. Otherwise you don't mention labs". Also: "timeing is no correct".
 

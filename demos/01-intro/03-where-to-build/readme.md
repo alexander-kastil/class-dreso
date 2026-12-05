@@ -12,7 +12,7 @@ The paths trade ease of building against control. Start with the lowest-effort p
 |---|---|---|---|
 | Agent Builder and SharePoint agents | No code | A grounded Q&A assistant over your sites and files | Copilot Chat & Productivity Agents |
 | Cowork skills and plugins | No code | A knowledge worker hands off recurring work in Microsoft 365 | [Microsoft 365 Copilot Cowork](../../06-cowork/readme.md) |
-| Copilot Studio | Low code | A process agent with tools, triggers, channels, and governance | Most of the course, from [Copilot Studio Basics](../../02-cs-basics/readme.md) on |
+| Copilot Studio | Low code | A process agent with tools, triggers, channels, and governance | Most of the course, from [Copilot Studio Basics](../../02-standard-agents/readme.md) on |
 | Pro-code (Microsoft 365 Agents Toolkit, Agents SDK, Microsoft Foundry) | Code | Your own orchestrator, models, or hosting | Out of scope |
 
 Inside Copilot Studio, the harness you build on decides how an agent runs and how it bills; Agent Harnesses: Choose the Runtime compares the four harnesses and how to choose one.

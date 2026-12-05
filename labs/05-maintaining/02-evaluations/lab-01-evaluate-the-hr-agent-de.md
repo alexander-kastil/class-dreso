@@ -25,7 +25,7 @@ Die Datei, die Sie hochladen, liegt im Ordner `lab-01-evaluate-the-hr-agent` neb
 
 ## Voraussetzungen
 
-- Der HR Agent mit den Instructions aus [Ihren ersten Copilot Studio Agent erstellen](../../02-cs-basics/01-standard-agents/lab-01-create-your-first-agent-de.md) und den Knowledge Sources Microsoft Careers site und HR Documents, beide mit Status **Ready**; [Den HR Agent einrichten](#den-hr-agent-einrichten) baut ihn, falls Sie ihn noch nicht haben.
+- Der HR Agent mit den Instructions aus [Ihren ersten Copilot Studio Agent erstellen](../../02-standard-agents/01-standard-agents/lab-01-create-your-first-agent-de.md) und den Knowledge Sources Microsoft Careers site und HR Documents, beide mit Status **Ready**; [Den HR Agent einrichten](#den-hr-agent-einrichten) baut ihn, falls Sie ihn noch nicht haben.
 - Ein Account, der die SharePoint Site mit den HR-Dokumenten lesen kann.
 - Copilot Studio in der klassischen Experience, in der der Agent die Tabs **Overview**, **Knowledge**, **Tools**, **Agents**, **Topics**, **Activity**, **Evaluation**, **Monitor** und **Channels** zeigt; in einem schmaleren Fenster liegen alle Tabs nach **Tools** unter einer **+** Schaltfläche wie **+6**.
 

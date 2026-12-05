@@ -15,7 +15,7 @@
 ## Prerequisites
 
 - Access to **Microsoft Copilot Studio** with rights to create agents in your environment.
-- The **HR Agent** from the Basics labs, grounded on the HR documents in [Ground the HR Agent with SharePoint Knowledge](../../02-cs-basics/02-knowledge/lab-01-ground-with-sharepoint.md), in the same environment.
+- The **HR Agent** from the Basics labs, grounded on the HR documents in [Ground the HR Agent with SharePoint Knowledge](../../02-standard-agents/02-knowledge/lab-01-ground-with-sharepoint.md), in the same environment.
 
 ---
 

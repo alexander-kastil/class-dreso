@@ -18,7 +18,7 @@ Duration: about 50 minutes.
 ## Prerequisites
 
 - Copilot Studio in the classic experience: on the home page, select the three dots (**…**) at the bottom of the side bar, then **Open classic experience**.
-- CS-Travel Agent from [Post Trip Requests to Teams with a Connector Tool](../../03-cs-tools/02-connectors/demo-travel-agent-teams-tool.md), CS-Health Advisor from [Rebuild the Health Advisor with Two Agent Flows](../../03-cs-tools/03-agent-flows/demo-health-advisor-flows.md), and CS-Travel Expense Refund from the [Power Fx demo](../../02-cs-basics/04-power-fx/demo-expense-claim-power-fx.md) and the Dataverse demo, all in the same environment.
+- CS-Travel Agent from [Post Trip Requests to Teams with a Connector Tool](../../03-tools/02-connectors/demo-travel-agent-teams-tool.md), CS-Health Advisor from [Rebuild the Health Advisor with Two Agent Flows](../../03-tools/03-agent-flows/demo-health-advisor-flows.md), and CS-Travel Expense Refund from the [Power Fx demo](../../02-standard-agents/04-power-fx/demo-expense-claim-power-fx.md) and the Dataverse demo, all in the same environment.
 - The gym document (No Pain - No Gain Europe’s Premier Employee Gym Experience.docx) in a SharePoint library you can read.
 - The original agent definition, for reference: [src/cs-schema/agents/Business Travel Planner](../../../src/cs-schema/agents/Business%20Travel%20Planner).
 

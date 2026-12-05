@@ -80,3 +80,7 @@
 {"at":"2026-12-05T16:03:18.406Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"Do 1 to 4"}
 {"at":"2026-12-05T16:31:59.914Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"Fix Source OneDrive folder: copilot-at-work's folder still holds the decks under the old names (05-cs-advanced, 07-cs-maintaining), because you approved deleting only the dreso ones."}
 {"at":"2026-12-05T16:37:52.579Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"so now all is fixed and synced? the reset the sync tracker"}
+{"at":"2026-12-05T16:40:38.090Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"in both repos rename D:\\git-classes\\class-dreso\\demos\\03-cs-tools to 03-tools"}
+{"at":"2026-12-05T16:41:07.692Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"D:\\git-classes\\class-dreso\\demos\\02-cs-basics to 02-standard-agents"}
+{"at":"2026-12-05T16:46:19.586Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"in both repos rename this to D:\\git-classes\\class-dreso\\demos\\05-maintaining\\03-environments-alm"}
+{"at":"2026-12-05T16:52:35.220Z","session":"4e011a1a-8e99-48cb-81f8-5e8c07088592","text":"d:\\git-classes\\class-dreso\\demos\\04-agents-in-depth\\pptx-delta-index.md first re-set all delta index"}

@@ -1,13 +1,13 @@
 ---
 slide: "03-05"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Solutions: Publisher, Prefix, Managed and Unmanaged"
 subtitle: "The container that carries an agent between environments"
 layout: diagram-full
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/03-05-solutions.svg
 order: 13
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Solutions: Publisher, Prefix, Managed and Unmanaged

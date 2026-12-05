@@ -1,13 +1,13 @@
 ---
 slide: "03-07"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Harness Agents in Solutions and the msagent CLI"
 subtitle: "Read-only managed agents, upgrade copies and named deployments"
 layout: split-code
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/03-07-harness-alm-cli.svg
 order: 15
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Harness Agents in Solutions and the msagent CLI

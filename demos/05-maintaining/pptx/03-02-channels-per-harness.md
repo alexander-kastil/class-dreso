@@ -1,13 +1,13 @@
 ---
 slide: "03-02"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Channels per Harness"
 subtitle: "Microsoft channels, the customer engagement hub and agent-to-agent channels"
 layout: diagram-full
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/03-02-channels-per-harness.svg
 order: 10
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Channels per Harness

@@ -1,13 +1,13 @@
 ---
 slide: "03-04"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Environment Routing, Groups and Advanced Connector Policies"
 subtitle: "Keep personal builds out of the default environment"
 layout: diagram
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/03-04-routing-groups.svg
 order: 12
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Environment Routing, Groups and Advanced Connector Policies

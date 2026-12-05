@@ -1,13 +1,13 @@
 ---
 slide: "03-03"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Environment Types and Strategy"
 subtitle: "Default, developer, sandbox and production"
 layout: diagram
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/01-01-environments-admin-center.svg
 order: 11
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Environment Types and Strategy

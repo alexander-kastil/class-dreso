@@ -1,13 +1,13 @@
 ---
 slide: "03-06"
-topic: 03-publishing-environments-alm
+topic: 03-environments-alm
 title: "Pipelines and Dataverse Git Integration"
 subtitle: "From development into test and production"
 layout: diagram
 media-source: opus-svg
 media-file: demos/05-maintaining/pptx/images/03-02-solution-deployment.svg
 order: 14
-source: demos/05-maintaining/03-publishing-environments-alm/readme.md
+source: demos/05-maintaining/03-environments-alm/readme.md
 ---
 
 # Pipelines and Dataverse Git Integration

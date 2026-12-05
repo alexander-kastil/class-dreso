@@ -13,6 +13,8 @@
 - Module 5 topics are reordered: Monitoring and Evaluations first, then Publishing and Channels for standard and harness agents, then ALM, Solutions and git-based deployment, and Agent 365 last. Their demo readmes (`demos/05-cs-maintaining`) follow the new order.
 - Module 5 Test and Evaluate Copilot Studio Agents removed; its topic Test and Evaluate Standard Agents is now topic 04 of Publishing & Maintaining Copilot Studio Agents (demos and labs)
 - Modules renumbered to 01-06: Publishing & Maintaining is Module 5 (05-cs-maintaining), Microsoft 365 Copilot Cowork is Module 6 (06-cowork)
+- The Module 5 demo folder is renamed `demos/05-maintaining`.
+- The Module 3 demo folder is renamed `demos/03-tools`.
 - Module 4 renamed Autonomous & Multi-Agent Copilot Studio Agents, folder 04-cs-autonomous-agentic
 - The labs are aligned with the demo topics: the MCP labs mirror the MCP demo subtopics, the Foundry and multi-agent labs follow their demos, and deep reasoning is marked optional.
 - Every lab opens with a Requirements & Setup line that links its setup doc.
