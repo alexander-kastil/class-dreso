@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Environment routing, environment groups and advanced connector policies</title>
+  <desc id="d">Environment routing sends a maker who opens Copilot Studio or Power Apps to a personal managed developer environment, one per maker. Those environments sit in a Personal Productivity environment group. The group's rules apply to every environment in it; an advanced connector policy allows connectors and single actions, and a group can run on these policies in place of data policies (preview).</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <style>
+    svg { font-size: 28px; }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .h { font-size: 36px; font-weight: 600; }
+    .b { font-size: 30px; font-weight: 600; }
+    .s { font-size: 28px; fill: #57606a; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="80" y="400" width="320" height="240" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="240" y="470" text-anchor="middle">Maker</text>
+  <text class="s" x="240" y="530" text-anchor="middle">opens Copilot Studio</text>
+  <text class="s" x="240" y="570" text-anchor="middle">or Power Apps</text>
+
+  <text class="b" x="500" y="460" text-anchor="middle">Environment</text>
+  <text class="b" x="500" y="498" text-anchor="middle">routing</text>
+  <line x1="402" y1="520" x2="592" y2="520" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="600" y="150" width="620" height="780" rx="18" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="910" y="215" text-anchor="middle">Personal Productivity</text>
+  <text class="h" x="910" y="260" text-anchor="middle">environment group</text>
+  <rect x="640" y="310" width="540" height="170" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="910" y="382" text-anchor="middle">Managed developer environment</text>
+  <text class="s" x="910" y="428" text-anchor="middle">personal, one per maker</text>
+  <rect x="640" y="510" width="540" height="170" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="910" y="582" text-anchor="middle">Managed developer environment</text>
+  <text class="s" x="910" y="628" text-anchor="middle">personal, one per maker</text>
+  <rect x="640" y="710" width="540" height="170" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="910" y="782" text-anchor="middle">Managed developer environment</text>
+  <text class="s" x="910" y="828" text-anchor="middle">personal, one per maker</text>
+
+  <text class="s" x="1310" y="500" text-anchor="middle">applies to</text>
+  <line x1="1398" y1="520" x2="1228" y2="520" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="1400" y="150" width="440" height="780" rx="18" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="h" x="1620" y="215" text-anchor="middle">Group rules</text>
+  <text class="s" x="1620" y="258" text-anchor="middle">apply to every</text>
+  <text class="s" x="1620" y="292" text-anchor="middle">environment in the group</text>
+  <rect x="1430" y="330" width="380" height="430" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="1620" y="385" text-anchor="middle">Advanced connector</text>
+  <text class="b" x="1620" y="423" text-anchor="middle">policy</text>
+  <rect x="1450" y="470" width="340" height="100" rx="12" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="t" x="1620" y="530" text-anchor="middle">Allowed connectors</text>
+  <rect x="1450" y="600" width="340" height="100" rx="12" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="t" x="1620" y="660" text-anchor="middle">Allowed single actions</text>
+  <text class="s" x="1620" y="830" text-anchor="middle">can replace data</text>
+  <text class="s" x="1620" y="868" text-anchor="middle">policies (preview)</text>
+</svg>

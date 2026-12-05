@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">From a signal on the Overview to the cause of one failure</title>
+  <desc id="d">A drop in the success rate on the Overview leads to the Sessions list, then to the transcript of one session, which shows the outcome. For a Copilot harness agent, View activity history shows the trace: each reasoning step and tool call with its duration and credits. A Standard agent adds Outcome reasoning (preview). Reading transcripts needs the Bot Transcript Viewer role. The evidence sorts into a runtime failure, such as an authentication error, a timeout or an empty tool result, fixed by the owner of the connection or service, or a quality defect, such as the wrong tool, the wrong source or the wrong refusal, fixed in the instructions, tools or knowledge. Failures that repeat become test cases with the expected response.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <style>
+    svg { font-size: 28px; }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .h { font-size: 33px; font-weight: 600; }
+    .s { fill: #57606a; }
+    .k { font-weight: 600; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="80" y="40" width="380" height="300" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="112" y="100">Overview</text>
+  <text x="112" y="160">A drop in the</text>
+  <text x="112" y="202">success rate starts</text>
+  <text x="112" y="244">the search</text>
+
+  <rect x="540" y="40" width="420" height="300" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="572" y="100">Sessions list</text>
+  <text x="572" y="160">Leads to one session</text>
+  <text class="s" x="572" y="262">Bot Transcript</text>
+  <text class="s" x="572" y="302">Viewer role</text>
+
+  <rect x="1040" y="40" width="800" height="300" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="1072" y="96">Transcript</text>
+  <text class="s" x="1260" y="96">shows the outcome</text>
+  <rect x="1060" y="122" width="400" height="198" rx="12" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="k" x="1084" y="166">Copilot harness</text>
+  <text x="1084" y="208">View activity history</text>
+  <text class="s" x="1084" y="250">each step and tool call,</text>
+  <text class="s" x="1084" y="290">its duration and credits</text>
+  <rect x="1480" y="122" width="340" height="198" rx="12" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="k" x="1504" y="166">Standard</text>
+  <text x="1504" y="208">Outcome reasoning</text>
+  <text class="s" x="1504" y="250">(preview)</text>
+
+  <path d="M 460 190 H 532" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 960 190 H 1032" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <path d="M 1430 340 V 380 H 490 V 422" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 1430 380 V 422" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+path d="M 1560 320 V 375 H 490 V 422" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 1430 375 V 422" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="80" y="430" width="820" height="320" rx="18" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="h" x="112" y="490">Runtime failure</text>
+  <text x="112" y="548">An authentication error, a timeout,</text>
+  <text x="112" y="590">an empty tool result</text>
+  <line x1="112" y1="630" x2="868" y2="630" stroke="#e0a534" stroke-width="2"/>
+  <text class="s" x="112" y="676">Fixed by</text>
+  <text class="k" x="112" y="718">the owner of the connection or service</text>
+
+  <rect x="1020" y="430" width="820" height="320" rx="18" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="1052" y="490">Quality defect</text>
+  <text x="1052" y="548">The wrong tool, the wrong source,</text>
+  <text x="1052" y="590">the wrong refusal</text>
+  <line x1="1052" y1="630" x2="1808" y2="630" stroke="#8c959f" stroke-width="2"/>
+  <text class="s" x="1052" y="676">Fixed in</text>
+  <text class="k" x="1052" y="718">instructions, tools, knowledge</text>
+
+  <path d="M 490 750 V 842" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 1430 750 V 842" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="300" y="850" width="1320" height="170" rx="18" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="960" y="922" text-anchor="middle">Failures that repeat become test cases</text>
+  <text class="s" x="960" y="972" text-anchor="middle">Each group of failures keeps the expected response</text>
+</svg>

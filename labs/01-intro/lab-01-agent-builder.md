@@ -1,5 +1,7 @@
 # Lab 01: Build Your First Agent with Agent Builder
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md)
+
 In this lab you build a declarative agent for Microsoft 365 Copilot with Agent Builder. The agent, called **Gardener**, helps users maintain and improve a home garden, and it can play a game that asks users to guess the name of a plant or flower from clues. Agent Builder is the easiest way to make a personal agent for Microsoft 365 Copilot, because the agent runs on the same orchestrator, foundation model and security controls as Microsoft 365 Copilot.
 
 ![The Gardener agent in Microsoft 365 Copilot Chat after the user guessed a plant, opening the next round of the game.](_images/lab-01-agent-builder-01.png)
@@ -146,7 +148,7 @@ Add a knowledge base with Word documents that contain information about plants a
 - [Healing a Plant in Your Garden.docx](lab-01-agent-builder/Healing%20a%20Plant%20in%20Your%20Garden.docx)
 - [The Most Common Types of Plants in a Home Garden.docx](lab-01-agent-builder/The%20Most%20Common%20Types%20of%20Plants%20in%20a%20Home%20Garden.docx)
 
-You can also download the same four files as a zip from [this link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/labs/01-intro/lab-01-agent-builder&filename=sharepoint-docs).
+You can also download the same four files as a zip from [this link](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/labs/01-intro/lab-01-agent-builder&filename=sharepoint-docs).
 
 Upload the four files to a SharePoint Teams site in the same tenant where you are testing this lab. Put the files in the document library **Documents**. These documents make the agent more expert and the game more challenging.
 

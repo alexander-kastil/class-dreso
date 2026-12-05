@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Work IQ as a tool</title>
+<desc id="d">Work IQ exposes Microsoft 365 workloads through a managed MCP tool, a coding-agent server and A2A.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="660" y="380" width="600" height="260" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="480" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Work IQ</text>
+<text x="960.0" y="526" font-size="30" fill="#57606a" text-anchor="middle">how people work</text>
+<text x="960.0" y="568" font-size="30" fill="#57606a" text-anchor="middle">in Microsoft 365</text>
+<rect x="80" y="100" width="320" height="130" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="240.0" y="177" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Mail</text>
+<rect x="440" y="100" width="320" height="130" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="600.0" y="177" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Teams</text>
+<rect x="800" y="100" width="320" height="130" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="177" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Calendar</text>
+<rect x="1160" y="100" width="320" height="130" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="1320.0" y="177" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Files</text>
+<rect x="1520" y="100" width="320" height="130" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="1680.0" y="177" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">People</text>
+<line x1="960" y1="240" x2="960" y2="370" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="960" y="300" font-size="26" fill="#57606a" text-anchor="middle">whole workloads</text>
+<rect x="80" y="740" width="560" height="240" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="360.0" y="830" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Copilot harness agent</text>
+<text x="360.0" y="876" font-size="30" fill="#57606a" text-anchor="middle">managed tool, on</text>
+<text x="360.0" y="918" font-size="30" fill="#57606a" text-anchor="middle">by default</text>
+<rect x="680" y="740" width="560" height="240" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="851" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Coding agent</text>
+<text x="960.0" y="897" font-size="30" fill="#57606a" text-anchor="middle">Work IQ MCP server</text>
+<rect x="1280" y="740" width="560" height="240" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1560.0" y="830" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Your own app</text>
+<text x="1560.0" y="876" font-size="30" fill="#57606a" text-anchor="middle">A2A to the</text>
+<text x="1560.0" y="918" font-size="30" fill="#57606a" text-anchor="middle">Work IQ endpoint</text>
+<line x1="960" y1="650" x2="960" y2="730" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

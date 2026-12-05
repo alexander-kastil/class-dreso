@@ -26,7 +26,7 @@
   <rect x="244" y="740" width="460" height="80" rx="40" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
   <text x="474" y="790" font-size="28" fill="#24292f" text-anchor="middle">Handling sales objections</text>
   <rect x="734" y="740" width="520" height="80" rx="40" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
-  <text x="994" y="790" font-size="28" fill="#24292f" text-anchor="middle">Answering HR policy questions</text>
+  <text x="994" y="790" font-size="28" fill="#24292f" text-anchor="middle">Answering policy questions</text>
 
   <line x1="1550" y1="160" x2="1550" y2="900" stroke="#57606a" stroke-width="4" marker-end="url(#ah)"/>
   <text x="1585" y="510" font-size="30" font-weight="700" fill="#24292f">Narrower job,</text>

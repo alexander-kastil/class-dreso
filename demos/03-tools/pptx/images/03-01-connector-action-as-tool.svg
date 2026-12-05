@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">One connector action becomes one tool</title>
+<desc id="d">Each action of a Power Platform connector added to an agent becomes a tool; connectors are standard or premium.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="120" width="520" height="560" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="340.0" y="349" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Connector</text>
+<text x="340.0" y="395" font-size="30" fill="#57606a" text-anchor="middle">Action A</text>
+<text x="340.0" y="437" font-size="30" fill="#57606a" text-anchor="middle">Action B</text>
+<text x="340.0" y="479" font-size="30" fill="#57606a" text-anchor="middle">Action C</text>
+<line x1="610" y1="400" x2="760" y2="220" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="770" y="150" width="480" height="140" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1010.0" y="211" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool A</text>
+<text x="1010.0" y="257" font-size="30" fill="#57606a" text-anchor="middle">added from Tools</text>
+<line x1="1260" y1="220" x2="1400" y2="400" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="610" y1="400" x2="760" y2="410" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="770" y="340" width="480" height="140" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1010.0" y="401" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool B</text>
+<text x="1010.0" y="447" font-size="30" fill="#57606a" text-anchor="middle">added from Tools</text>
+<line x1="1260" y1="410" x2="1400" y2="400" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="610" y1="400" x2="760" y2="600" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="770" y="530" width="480" height="140" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1010.0" y="591" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool C</text>
+<text x="1010.0" y="637" font-size="30" fill="#57606a" text-anchor="middle">added from Tools</text>
+<line x1="1260" y1="600" x2="1400" y2="400" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1410" y="280" width="430" height="240" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="1625.0" y="370" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Agent</text>
+<text x="1625.0" y="416" font-size="30" fill="#57606a" text-anchor="middle">orchestrator picks</text>
+<text x="1625.0" y="458" font-size="30" fill="#57606a" text-anchor="middle">a tool per request</text>
+<rect x="80" y="760" width="860" height="220" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="840" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Power Platform connectors</text>
+<text x="510.0" y="886" font-size="30" fill="#57606a" text-anchor="middle">Standard: every Copilot Studio plan</text>
+<text x="510.0" y="928" font-size="30" fill="#57606a" text-anchor="middle">Premium: select plans</text>
+<rect x="980" y="760" width="860" height="220" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="1410.0" y="840" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Copilot connectors</text>
+<text x="1410.0" y="886" font-size="30" fill="#57606a" text-anchor="middle">Synced: indexed ahead of time</text>
+<text x="1410.0" y="928" font-size="30" fill="#57606a" text-anchor="middle">Federated: queried live over MCP</text>
+</svg>

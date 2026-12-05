@@ -1,5 +1,7 @@
 # Lab 05: Share and Use SharePoint Agents
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md)
+
 In this lab you share an agent with other users, share it in a Microsoft Teams chat, and then use agents in SharePoint and Microsoft Copilot Chat. You also learn how to pin agents, refer to specific files in a chat, and manage your chat history.
 
 Sharing an agent extends its benefits to a broader audience in your organization. Your colleagues can then use the agent's capabilities to improve their own work processes. Sharing also keeps the knowledge built into the agent available to the right people at the right time.
@@ -22,7 +24,7 @@ You are an expert gardener and you help users to maintain and improve their home
 The Custom SharePoint agent:
 
 1. On the SharePoint start page, select **Build** > **Site**, choose **Team site** > **Standard team** > **Use template**, give it a unique name such as `Grey Logistics HR` and select **Create site**; skip adding members and select **Go to site**. Any Team site where you can add files works too.
-2. Download the [HR documents](https://download-directory.github.io/?url=https://github.com/alexander-kastil/copilot-studio-agents/tree/master/src/assets/hr-documents&filename=hr-documents) and unzip them.
+2. Download the [HR documents](https://download-directory.github.io/?url=https://github.com/alexander-kastil/class-dreso/tree/master/src/assets/hr-documents&filename=hr-documents) and unzip them.
 3. On the site, open the **Documents** library, select **Create or upload** > **Files upload** and upload all the sample documents.
 4. Select the uploaded files, open the **Copilot** chevron in the toolbar, select **Create an agent** and then **Create agent**.
 

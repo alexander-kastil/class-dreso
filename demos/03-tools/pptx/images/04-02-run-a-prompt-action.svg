@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Run a prompt action inside a flow</title>
+<desc id="d">A flow passes data to a Run a prompt action and returns its text to the agent, whose topic branches on it.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="160" width="380" height="300" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="270.0" y="280" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Trigger inputs</text>
+<text x="270.0" y="326" font-size="30" fill="#57606a" text-anchor="middle">data the agent</text>
+<text x="270.0" y="368" font-size="30" fill="#57606a" text-anchor="middle">collected</text>
+<line x1="468" y1="310" x2="532" y2="310" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="540" y="160" width="380" height="300" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="730.0" y="280" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Run a prompt</text>
+<text x="730.0" y="326" font-size="30" fill="#57606a" text-anchor="middle">one model call</text>
+<text x="730.0" y="368" font-size="30" fill="#57606a" text-anchor="middle">at a fixed point</text>
+<line x1="928" y1="310" x2="992" y2="310" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1000" y="160" width="380" height="300" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1190.0" y="280" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Respond</text>
+<text x="1190.0" y="326" font-size="30" fill="#57606a" text-anchor="middle">returns the text</text>
+<text x="1190.0" y="368" font-size="30" fill="#57606a" text-anchor="middle">as an output</text>
+<line x1="1388" y1="310" x2="1452" y2="310" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1460" y="160" width="380" height="300" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="1650.0" y="280" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Topic</text>
+<text x="1650.0" y="326" font-size="30" fill="#57606a" text-anchor="middle">condition branches</text>
+<text x="1650.0" y="368" font-size="30" fill="#57606a" text-anchor="middle">on the output</text>
+<rect x="80" y="570" width="860" height="330" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="684" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">What the prompt sees</text>
+<text x="510.0" y="730" font-size="30" fill="#57606a" text-anchor="middle">Only its instructions</text>
+<text x="510.0" y="772" font-size="30" fill="#57606a" text-anchor="middle">and the inputs it is given</text>
+<text x="510.0" y="814" font-size="30" fill="#57606a" text-anchor="middle">No tools, no knowledge search</text>
+<rect x="980" y="570" width="860" height="330" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="1410.0" y="684" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Where it lives</text>
+<text x="1410.0" y="730" font-size="30" fill="#57606a" text-anchor="middle">AI capabilities section</text>
+<text x="1410.0" y="772" font-size="30" fill="#57606a" text-anchor="middle">Returns text or</text>
+<text x="1410.0" y="814" font-size="30" fill="#57606a" text-anchor="middle">structured output</text>
+</svg>

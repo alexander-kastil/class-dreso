@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Tool inputs: dynamic fill and custom value</title>
+<desc id="d">Each input is filled by the model from the conversation or fixed by the maker.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="80" width="1760" height="150" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="146" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool input</text>
+<text x="960.0" y="192" font-size="30" fill="#57606a" text-anchor="middle">the orchestrator chooses the tool by its name and description, then fills each input</text>
+<line x1="520" y1="240" x2="520" y2="330" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1400" y1="240" x2="1400" y2="330" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="80" y="340" width="860" height="500" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="497" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Dynamically fill with AI</text>
+<text x="510.0" y="543" font-size="30" fill="#57606a" text-anchor="middle">Default setting</text>
+<text x="510.0" y="585" font-size="30" fill="#57606a" text-anchor="middle">Value comes from the message</text>
+<text x="510.0" y="627" font-size="30" fill="#57606a" text-anchor="middle">or from earlier turns</text>
+<text x="510.0" y="669" font-size="30" fill="#57606a" text-anchor="middle">Missing value: the agent</text>
+<text x="510.0" y="711" font-size="30" fill="#57606a" text-anchor="middle">asks the user itself</text>
+<rect x="980" y="340" width="860" height="500" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="1410.0" y="497" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Custom value</text>
+<text x="1410.0" y="543" font-size="30" fill="#57606a" text-anchor="middle">A fixed value, a variable</text>
+<text x="1410.0" y="585" font-size="30" fill="#57606a" text-anchor="middle">or a Power Fx formula</text>
+<text x="1410.0" y="627" font-size="30" fill="#57606a" text-anchor="middle">Use it when a value must</text>
+<text x="1410.0" y="669" font-size="30" fill="#57606a" text-anchor="middle">never come from the user</text>
+<text x="1410.0" y="711" font-size="30" fill="#57606a" text-anchor="middle">Example: System.User.Email</text>
+<rect x="80" y="890" width="1760" height="120" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="963" font-size="30" fill="#57606a" text-anchor="middle">Rename the tool after adding it: names typed in the wizard do not carry over</text>
+</svg>

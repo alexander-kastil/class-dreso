@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">submit_demand asks Copilot Cowork for a delivery date when stock runs short, and run_reorder_check runs as an MCP task in Claude Code</title>
+  <desc id="d">Top band, elicitation. Exercise 1 packages the Food Catalog server as a plugin connector with wiqd and uploads it to Copilot Cowork for Only you. Cowork calls submit_demand, which checks whether a quantity is above stock and whether the client declared form mode. Exercise 2: 1 portion of Wiener Schnitzel books at once as D-0001 with no form. Exercise 3: 500 portions of Wiener Schnitzel pause the tool, and Cowork shows a form with a Delivery date field in yyyy-MM-dd and a Book the demand anyway checkbox; accept with the box ticked returns Demand D-0002 noted: 500 x Wiener Schnitzel, delivery on the date. Exercise 4: decline or an unticked box returns Nothing booked and no demand number; a cancel counts as a decline. Bottom band, MCP Tasks. Exercise 5: Claude Code adds the server with claude mcp add, lowers Wiener Schnitzel below its minimum stock with update_food_item_stock, and calls run_reorder_check, which returns a task ID at once; /tasks shows the status working with checked n of m items, polled every second, until the task completes with every dish below minimum and a reorder quantity of minStock - stock. Exercise 6: Copilot Cowork has no task support and gets the same list as one synchronous response. A dot follows the 500-portion request into the form and the accept, then the reorder check through its status polls to the result.</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+      .csc { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; text-anchor: middle; }
+      .cs { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; }
+      .hc { font-size: 34px; font-weight: 700; text-anchor: middle; }
+      .m { font-size: 28px; }
+      .s { font-size: 28px; fill: #57606a; }
+      .sc { font-size: 28px; fill: #57606a; text-anchor: middle; }
+      .tag { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .ts { font-size: 28px; font-weight: 600; }
+      .tsc { font-size: 28px; font-weight: 600; text-anchor: middle; }
+      .xs { font-size: 26px; fill: #57606a; }
+      .xsc { font-size: 26px; fill: #57606a; text-anchor: middle; }
+      .lbl { font-size: 26px; font-weight: 700; fill: #57606a; }
+    </style>
+    <marker id="ah" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L16,8 L0,16 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="20" y="30" width="1880" height="510" rx="16" fill="#f6f8fa"/>
+  <rect x="20" y="565" width="1880" height="490" rx="16" fill="#f6f8fa"/>
+
+  <polyline points="380,270 430,270" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="790,215 830,140" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="790,325 830,380" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1250,130 1310,130" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1250,300 1310,300" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1250,460 1310,460" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <polyline points="380,655 430,655" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="380,800 430,800" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="850,800 910,800" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1370,720 1430,720" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="380,975 910,975" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="40" y="60" width="340" height="450" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="80" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="107">Ex 1</text>
+  <text class="hc" x="210" y="180">Copilot Cowork</text>
+  <text class="sc" x="210" y="230">plugin connector</text>
+  <text class="tsc" x="210" y="268">Food Catalog</text>
+  <rect x="64" y="300" width="292" height="186" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="210" y="346">wiqd plugin</text>
+  <text class="csc" x="210" y="380">package</text>
+  <text class="xsc" x="210" y="426">uploaded for</text>
+  <text class="xsc" x="210" y="460">Only you</text>
+
+  <rect x="430" y="160" width="360" height="220" rx="20" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="610" y="214">submit_demand</text>
+  <text class="sc" x="610" y="264">quantity above stock</text>
+  <text class="sc" x="610" y="300">and form mode</text>
+  <text class="sc" x="610" y="336">declared?</text>
+  <text class="lbl" x="740" y="146">no</text>
+  <text class="lbl" x="732" y="414">yes</text>
+
+  <rect x="830" y="60" width="420" height="140" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="854" y="78" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="893" y="105">Ex 2</text>
+  <text class="ts" x="950" y="107">1 portion of</text>
+  <text class="m" x="854" y="170">Wiener Schnitzel</text>
+
+  <rect x="1310" y="60" width="570" height="140" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="cs" x="1334" y="112">D-0001</text>
+  <text class="xs" x="1334" y="152">1 x Wiener Schnitzel, booked at once,</text>
+  <text class="xs" x="1334" y="184">no form</text>
+
+  <rect x="830" y="230" width="420" height="290" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="854" y="248" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="893" y="275">Ex 3</text>
+  <text class="ts" x="950" y="277">500 portions: a form</text>
+  <text class="xs" x="854" y="330">Delivery date</text>
+  <rect x="854" y="344" width="372" height="52" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="cs" x="872" y="379">yyyy-MM-dd</text>
+  <rect x="854" y="420" width="34" height="34" rx="6" fill="#ffffff" stroke="#24292f" stroke-width="3"/>
+  <polyline points="861,437 869,446 882,427" fill="none" stroke="#1a7f37" stroke-width="4"/>
+  <text class="m" x="902" y="447">Book the demand anyway</text>
+  <text class="xs" x="854" y="497">Accept, Decline, Cancel</text>
+
+  <rect x="1310" y="230" width="570" height="130" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="1334" y="272">Accept, box ticked</text>
+  <text class="xs" x="1334" y="310">Demand D-0002 noted: 500 x Wiener</text>
+  <text class="xs" x="1334" y="342">Schnitzel, delivery on your date</text>
+
+  <rect x="1310" y="385" width="570" height="135" rx="16" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1334" y="400" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1373" y="427">Ex 4</text>
+  <text class="ts" x="1430" y="429">Decline or unticked box</text>
+  <text class="xs" x="1334" y="472">Nothing booked, no demand number;</text>
+  <text class="xs" x="1334" y="504">a cancel counts as a decline</text>
+
+  <rect x="40" y="590" width="340" height="260" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="610" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="637">Ex 5</text>
+  <text class="hc" x="210" y="700">Claude Code</text>
+  <text class="csc" x="210" y="752">claude mcp add</text>
+  <text class="csc" x="210" y="800">/tasks</text>
+
+  <rect x="430" y="590" width="420" height="130" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="cs" x="454" y="632">update_food_item_stock</text>
+  <text class="xs" x="454" y="670">Wiener Schnitzel below</text>
+  <text class="xs" x="454" y="702">its minimum stock</text>
+
+  <rect x="430" y="745" width="420" height="110" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="cs" x="454" y="788">run_reorder_check</text>
+  <text class="xs" x="454" y="828">returns a task ID at once</text>
+
+  <rect x="910" y="590" width="460" height="265" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="934" y="612" width="150" height="40" rx="20" fill="#bf8700"/>
+  <text class="tag" x="1009" y="641">working</text>
+  <text class="m" x="934" y="700">checked n of m items</text>
+  <path d="M1040,760 a40,40 0 1,1 60,34" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <text class="xs" x="1140" y="770">status polled</text>
+  <text class="xs" x="1140" y="802">every second</text>
+
+  <rect x="1430" y="590" width="450" height="265" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1454" y="612" width="170" height="40" rx="20" fill="#1a7f37"/>
+  <text class="tag" x="1539" y="641">completed</text>
+  <text class="ts" x="1454" y="700">reorder list</text>
+  <text class="xs" x="1454" y="740">every dish below minimum,</text>
+  <text class="xs" x="1454" y="772">Wiener Schnitzel among them</text>
+  <text class="cs" x="1454" y="824">minStock - stock</text>
+
+  <rect x="40" y="880" width="340" height="150" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="898" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="925">Ex 6</text>
+  <text class="tsc" x="210" y="980">Copilot Cowork</text>
+  <text class="xsc" x="210" y="1012">no task support</text>
+  <text class="cs" x="454" y="955">run_reorder_check</text>
+
+  <rect x="910" y="900" width="970" height="130" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="ts" x="934" y="948">Same list, one synchronous response</text>
+  <text class="xs" x="934" y="992">arrives when the check finishes, no status messages in between</text>
+
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M380,270 L430,270" calcMode="linear" keyTimes="0;0.02;0.06;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.02;0.023;0.06;0.063;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M790,325 L830,380" calcMode="linear" keyTimes="0;0.09;0.13;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.09;0.093;0.13;0.133;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="830" y="230" width="420" height="290" rx="16" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.13;0.14;0.3;0.31;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M1250,300 L1310,300" calcMode="linear" keyTimes="0;0.31;0.35;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.31;0.313;0.35;0.353;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="1310" y="230" width="570" height="130" rx="16" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.35;0.36;0.45;0.46;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M380,800 L430,800" calcMode="linear" keyTimes="0;0.5;0.54;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.5;0.503;0.54;0.543;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M850,800 L910,800" calcMode="linear" keyTimes="0;0.56;0.6;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.56;0.563;0.6;0.603;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="910" y="590" width="460" height="265" rx="16" fill="none" stroke="#bf8700" stroke-width="6" opacity="0">
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.6;0.61;0.65;0.66;0.69;0.7;0.74;0.75;0.78;0.79;1" values="0;0;1;1;0;0;1;1;0;0;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="14s" repeatCount="indefinite" path="M1370,720 L1430,720" calcMode="linear" keyTimes="0;0.79;0.83;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.79;0.793;0.83;0.833;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="1430" y="590" width="450" height="265" rx="16" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" keyTimes="0;0.83;0.84;0.95;0.96;1" values="0;0;1;1;0;0"/>
+  </rect>
+</svg>

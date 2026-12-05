@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Meeting Prep Buddy reaches Work IQ as a managed tool scoped to Outlook mail and Calendar, and the .NET client reaches the same Work IQ over A2A</title>
+  <desc id="d">In the middle, Work IQ, hosted by Microsoft, running as the signed-in user. Top, its six sources SharePoint, OneDrive, Outlook mail, Teams, Calendar and People; Exercise 2 keeps only Outlook mail and Calendar selected, because scoping is by whole workload. Left, Meeting Prep Buddy, a Microsoft Copilot harness agent that has the Work IQ tool by default (Exercise 1). Exercise 3: "What meetings do I have today, and which unread mails from today relate to them?" returns today's meetings and related mails; "Summarize what my team wrote in Teams chats today." returns that the agent cannot reach Teams. Right, Exercise 4: the work-iq-client .NET program signs in with the delegated permission WorkIQAgent.Ask and sends one SendMessage request to workiq.svc.cloud.microsoft/a2a/, then prints the status, the answer and its citations. Bottom right, Exercise 5: the MCP tab of the tool gallery lists Foundry IQ, which connects a knowledge base of curated documents, and Fabric IQ, which connects an ontology of business entities and needs a Fabric workspace and ontology ID; Web IQ is not in the gallery and is added by URL at api.microsoft.ai/v3/mcp. A dot carries the agent's question to Work IQ and on to mail and calendar, then the client's A2A request.</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+      .csc { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; text-anchor: middle; }
+      .cs { font-family: Consolas, 'Courier New', monospace; font-size: 26px; font-weight: 700; }
+      .hc { font-size: 34px; font-weight: 700; text-anchor: middle; }
+      .hx { font-size: 44px; font-weight: 700; text-anchor: middle; }
+      .m { font-size: 28px; }
+      .mc { font-size: 28px; text-anchor: middle; }
+      .s { font-size: 28px; fill: #57606a; }
+      .sc { font-size: 28px; fill: #57606a; text-anchor: middle; }
+      .tag { font-size: 26px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .ts { font-size: 28px; font-weight: 600; }
+      .tsc { font-size: 28px; font-weight: 600; text-anchor: middle; }
+      .off { font-size: 28px; fill: #8c959f; text-anchor: middle; text-decoration: line-through; }
+      .xs { font-size: 26px; fill: #57606a; }
+      .xsc { font-size: 26px; fill: #57606a; text-anchor: middle; }
+      .lbl { font-size: 26px; font-weight: 700; fill: #57606a; text-anchor: middle; }
+    </style>
+    <marker id="ah" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L16,8 L0,16 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="30" width="1840" height="210" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="48" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="75">Ex 2</text>
+  <text class="ts" x="162" y="77">Sources, scoped by whole workload</text>
+
+  <rect x="90" y="120" width="270" height="72" rx="36" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text class="off" x="225" y="166">SharePoint</text>
+  <rect x="386" y="120" width="270" height="72" rx="36" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text class="off" x="521" y="166">OneDrive</text>
+  <rect x="682" y="120" width="270" height="72" rx="36" fill="#e9f7ef" stroke="#1a7f37" stroke-width="3"/>
+  <text class="tsc" x="817" y="166">Outlook mail</text>
+  <rect x="978" y="120" width="270" height="72" rx="36" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text class="off" x="1113" y="166">Teams</text>
+  <rect x="1274" y="120" width="270" height="72" rx="36" fill="#e9f7ef" stroke="#1a7f37" stroke-width="3"/>
+  <text class="tsc" x="1409" y="166">Calendar</text>
+  <rect x="1570" y="120" width="270" height="72" rx="36" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+  <text class="off" x="1705" y="166">People</text>
+
+  <polyline points="817,300 817,196" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1180,300 1370,196" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="600,460 700,460" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <polyline points="1320,460 1220,460" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <text class="lbl" x="1270" y="440">A2A</text>
+  <text class="lbl" x="650" y="440">MCP</text>
+
+  <rect x="700" y="300" width="520" height="320" rx="28" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="hx" x="960" y="400">Work IQ</text>
+  <text class="sc" x="960" y="456">hosted by Microsoft</text>
+  <text class="mc" x="960" y="520">runs as the</text>
+  <text class="mc" x="960" y="556">signed-in user</text>
+
+  <rect x="40" y="280" width="560" height="360" rx="24" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="300" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="327">Ex 1</text>
+  <text class="hc" x="320" y="400">Meeting Prep Buddy</text>
+  <text class="sc" x="320" y="446">Microsoft Copilot harness agent</text>
+  <rect x="64" y="480" width="512" height="130" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="tsc" x="320" y="530">Work IQ tool, there by default</text>
+  <text class="xsc" x="320" y="574">a managed MCP tool</text>
+
+  <rect x="1320" y="280" width="560" height="360" rx="24" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="1344" y="300" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="1383" y="327">Ex 4</text>
+  <text class="cs" x="1442" y="328">work-iq-client</text>
+  <text class="sc" x="1600" y="390">.NET client, signed in as the user</text>
+  <rect x="1344" y="414" width="512" height="200" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="csc" x="1600" y="458">WorkIQAgent.Ask</text>
+  <text class="csc" x="1600" y="500">SendMessage to</text>
+  <text class="csc" x="1600" y="536">workiq.svc.cloud.microsoft/a2a/</text>
+  <text class="xsc" x="1600" y="586">prints status, answer, citations</text>
+
+  <rect x="40" y="680" width="560" height="360" rx="20" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <rect x="64" y="700" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="103" y="727">Ex 3</text>
+  <text class="ts" x="162" y="729">Preview chat</text>
+  <rect x="64" y="760" width="512" height="126" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="84" y="798">What meetings do I have today,</text>
+  <text class="m" x="84" y="832">and which unread mails relate?</text>
+  <text class="xs" x="84" y="868">today's meetings and related mails</text>
+  <rect x="64" y="900" width="512" height="120" rx="14" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+  <text class="m" x="84" y="938">Summarize what my team wrote</text>
+  <text class="m" x="84" y="972">in Teams chats today.</text>
+  <text class="xs" x="84" y="1006">cannot reach Teams</text>
+
+  <rect x="660" y="680" width="1220" height="360" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <rect x="684" y="700" width="78" height="38" rx="19" fill="#24292f"/>
+  <text class="tag" x="723" y="727">Ex 5</text>
+  <text class="ts" x="782" y="729">Tool gallery, MCP tab</text>
+  <rect x="684" y="760" width="386" height="256" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="hc" x="877" y="814">Foundry IQ</text>
+  <text class="xsc" x="877" y="866">a knowledge base of</text>
+  <text class="xsc" x="877" y="900">curated documents</text>
+  <rect x="1086" y="760" width="386" height="256" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="hc" x="1279" y="814">Fabric IQ</text>
+  <text class="xsc" x="1279" y="866">an ontology of business</text>
+  <text class="xsc" x="1279" y="900">entities; needs a Fabric</text>
+  <text class="xsc" x="1279" y="934">workspace and ontology ID</text>
+  <rect x="1488" y="760" width="368" height="256" rx="16" fill="#ffffff" stroke="#8c959f" stroke-width="2" stroke-dasharray="10 8"/>
+  <text class="hc" x="1672" y="814">Web IQ</text>
+  <text class="xsc" x="1672" y="866">not in the gallery;</text>
+  <text class="xsc" x="1672" y="900">web grounding, by URL</text>
+  <text class="csc" x="1672" y="960">api.microsoft.ai</text>
+  <text class="csc" x="1672" y="994">/v3/mcp</text>
+
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M600,460 L700,460" calcMode="linear" keyTimes="0;0.03;0.1;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.03;0.033;0.1;0.103;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="700" y="300" width="520" height="320" rx="28" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.1;0.11;0.18;0.19;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M817,300 L817,196" calcMode="linear" keyTimes="0;0.19;0.26;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.19;0.193;0.26;0.263;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M1180,300 L1370,196" calcMode="linear" keyTimes="0;0.19;0.26;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.19;0.193;0.26;0.263;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <circle r="14" fill="#24292f" opacity="0">
+    <animateMotion dur="10s" repeatCount="indefinite" path="M1320,460 L1220,460" calcMode="linear" keyTimes="0;0.5;0.57;1" keyPoints="0;0;1;1"/>
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.5;0.503;0.57;0.573;1" values="0;0;1;1;0;0"/>
+  </circle>
+  <rect x="700" y="300" width="520" height="320" rx="28" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.57;0.58;0.7;0.71;1" values="0;0;1;1;0;0"/>
+  </rect>
+  <rect x="1344" y="414" width="512" height="200" rx="16" fill="none" stroke="#24292f" stroke-width="5" opacity="0">
+    <animate attributeName="opacity" dur="10s" repeatCount="indefinite" keyTimes="0;0.71;0.72;0.86;0.87;1" values="0;0;1;1;0;0"/>
+  </rect>
+</svg>

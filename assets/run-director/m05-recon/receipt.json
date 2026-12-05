@@ -1,0 +1,14 @@
+{
+  "run": "m05-recon",
+  "mode": "read-only",
+  "verdict": "preconditions",
+  "steps": {
+    "1": "ok: 6 environments; harness CH-Food Stock Buddy Monitor with 6 sessions in 7 days; standard GitHub Project Buddy sessions list with 3 sessions",
+    "2": "ok: Add a channel dialog read, Share dialog read, both cancelled; Publish button not pressed",
+    "3": "partial: solutions read in Copilot Studio; make.powerapps.com asked for sign-in (owner step, not done)",
+    "4": "ok: Overview, All agents (Registry, Requests, Local agents), Tools, Settings read",
+    "5": "ok: Data export > App Insights tab, New data export wizard read and cancelled"
+  },
+  "screenshots_saved": false,
+  "note": "screenshots were viewed in the browser tool only and not written to disk"
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">Your Food Stock Buddy opens the catalog table and the demand form from the hosted Food Catalog MCP server, then calculates the order</title>
+  <desc id="d">Three lifelines: the Preview chat where you work, Food Stock Buddy, the Microsoft Copilot harness agent you create in Exercise 1, and the Food Catalog MCP server you add by URL with Authentication None in Exercise 2. Exercise 3: "Show me the food catalog." makes the agent call show_food_catalog, and the server returns the catalog table as a view in the chat, sortable without a message to the agent. Exercise 4: "I want to submit demand." makes the agent call open_demand_form, and the demand form opens in the chat; Submit Demand calls submit_demand for 2 x Wiener Schnitzel and 1 x Kaiserschmarrn, and the form sends the agent the message "I submitted demand D-0004" with your own number. Exercise 5: "Yes, calculate the quantity to order." makes the agent call get_all_food_items and answer with an order quantity per dish, demand plus minimum stock minus stock, at least 0.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="20" y="215" width="1880" height="215" rx="16" fill="#f6f8fa"/>
+    <rect x="20" y="445" width="1880" height="365" rx="16" fill="#f6f8fa"/>
+    <rect x="20" y="825" width="1880" height="235" rx="16" fill="#f6f8fa"/>
+    <text x="44" y="256" font-size="28" font-weight="700" fill="#57606a">Exercise 3</text>
+    <text x="44" y="486" font-size="28" font-weight="700" fill="#57606a">Exercise 4</text>
+    <text x="44" y="866" font-size="28" font-weight="700" fill="#57606a">Exercise 5</text>
+
+    <g stroke="#8c959f" stroke-width="2" stroke-dasharray="8 8">
+      <line x1="420" y1="180" x2="420" y2="1050"/>
+      <line x1="1000" y1="180" x2="1000" y2="1050"/>
+      <line x1="1600" y1="180" x2="1600" y2="1050"/>
+    </g>
+
+    <rect x="220" y="40" width="400" height="140" rx="18" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+    <text x="420" y="102" font-size="32" font-weight="700" fill="#24292f" text-anchor="middle">Preview chat</text>
+    <text x="420" y="148" font-size="28" fill="#57606a" text-anchor="middle">where you work</text>
+
+    <rect x="740" y="40" width="520" height="140" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1000" y="92" font-size="32" font-weight="700" fill="#24292f" text-anchor="middle">Food Stock Buddy</text>
+    <text x="1000" y="132" font-size="26" fill="#57606a" text-anchor="middle">Microsoft Copilot harness agent</text>
+    <text x="1000" y="166" font-size="26" fill="#57606a" text-anchor="middle">Exercise 1</text>
+
+    <rect x="1340" y="40" width="520" height="140" rx="18" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+    <text x="1600" y="92" font-size="32" font-weight="700" fill="#24292f" text-anchor="middle">Food Catalog MCP server</text>
+    <text x="1600" y="132" font-size="26" fill="#57606a" text-anchor="middle">added by URL, Authentication None</text>
+    <text x="1600" y="166" font-size="26" fill="#57606a" text-anchor="middle">Exercise 2</text>
+
+    <rect x="300" y="376" width="240" height="48" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="420" y="409" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle">catalog table</text>
+    <rect x="300" y="606" width="240" height="190" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="420" y="644" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle">demand form</text>
+    <text x="420" y="684" font-size="26" fill="#57606a" text-anchor="middle">2 x Wiener</text>
+    <text x="420" y="716" font-size="26" fill="#57606a" text-anchor="middle">Schnitzel,</text>
+    <text x="420" y="748" font-size="26" fill="#57606a" text-anchor="middle">1 x</text>
+    <text x="420" y="780" font-size="26" fill="#57606a" text-anchor="middle">Kaiserschmarrn</text>
+
+    <g stroke="#8c959f" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <line x1="420" y1="290" x2="996" y2="290"/>
+      <line x1="1000" y1="340" x2="1596" y2="340"/>
+      <line x1="1600" y1="400" x2="544" y2="400"/>
+      <line x1="420" y1="520" x2="996" y2="520"/>
+      <line x1="1000" y1="570" x2="1596" y2="570"/>
+      <line x1="1600" y1="630" x2="544" y2="630"/>
+      <line x1="540" y1="700" x2="1596" y2="700"/>
+      <line x1="540" y1="770" x2="996" y2="770"/>
+      <line x1="420" y1="890" x2="996" y2="890"/>
+      <line x1="1000" y1="950" x2="1596" y2="950"/>
+      <line x1="1000" y1="1010" x2="424" y2="1010"/>
+    </g>
+
+    <text x="710" y="278" font-size="28" fill="#24292f" text-anchor="middle">Show me the food catalog.</text>
+    <text x="1300" y="328" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">show_food_catalog</text>
+    <text x="1300" y="388" font-size="26" fill="#57606a" text-anchor="middle">view in the chat, sortable</text>
+    <text x="710" y="508" font-size="28" fill="#24292f" text-anchor="middle">I want to submit demand.</text>
+    <text x="1300" y="558" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">open_demand_form</text>
+    <text x="1300" y="618" font-size="26" fill="#57606a" text-anchor="middle">form with a stepper per dish</text>
+    <text x="1300" y="688" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">submit_demand</text>
+    <text x="770" y="758" font-size="26" fill="#24292f" text-anchor="middle">I submitted demand D-0004</text>
+    <text x="710" y="878" font-size="28" fill="#24292f" text-anchor="middle">Yes, calculate the quantity to order.</text>
+    <text x="1300" y="938" font-size="26" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">get_all_food_items</text>
+    <text x="710" y="998" font-size="26" fill="#57606a" text-anchor="middle">demand + minStock - inStock, at least 0</text>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # Lab 03: Analyze Data with the Analyst Agent
 
+**Requirements & Setup:** [Licenses](../../setup/01-lizenzen-und-postfach.md)
+
 In this lab you use the Analyst agent in Microsoft Copilot to analyze survey data from an Excel workbook. You ask natural-language prompts to find trends and averages, and you generate charts that communicate the findings. The lab is adapted from the [Microsoft Learn unit Use the Analyst agent](https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/3-exercise-analyst-agent).
 
 > **Note: bring your own license.** You need your own licensed access to Microsoft Copilot and Microsoft 365 data to complete this lab. A course-provided Copilot subscription is not included.

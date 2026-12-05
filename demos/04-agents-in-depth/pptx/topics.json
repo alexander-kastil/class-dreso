@@ -1,0 +1,24 @@
+{
+  "topics": [
+    {
+      "title": "Autonomous Agents & Event Triggers",
+      "subtitle": "Event triggers, payload, unattended runs and maker credentials"
+    },
+    {
+      "title": "Deep Reasoning Models",
+      "subtitle": "The reason keyword on the one step that weighs the rules"
+    },
+    {
+      "title": "Generative Orchestration & Multi-Agent Routing",
+      "subtitle": "The planner, child agents and connected agents"
+    },
+    {
+      "title": "Microsoft Foundry Agents: Core Concepts",
+      "subtitle": "Prompt agents, versions and the stable endpoint"
+    },
+    {
+      "title": "Foundry Agents in Copilot Studio",
+      "subtitle": "A Foundry specialist behind a Standard agent"
+    }
+  ]
+}

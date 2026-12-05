@@ -1,0 +1,16 @@
+kind	dreso	source
+changed	demos/02-standard-agents/01-standard-agents/01-presenter-standard-agent-instructions.md	demos/03-standard-agents/01-standard-agents/01-presenter-standard-agent-instructions.md
+changed	demos/02-standard-agents/01-standard-agents/02-presenter-standard-agent-create.md	demos/03-standard-agents/01-standard-agents/02-presenter-standard-agent-create.md
+changed	demos/02-standard-agents/01-standard-agents/readme.md	demos/03-standard-agents/01-standard-agents/readme.md
+changed	demos/02-standard-agents/02-knowledge/02-presenter-knowledge-public-website.md	demos/03-standard-agents/02-knowledge/02-presenter-knowledge-public-website.md
+changed	demos/02-standard-agents/03-topics/01-presenter-topic-global-variable.md	demos/03-standard-agents/03-topics/01-presenter-topic-global-variable.md
+changed	demos/02-standard-agents/03-topics/02-presenter-topic-slot-filling.md	demos/03-standard-agents/03-topics/02-presenter-topic-slot-filling.md
+changed	demos/02-standard-agents/04-power-fx/01-presenter-power-fx-card-inputs.md	demos/03-standard-agents/04-power-fx/01-presenter-power-fx-card-inputs.md
+changed	demos/02-standard-agents/04-power-fx/02-presenter-power-fx-due-date.md	demos/03-standard-agents/04-power-fx/02-presenter-power-fx-due-date.md
+changed	demos/02-standard-agents/05-adaptive-cards/01-presenter-adaptive-card-number-inputs.md	demos/03-standard-agents/05-adaptive-cards/01-presenter-adaptive-card-number-inputs.md
+changed	demos/02-standard-agents/05-adaptive-cards/02-presenter-adaptive-card-form.md	demos/03-standard-agents/05-adaptive-cards/02-presenter-adaptive-card-form.md
+changed	demos/02-standard-agents/06-publishing/02-presenter-publishing-teams-sharepoint.md	demos/03-standard-agents/06-publishing/02-presenter-publishing-teams-sharepoint.md
+changed	demos/02-standard-agents/06-publishing/readme.md	demos/03-standard-agents/06-publishing/readme.md
+changed	labs/02-standard-agents/02-knowledge/lab-01-ground-with-sharepoint.md	labs/03-standard-agents/02-knowledge/lab-01-ground-with-sharepoint.md
+changed	labs/02-standard-agents/06-publishing/lab-01-publish-to-teams-and-copilot.md	labs/03-standard-agents/06-publishing/lab-01-publish-to-teams-and-copilot.md
+changed	labs/02-standard-agents/readme.md	labs/03-standard-agents/readme.md

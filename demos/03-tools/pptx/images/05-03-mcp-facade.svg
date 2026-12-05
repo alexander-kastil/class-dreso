@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">An MCP facade in front of a legacy API</title>
+  <desc id="d">Left, five MCP clients: Copilot Studio, Microsoft 365 Copilot, Copilot Cowork, Microsoft Foundry and Claude. Each talks MCP to the food catalog service, one ASP.NET Core app that serves an MCP endpoint at /api/mcp with a few task-shaped tools and their descriptions, and its REST endpoints at /api/food side by side. The facade talks REST to the legacy API, the system that was there before. Below, pros and cons by reach, change, design, experience and control. Pros: one server for every MCP client; tools discovered at runtime, so a new operation needs no connector re-import; a few task-shaped tools replace one tool per operation; MCP Apps and elicitation put views and questions on top; descriptions and tool names live in one place. Cons: client support for MCP Apps, elicitation and tasks differs; another service to host, secure and monitor; a badly shaped tool set is now your design; per-user sign-in has to pass through to the legacy API; in the Standard harness MCP tools need generative orchestration and cannot be called from a topic.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse">
+      <path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g stroke="#8c959f" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <line x1="440" y1="125" x2="696" y2="240"/>
+      <line x1="440" y1="225" x2="696" y2="268"/>
+      <line x1="440" y1="325" x2="696" y2="296"/>
+      <line x1="440" y1="425" x2="696" y2="324"/>
+      <line x1="440" y1="525" x2="696" y2="352"/>
+      <line x1="1260" y1="330" x2="1494" y2="330"/>
+    </g>
+    <text x="600" y="120" font-size="28" font-weight="700" fill="#57606a" text-anchor="middle">MCP</text>
+    <text x="1377" y="310" font-size="28" font-weight="700" fill="#57606a" text-anchor="middle">REST</text>
+
+    <g font-size="28" font-weight="600" fill="#24292f" text-anchor="middle">
+      <rect x="60" y="88" width="380" height="74" rx="37" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+      <text x="250" y="135">Copilot Studio</text>
+      <rect x="60" y="188" width="380" height="74" rx="37" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+      <text x="250" y="235">Microsoft 365 Copilot</text>
+      <rect x="60" y="288" width="380" height="74" rx="37" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+      <text x="250" y="335">Copilot Cowork</text>
+      <rect x="60" y="388" width="380" height="74" rx="37" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+      <text x="250" y="435">Microsoft Foundry</text>
+      <rect x="60" y="488" width="380" height="74" rx="37" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+      <text x="250" y="535">Claude</text>
+    </g>
+
+    <rect x="700" y="60" width="560" height="530" rx="20" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+    <text x="980" y="118" font-size="32" font-weight="700" fill="#24292f" text-anchor="middle">Food catalog service</text>
+    <text x="980" y="160" font-size="28" fill="#57606a" text-anchor="middle">one ASP.NET Core app</text>
+    <rect x="724" y="190" width="512" height="200" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+    <text x="980" y="240" font-size="30" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">/api/mcp</text>
+    <text x="980" y="292" font-size="28" fill="#24292f" text-anchor="middle">a few task-shaped tools</text>
+    <text x="980" y="336" font-size="28" fill="#57606a" text-anchor="middle">with their descriptions</text>
+    <rect x="724" y="420" width="512" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+    <text x="980" y="474" font-size="30" font-weight="700" fill="#24292f" text-anchor="middle" font-family="Consolas, Menlo, monospace">/api/food</text>
+    <text x="980" y="522" font-size="28" fill="#57606a" text-anchor="middle">REST endpoints</text>
+
+    <rect x="1500" y="220" width="360" height="220" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+    <text x="1680" y="300" font-size="32" font-weight="700" fill="#24292f" text-anchor="middle">Legacy API</text>
+    <text x="1680" y="350" font-size="28" fill="#57606a" text-anchor="middle">the system that</text>
+    <text x="1680" y="388" font-size="28" fill="#57606a" text-anchor="middle">was there before</text>
+
+    <rect x="60" y="640" width="880" height="400" rx="20" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+    <text x="96" y="700" font-size="32" font-weight="700" fill="#24292f">Pros</text>
+    <g font-size="28" fill="#24292f">
+      <text x="96" y="764"><tspan font-weight="700">Reach</tspan>  one server for every MCP client</text>
+      <text x="96" y="826"><tspan font-weight="700">Change</tspan>  tools found at runtime, no re-import</text>
+      <text x="96" y="888"><tspan font-weight="700">Design</tspan>  a few task-shaped tools, not one per operation</text>
+      <text x="96" y="950"><tspan font-weight="700">Experience</tspan>  views and questions on top</text>
+      <text x="96" y="1012"><tspan font-weight="700">Control</tspan>  descriptions and tool names in one place</text>
+    </g>
+
+    <rect x="980" y="640" width="880" height="400" rx="20" fill="#fff6e5" stroke="#8c959f" stroke-width="2"/>
+    <text x="1016" y="700" font-size="32" font-weight="700" fill="#24292f">Cons</text>
+    <g font-size="28" fill="#24292f">
+      <text x="1016" y="764"><tspan font-weight="700">Reach</tspan>  support for apps, elicitation, tasks differs</text>
+      <text x="1016" y="826"><tspan font-weight="700">Change</tspan>  another service to host, secure, monitor</text>
+      <text x="1016" y="888"><tspan font-weight="700">Design</tspan>  a badly shaped tool set is now yours</text>
+      <text x="1016" y="950"><tspan font-weight="700">Experience</tspan>  per-user sign-in passes through</text>
+      <text x="1016" y="1012"><tspan font-weight="700">Control</tspan>  Standard: no call from a topic</text>
+    </g>
+  </g>
+</svg>

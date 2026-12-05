@@ -17,6 +17,7 @@
         </PackageReference>
         <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.10" />
         <PackageReference Include="ModelContextProtocol.Extensions.Apps" Version="2.4.0" />
+        <PackageReference Include="ModelContextProtocol.Extensions.Tasks" Version="2.4.0" />
         <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.12" />
         <PackageReference Include="Microsoft.FeatureManagement.AspNetCore" Version="4.6.0" />
         <PackageReference Include="Microsoft.Identity.Web" Version="4.13.1" />

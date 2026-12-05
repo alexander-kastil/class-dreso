@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">The five topics of the module in delivery order</title>
+  <desc id="d">01 Monitoring: Monitor Tab, Transcripts and Application Insights. 02 Agent Evaluation: Test Sets and Test Methods. 03 Publishing, Environments and ALM: channels, environments, solutions and Git. 04 Agent 365: Agent Registry and Governance. 05 Agentic Building: Copilot Studio Plugins for Coding Agents, optional.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <style>
+    svg { font-size: 28px; }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .b { font-size: 32px; font-weight: 600; }
+    .s { fill: #57606a; }
+    .n { font-size: 28px; font-weight: 700; fill: #ffffff; }
+    .o { font-size: 26px; font-weight: 600; fill: #57606a; }
+  </style>
+
+  <g>
+    <rect x="80" y="90" width="560" height="420" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <rect x="110" y="120" width="72" height="48" rx="24" fill="#24292f"/>
+    <text class="n" x="146" y="154" text-anchor="middle">01</text>
+    <text class="b" x="110" y="240">Monitoring: Monitor Tab,</text>
+    <text class="b" x="110" y="282">Transcripts &amp;</text>
+    <text class="b" x="110" y="324">Application Insights</text>
+    <text class="s" x="110" y="400">Production signals</text>
+  </g>
+  <g>
+    <rect x="680" y="90" width="560" height="420" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <rect x="710" y="120" width="72" height="48" rx="24" fill="#24292f"/>
+    <text class="n" x="746" y="154" text-anchor="middle">02</text>
+    <text class="b" x="710" y="240">Agent Evaluation:</text>
+    <text class="b" x="710" y="282">Test Sets &amp;</text>
+    <text class="b" x="710" y="324">Test Methods</text>
+    <text class="s" x="710" y="400">Repeatable scores</text>
+    <text class="s" x="710" y="438">before every publish</text>
+  </g>
+  <g>
+    <rect x="1280" y="90" width="560" height="420" rx="20" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+    <rect x="1310" y="120" width="72" height="48" rx="24" fill="#24292f"/>
+    <text class="n" x="1346" y="154" text-anchor="middle">03</text>
+    <text class="b" x="1310" y="240">Publishing,</text>
+    <text class="b" x="1310" y="282">Environments &amp; ALM</text>
+    <text class="s" x="1310" y="400">Channels, environments,</text>
+    <text class="s" x="1310" y="438">solutions and Git</text>
+  </g>
+  <g>
+    <rect x="380" y="570" width="560" height="420" rx="20" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+    <rect x="410" y="600" width="72" height="48" rx="24" fill="#24292f"/>
+    <text class="n" x="446" y="634" text-anchor="middle">04</text>
+    <text class="b" x="410" y="720">Agent 365:</text>
+    <text class="b" x="410" y="762">Agent Registry &amp;</text>
+    <text class="b" x="410" y="804">Governance</text>
+    <text class="s" x="410" y="880">Every agent of the tenant,</text>
+    <text class="s" x="410" y="918">owned and approved</text>
+  </g>
+  <g>
+    <rect x="980" y="570" width="560" height="420" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2" stroke-dasharray="12 8"/>
+    <rect x="1010" y="600" width="72" height="48" rx="24" fill="#57606a"/>
+    <text class="n" x="1046" y="634" text-anchor="middle">05</text>
+    <rect x="1356" y="603" width="154" height="42" rx="21" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+    <text class="o" x="1433" y="633" text-anchor="middle">Optional</text>
+    <text class="b" x="1010" y="720">Agentic Building:</text>
+    <text class="b" x="1010" y="762">Copilot Studio Plugins</text>
+    <text class="b" x="1010" y="804">for Coding Agents</text>
+    <text class="s" x="1010" y="880">Agents as files in</text>
+    <text class="s" x="1010" y="918">the terminal</text>
+  </g>
+</svg>
