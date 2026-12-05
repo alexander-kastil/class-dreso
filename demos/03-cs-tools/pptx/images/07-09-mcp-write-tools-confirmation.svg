@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Read, write and switched-off tools</title>
+<desc id="d">Read tools run freely, write tools need a confirmation and risky tools are switched off.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="80" width="560" height="600" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="360.0" y="350" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Read tools</text>
+<text x="360.0" y="396" font-size="30" fill="#57606a" text-anchor="middle">Harmless</text>
+<text x="360.0" y="438" font-size="30" fill="#57606a" text-anchor="middle">Run without asking</text>
+<rect x="680" y="80" width="560" height="600" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="960.0" y="308" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Write tools</text>
+<text x="960.0" y="354" font-size="30" fill="#57606a" text-anchor="middle">Change a system</text>
+<text x="960.0" y="396" font-size="30" fill="#57606a" text-anchor="middle">Confirm in the instructions</text>
+<text x="960.0" y="438" font-size="30" fill="#57606a" text-anchor="middle">or Ask the end user</text>
+<text x="960.0" y="480" font-size="30" fill="#57606a" text-anchor="middle">before running</text>
+<rect x="1280" y="80" width="560" height="600" rx="16" fill="#fdecec" stroke="#c24141" stroke-width="2"/>
+<text x="1560.0" y="329" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Switched off</text>
+<text x="1560.0" y="375" font-size="30" fill="#57606a" text-anchor="middle">Destructive tools</text>
+<text x="1560.0" y="417" font-size="30" fill="#57606a" text-anchor="middle">Turn Allow all off</text>
+<text x="1560.0" y="459" font-size="30" fill="#57606a" text-anchor="middle">and enable tools one by one</text>
+<rect x="80" y="760" width="1760" height="210" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="856" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">New server tools stay off until you enable them</text>
+<text x="960.0" y="902" font-size="30" fill="#57606a" text-anchor="middle">A confirmation tool needs a message to display</text>
+</svg>

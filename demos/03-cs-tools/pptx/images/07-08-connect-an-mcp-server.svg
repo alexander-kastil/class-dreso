@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Connecting an MCP server</title>
+<desc id="d">The wizard stores name, description, URL and authentication; the orchestrator selects tools by their descriptions.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="120" width="380" height="300" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="270.0" y="240" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Wizard</text>
+<text x="270.0" y="286" font-size="30" fill="#57606a" text-anchor="middle">name, description,</text>
+<text x="270.0" y="328" font-size="30" fill="#57606a" text-anchor="middle">URL, authentication</text>
+<line x1="468" y1="270" x2="532" y2="270" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="540" y="120" width="380" height="300" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="730.0" y="240" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">tools/list</text>
+<text x="730.0" y="286" font-size="30" fill="#57606a" text-anchor="middle">agent discovers</text>
+<text x="730.0" y="328" font-size="30" fill="#57606a" text-anchor="middle">the server's tools</text>
+<line x1="928" y1="270" x2="992" y2="270" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1000" y="120" width="380" height="300" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="1190.0" y="240" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Orchestrator</text>
+<text x="1190.0" y="286" font-size="30" fill="#57606a" text-anchor="middle">reads names and</text>
+<text x="1190.0" y="328" font-size="30" fill="#57606a" text-anchor="middle">descriptions</text>
+<line x1="1388" y1="270" x2="1452" y2="270" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1460" y="120" width="380" height="300" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1650.0" y="240" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool call</text>
+<text x="1650.0" y="286" font-size="30" fill="#57606a" text-anchor="middle">visible in the</text>
+<text x="1650.0" y="328" font-size="30" fill="#57606a" text-anchor="middle">activity map</text>
+<rect x="80" y="520" width="860" height="420" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="679" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Descriptions decide</text>
+<text x="510.0" y="725" font-size="30" fill="#57606a" text-anchor="middle">A vague description is fixed</text>
+<text x="510.0" y="767" font-size="30" fill="#57606a" text-anchor="middle">on the server, not in</text>
+<text x="510.0" y="809" font-size="30" fill="#57606a" text-anchor="middle">Copilot Studio</text>
+<rect x="980" y="520" width="860" height="420" rx="16" fill="#fdecec" stroke="#c24141" stroke-width="2"/>
+<text x="1410.0" y="700" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">No tool call in the map?</text>
+<text x="1410.0" y="746" font-size="30" fill="#57606a" text-anchor="middle">The model answered alone</text>
+<text x="1410.0" y="788" font-size="30" fill="#57606a" text-anchor="middle">and the data may be invented</text>
+</svg>

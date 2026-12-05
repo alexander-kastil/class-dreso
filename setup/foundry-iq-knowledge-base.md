@@ -6,7 +6,7 @@ The lab [Ground an Agent in the Hosted Foundry IQ Knowledge Base](../labs/03-cs-
 
 | Item | Value |
 | --- | --- |
-| Storage account container | `aurora-sourcing` with [sourcing-policy.docx](../labs/04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation/sourcing-policy.docx) and [supplier-incidents.docx](../labs/04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation/supplier-incidents.docx) |
+| Storage account container | `aurora-sourcing` with [sourcing-policy.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/sourcing-policy.docx) and [supplier-incidents.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/supplier-incidents.docx) |
 | Azure AI Search service | A region that supports agentic retrieval; the Foundry tutorial uses Basic or higher |
 | Foundry project | Any project in the [Foundry portal](https://ai.azure.com) with the **New Foundry** toggle on |
 | Knowledge base | `aurora-sourcing-kb`, one Azure Blob Storage knowledge source on the container `aurora-sourcing` |

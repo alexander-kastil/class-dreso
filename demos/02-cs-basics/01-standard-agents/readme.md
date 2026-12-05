@@ -30,9 +30,9 @@ The Copilot Studio home page creates both kinds of agent from one **New agent** 
 
 ## Where a Standard agent lives
 
-Every agent belongs to a Power Platform environment, and the environment holds its Dataverse database, its solutions, and its connections. The environment you select in Copilot Studio before you create the agent is the one it stays in, so pick a dedicated development environment for anything you plan to move to production later. How environments, solutions, and the admin center work is the subject of [Environments, Solutions & the Admin Center](../../05-cs-maintaining/01-environments-solutions/readme.md).
+Every agent belongs to a Power Platform environment, and the environment holds its Dataverse database, its solutions, and its connections. The environment you select in Copilot Studio before you create the agent is the one it stays in, so pick a dedicated development environment for anything you plan to move to production later. How environments, solutions, and the admin center work is the subject of [Publishing, Environments & ALM](../../05-maintaining/03-publishing-environments-alm/readme.md).
 
-![The Power Platform admin center creates environments, assigns security and applies policies; every agent lives inside an environment, where Dataverse holds its solutions.](../../05-cs-maintaining/pptx/images/01-01-environments-admin-center.svg)
+![The Power Platform admin center creates environments, assigns security and applies policies; every agent lives inside an environment, where Dataverse holds its solutions.](../../05-maintaining/pptx/images/01-01-environments-admin-center.svg)
 
 One environment fact changes how a class or a pilot is set up. Learn states that new unmanaged developer environments can't be created from November 15, 2026, and that the Developer Plan sign-up no longer creates one from that date. Use a trial or sandbox environment for a new class tenant.
 

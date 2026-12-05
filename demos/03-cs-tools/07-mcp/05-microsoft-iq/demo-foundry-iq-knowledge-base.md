@@ -18,7 +18,7 @@ Duration: about 25 minutes.
 ## Prerequisites
 
 - An Azure subscription where you can create a storage account and an Azure AI Search service in a region that supports agentic retrieval, and a Foundry project in the [Foundry portal](https://ai.azure.com) with the **New Foundry** toggle on.
-- The two files [sourcing-policy.docx](../../../../labs/04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation/sourcing-policy.docx) and [supplier-incidents.docx](../../../../labs/04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation/supplier-incidents.docx) from the deep reasoning lab, downloaded to the presenter machine.
+- The two files [sourcing-policy.docx](../../../../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/sourcing-policy.docx) and [supplier-incidents.docx](../../../../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/supplier-incidents.docx) from the deep reasoning lab, downloaded to the presenter machine.
 - A Copilot Studio environment with Copilot Credits for Microsoft Copilot harness agents, as described in [Copilot Credits for Microsoft Copilot harness agents and Work IQ](../../../../setup/08-tenant-credit-setup.md).
 
 ## Exercise 1: Put the sourcing pack into Blob Storage

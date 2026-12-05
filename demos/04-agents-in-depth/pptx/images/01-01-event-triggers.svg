@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img"><title>An event in another system fires a trigger, a Power Automate flow that sends the agent a prompt with a payload; the agent's instructions choose among the tools and topics the maker added.</title><style>svg { font-family: Segoe UI, Helvetica, Arial, sans-serif; font-size: 28px; }</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs><rect width="1920" height="1080" fill="#ffffff"/>
+<text x="220" y="215" text-anchor="middle" fill="#57606a" font-size="26" font-weight="600">Event in another system</text>
+<rect x="40" y="250" width="360" height="120" rx="14" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="220" y="302" text-anchor="middle" fill="#24292f" font-size="26">New SharePoint</text>
+<text x="220" y="338" text-anchor="middle" fill="#24292f" font-size="26">list item</text>
+<line x1="400" y1="310" x2="478" y2="535" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="40" y="400" width="360" height="120" rx="14" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="220" y="452" text-anchor="middle" fill="#24292f" font-size="26">New email in a</text>
+<text x="220" y="488" text-anchor="middle" fill="#24292f" font-size="26">shared mailbox</text>
+<line x1="400" y1="460" x2="478" y2="535" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="40" y="550" width="360" height="120" rx="14" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="220" y="602" text-anchor="middle" fill="#24292f" font-size="26">Planner task</text>
+<text x="220" y="638" text-anchor="middle" fill="#24292f" font-size="26">completed</text>
+<line x1="400" y1="610" x2="478" y2="535" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="40" y="700" width="360" height="120" rx="14" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="220" y="752" text-anchor="middle" fill="#24292f" font-size="26">Recurrence:</text>
+<text x="220" y="788" text-anchor="middle" fill="#24292f" font-size="26">a set time</text>
+<line x1="400" y1="760" x2="478" y2="535" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="480" y="230" width="360" height="610" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="660" y="292" text-anchor="middle" fill="#24292f" font-size="34" font-weight="600">Trigger</text>
+<text x="660" y="332" text-anchor="middle" fill="#57606a" font-size="26">a Power Automate flow</text>
+<rect x="510" y="380" width="300" height="120" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+<text x="660" y="432" text-anchor="middle" fill="#24292f" font-size="26">When the event</text>
+<text x="660" y="468" text-anchor="middle" fill="#24292f" font-size="26">happens</text>
+<line x1="660" y1="500" x2="660" y2="568" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="510" y="570" width="300" height="140" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+<text x="660" y="630" text-anchor="middle" fill="#24292f" font-size="26">Sends a prompt</text>
+<text x="660" y="666" text-anchor="middle" fill="#24292f" font-size="26">to the agent</text>
+<rect x="870" y="410" width="240" height="140" rx="14" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="990" y="455" text-anchor="middle" fill="#24292f" font-size="28" font-weight="600">Payload</text>
+<text x="990" y="495" text-anchor="middle" fill="#57606a" font-size="24">event data and</text>
+<text x="990" y="529" text-anchor="middle" fill="#57606a" font-size="24">an instruction</text>
+<line x1="840" y1="610" x2="1138" y2="610" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1140" y="400" width="340" height="400" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="1310" y="470" text-anchor="middle" fill="#24292f" font-size="34" font-weight="600">Agent</text>
+<text x="1310" y="510" text-anchor="middle" fill="#57606a" font-size="24">generative orchestration</text>
+<text x="1310" y="600" text-anchor="middle" fill="#24292f" font-size="26">the instructions</text>
+<text x="1310" y="640" text-anchor="middle" fill="#24292f" font-size="26">decide which tools</text>
+<text x="1310" y="680" text-anchor="middle" fill="#24292f" font-size="26">and topics run</text>
+<rect x="1560" y="330" width="320" height="140" rx="14" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1720.0" y="389.0" text-anchor="middle" fill="#24292f" font-size="32" font-weight="600">Tools</text>
+<text x="1720.0" y="431.0" text-anchor="middle" fill="#57606a" font-size="26">the maker added</text>
+<rect x="1560" y="530" width="320" height="140" rx="14" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1720.0" y="589.0" text-anchor="middle" fill="#24292f" font-size="32" font-weight="600">Topics</text>
+<text x="1720.0" y="631.0" text-anchor="middle" fill="#57606a" font-size="26">the maker added</text>
+<line x1="1480" y1="520" x2="1558" y2="410" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="1480" y1="640" x2="1558" y2="610" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1720" y="730" text-anchor="middle" fill="#57606a" font-size="24">no new action</text>
+<text x="1720" y="764" text-anchor="middle" fill="#57606a" font-size="24">is invented</text>
+<rect x="40" y="920" width="1840" height="80" rx="14" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="960" y="970" text-anchor="middle" fill="#24292f" font-size="28" font-weight="600">Event triggers need generative orchestration</text>
+</svg>

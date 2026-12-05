@@ -10,6 +10,7 @@
 
 ### Changed
 
+- Module 5 topics are reordered: Monitoring and Evaluations first, then Publishing and Channels for standard and harness agents, then ALM, Solutions and git-based deployment, and Agent 365 last. Their demo readmes (`demos/05-cs-maintaining`) follow the new order.
 - Module 5 Test and Evaluate Copilot Studio Agents removed; its topic Test and Evaluate Standard Agents is now topic 04 of Publishing & Maintaining Copilot Studio Agents (demos and labs)
 - Modules renumbered to 01-06: Publishing & Maintaining is Module 5 (05-cs-maintaining), Microsoft 365 Copilot Cowork is Module 6 (06-cowork)
 - Module 4 renamed Autonomous & Multi-Agent Copilot Studio Agents, folder 04-cs-autonomous-agentic

@@ -28,7 +28,7 @@ Your trainer shares the endpoint of the class search service in this form:
 https://<search-service>.search.windows.net
 ```
 
-The knowledge base is named `aurora-sourcing-kb`. The source documents are in this repository under [lab-01-supplier-recommendation](../../../04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation) if you want to read them.
+The knowledge base is named `aurora-sourcing-kb`. The source documents are in this repository under [lab-01-supplier-recommendation](../../../04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation) if you want to read them.
 
 ---
 

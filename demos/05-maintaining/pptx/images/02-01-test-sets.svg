@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">The parts of an evaluation: sources, test set, user profile and run</title>
+  <desc id="d">Five sources fill a test set: a CSV upload, the Quick question set with 10 generated questions, the Full question set with up to 100 generated questions, the Preview chat and questions written by hand. A test set has a data type, single response, which grades the first reply, or conversation, which grades the whole exchange. It holds test cases, each a question with an optional expected response, and up to five test methods. A run executes the test set with one user profile and its connections, and records scores, the date and who ran it.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <style>
+    svg { font-size: 28px; }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .h { font-size: 34px; font-weight: 600; }
+    .b { font-weight: 600; }
+    .s { fill: #57606a; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <rect x="60" y="110" width="500" height="140" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="b" x="90" y="168">CSV upload</text>
+  <text class="s" x="90" y="212">Your own file</text>
+  <rect x="60" y="274" width="500" height="140" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="b" x="90" y="332">Quick question set</text>
+  <text class="s" x="90" y="376">10 generated questions</text>
+  <rect x="60" y="438" width="500" height="140" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="b" x="90" y="496">Full question set</text>
+  <text class="s" x="90" y="540">Up to 100 generated questions</text>
+  <rect x="60" y="602" width="500" height="140" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="b" x="90" y="660">Preview chat</text>
+  <text class="s" x="90" y="704">Your current test chat</text>
+  <rect x="60" y="766" width="500" height="140" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+  <text class="b" x="90" y="824">Written by hand</text>
+  <text class="s" x="90" y="868">Edge cases and refusals</text>
+
+  <path d="M 560 180 H 672" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 560 344 H 672" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 560 508 H 672" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 560 672 H 672" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 560 836 H 672" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="680" y="60" width="600" height="920" rx="20" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="712" y="118">Test set</text>
+
+  <rect x="712" y="146" width="262" height="120" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="843" y="196" text-anchor="middle">Single response</text>
+  <text class="s" x="843" y="238" text-anchor="middle">First reply</text>
+  <rect x="986" y="146" width="262" height="120" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="1117" y="196" text-anchor="middle">Conversation</text>
+  <text class="s" x="1117" y="238" text-anchor="middle">Whole exchange</text>
+
+  <text class="b" x="712" y="326">Test cases</text>
+  <rect x="712" y="346" width="536" height="104" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="740" y="388">Question</text>
+  <text class="s" x="740" y="428">Expected response (optional)</text>
+  <rect x="712" y="466" width="536" height="104" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="740" y="508">Question</text>
+  <text class="s" x="740" y="548">Expected response (optional)</text>
+  <rect x="712" y="586" width="536" height="104" rx="14" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="740" y="628">Question</text>
+  <text class="s" x="740" y="668">Expected response (optional)</text>
+
+  <text class="b" x="712" y="760">Test methods, up to five</text>
+  <rect x="712" y="784" width="96" height="96" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="760" y="842" text-anchor="middle">1</text>
+  <rect x="822" y="784" width="96" height="96" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="870" y="842" text-anchor="middle">2</text>
+  <rect x="932" y="784" width="96" height="96" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="980" y="842" text-anchor="middle">3</text>
+  <rect x="1042" y="784" width="96" height="96" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="1090" y="842" text-anchor="middle">4</text>
+  <rect x="1152" y="784" width="96" height="96" rx="14" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="b" x="1200" y="842" text-anchor="middle">5</text>
+  <text class="s" x="712" y="934">Graders that turn answers into verdicts</text>
+
+  <rect x="1400" y="110" width="460" height="220" rx="20" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="1432" y="172">User profile</text>
+  <text x="1432" y="226">The account the run uses,</text>
+  <text x="1432" y="268">with its connections</text>
+
+  <path d="M 1630 330 V 552" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+  <path d="M 1280 720 H 1392" fill="none" stroke="#57606a" stroke-width="3" marker-end="url(#ah)"/>
+
+  <rect x="1400" y="560" width="460" height="320" rx="20" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="1432" y="622">Run</text>
+  <text x="1432" y="690">Scores</text>
+  <text x="1432" y="740">Date</text>
+  <text x="1432" y="790">Who ran it</text>
+</svg>

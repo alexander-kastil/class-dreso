@@ -10,7 +10,7 @@ Copilot Studio Basics teaches you to create and configure Standard agents, groun
 
 Microsoft Copilot harness agents come next, built side by side with the Standard agents of the earlier modules: the unified Build surface and its orchestrator, Agent Skills in the open SKILL.md format, tools, MCP, and the Workflows designer, grounding with Work IQ, Foundry IQ, and Fabric IQ, testing agents with evaluations, and building apps. 
 
-You then publish and maintain what you build: environments and solutions, Microsoft channels, ALM, and source control. Finally you hand the authoring itself to a coding agent: Claude Code with the Copilot Studio plugins clones an agent to `.mcs.yml` files, adds and validates a topic, publishes and tests it, and migrates a Standard agent to the Microsoft Copilot harness, all from the terminal and every change a file you can diff.
+You then run and govern what you build: monitoring and evaluations, publishing and channels, environments, ALM with solutions, pipelines and Git, and Agent 365 in the Microsoft 365 admin center, each for Standard and Copilot harness agents. Optionally you hand the authoring itself to a coding agent: Claude Code with the Copilot Studio plugins clones an agent to `.mcs.yml` files, adds and validates a topic, publishes and tests it, and migrates a Standard agent to the Microsoft Copilot harness, all from the terminal and every change a file you can diff.
 
 ## Duration
 
@@ -33,8 +33,8 @@ You then publish and maintain what you build: environments and solutions, Micros
 | [Module 1:Introduction to Copilot Cowork & Copilot Studio](demos/01-intro/readme.md) | 3 |
 | [Module 3: Copilot Studio Basics](demos/02-cs-basics/readme.md) | 6 |
 | [Module 4: Extending Copilot Studio Agents with Tools](demos/03-cs-tools/readme.md) | 7 |
-| [Module 5: Autonomous & Multi-Agent Copilot Studio Agents](demos/04-cs-autonomous-agentic/readme.md) | 5 |
-| [Module 6: Publishing & Maintaining Copilot Studio Agents](demos/05-cs-maintaining/readme.md) | 5 |
+| [Module 5: Autonomous & Multi-Agent Copilot Studio Agents](demos/04-agents-in-depth/readme.md) | 5 |
+| [Module 6: Publishing & Maintaining Copilot Studio Agents](demos/05-maintaining/readme.md) | 5 |
 | [Module 2: Microsoft 365 Copilot Cowork](demos/06-cowork/readme.md) | 7 |
 
 ## Schedule
@@ -68,16 +68,16 @@ You then publish and maintain what you build: environments and solutions, Micros
 | 11:55 to 12:55 | Lunch | lunch |
 | 12:55 to 14:05 | Module 5 (theory) | theory |
 | 14:05 to 14:20 | Break | break |
-| 14:20 to 15:00 | [Lab: Create an Autonomous Agent](labs/04-cs-autonomous-agentic/01-autonomous-agents/lab-01-create-an-autonomous-agent.md) | lab |
-| 15:00 to 15:20 | [Lab: Recommend a Supplier with a Deep Reasoning Agent](labs/04-cs-autonomous-agentic/02-deep-reasoning/lab-01-supplier-recommendation.md) | lab |
-| 15:20 to 15:30 | [Lab: Route Work from a Parent Agent to a Child Agent](labs/04-cs-autonomous-agentic/03-multi-agent/lab-01-parent-and-child-agents.md) | lab |
+| 14:20 to 15:00 | [Lab: Create an Autonomous Agent](labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent.md) | lab |
+| 15:00 to 15:20 | [Lab: Recommend a Supplier with a Deep Reasoning Agent](labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation.md) | lab |
+| 15:20 to 15:30 | [Lab: Route Work from a Parent Agent to a Child Agent](labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents.md) | lab |
 | 15:30 to 16:35 | Module 6 (theory) | theory |
 
 ### Day 3: Operations & Cowork
 
 | Time | Item | Type |
 | --- | --- | --- |
-| 09:00 to 09:25 | [Lab: Evaluate a Standard Agent with Test Sets](labs/05-cs-maintaining/04-evaluations/lab-01-evaluate-the-hr-agent.md) | lab |
+| 09:00 to 09:25 | [Lab: Evaluate a Standard Agent with Test Sets](labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md) | lab |
 | 09:25 to 09:35 | Module 6 continued (theory) | theory |
 | 09:35 to 10:30 | Module 2 (theory) | theory |
 | 10:30 to 10:45 | Break | break |

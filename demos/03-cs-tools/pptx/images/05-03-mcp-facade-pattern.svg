@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">MCP facade in front of a legacy API</title>
+<desc id="d">The agent talks MCP to a facade that calls the legacy REST API behind a few task-shaped tools.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="100" width="493" height="280" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="326.5" y="231" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Agent or client</text>
+<text x="326.5" y="277" font-size="30" fill="#57606a" text-anchor="middle">speaks MCP</text>
+<line x1="581" y1="240" x2="705" y2="240" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="713" y="100" width="493" height="280" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="959.5" y="189" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">MCP facade</text>
+<text x="959.5" y="235" font-size="30" fill="#57606a" text-anchor="middle">few task-shaped</text>
+<text x="959.5" y="277" font-size="30" fill="#57606a" text-anchor="middle">tools, one place</text>
+<text x="959.5" y="319" font-size="30" fill="#57606a" text-anchor="middle">for descriptions</text>
+<line x1="1215" y1="240" x2="1339" y2="240" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1347" y="100" width="493" height="280" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="1593.5" y="231" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Legacy API</text>
+<text x="1593.5" y="277" font-size="30" fill="#57606a" text-anchor="middle">REST, unchanged</text>
+<rect x="80" y="480" width="860" height="480" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="648" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Pros</text>
+<text x="510.0" y="694" font-size="30" fill="#57606a" text-anchor="middle">One server for every MCP client</text>
+<text x="510.0" y="736" font-size="30" fill="#57606a" text-anchor="middle">New operation needs no</text>
+<text x="510.0" y="778" font-size="30" fill="#57606a" text-anchor="middle">connector re-import</text>
+<text x="510.0" y="820" font-size="30" fill="#57606a" text-anchor="middle">Views and questions on top</text>
+<rect x="980" y="480" width="860" height="480" rx="16" fill="#fdecec" stroke="#c24141" stroke-width="2"/>
+<text x="1410.0" y="627" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Cons</text>
+<text x="1410.0" y="673" font-size="30" fill="#57606a" text-anchor="middle">Another service to host,</text>
+<text x="1410.0" y="715" font-size="30" fill="#57606a" text-anchor="middle">secure and monitor</text>
+<text x="1410.0" y="757" font-size="30" fill="#57606a" text-anchor="middle">Tool set design is yours</text>
+<text x="1410.0" y="799" font-size="30" fill="#57606a" text-anchor="middle">Per-user sign-in must pass</text>
+<text x="1410.0" y="841" font-size="30" fill="#57606a" text-anchor="middle">through to the legacy API</text>
+</svg>

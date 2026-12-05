@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Prompt builder workflow</title>
+<desc id="d">Describe the intent, draft instructions, add inputs, test with sample values and save.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="160" width="288" height="290" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="224.0" y="275" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Describe</text>
+<text x="224.0" y="321" font-size="30" fill="#57606a" text-anchor="middle">the intent in</text>
+<text x="224.0" y="363" font-size="30" fill="#57606a" text-anchor="middle">your own words</text>
+<line x1="376" y1="305" x2="440" y2="305" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="448" y="160" width="288" height="290" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="592.0" y="275" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Draft</text>
+<text x="592.0" y="321" font-size="30" fill="#57606a" text-anchor="middle">Prompt assistant</text>
+<text x="592.0" y="363" font-size="30" fill="#57606a" text-anchor="middle">writes instructions</text>
+<line x1="744" y1="305" x2="808" y2="305" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="816" y="160" width="288" height="290" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="275" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Add inputs</text>
+<text x="960.0" y="321" font-size="30" fill="#57606a" text-anchor="middle">type / to insert</text>
+<text x="960.0" y="363" font-size="30" fill="#57606a" text-anchor="middle">a typed input</text>
+<line x1="1112" y1="305" x2="1176" y2="305" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1184" y="160" width="288" height="290" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1328.0" y="275" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Test</text>
+<text x="1328.0" y="321" font-size="30" fill="#57606a" text-anchor="middle">sample value</text>
+<text x="1328.0" y="363" font-size="30" fill="#57606a" text-anchor="middle">per input</text>
+<line x1="1480" y1="305" x2="1544" y2="305" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1552" y="160" width="288" height="290" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="1696.0" y="275" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Save</text>
+<text x="1696.0" y="321" font-size="30" fill="#57606a" text-anchor="middle">only when the</text>
+<text x="1696.0" y="363" font-size="30" fill="#57606a" text-anchor="middle">output fits</text>
+<rect x="80" y="560" width="860" height="330" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="674" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Instructions</text>
+<text x="510.0" y="720" font-size="30" fill="#57606a" text-anchor="middle">State the task and the</text>
+<text x="510.0" y="762" font-size="30" fill="#57606a" text-anchor="middle">format of the answer</text>
+<text x="510.0" y="804" font-size="30" fill="#57606a" text-anchor="middle">Forbid extra text around JSON</text>
+<rect x="980" y="560" width="860" height="330" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="1410.0" y="674" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Model settings</text>
+<text x="1410.0" y="720" font-size="30" fill="#57606a" text-anchor="middle">Temperature 0 suits extraction</text>
+<text x="1410.0" y="762" font-size="30" fill="#57606a" text-anchor="middle">and classification</text>
+<text x="1410.0" y="804" font-size="30" fill="#57606a" text-anchor="middle">JSON output is easy to parse</text>
+</svg>

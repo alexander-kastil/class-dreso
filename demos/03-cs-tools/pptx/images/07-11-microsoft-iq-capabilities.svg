@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Microsoft IQ: four capabilities</title>
+<desc id="d">Work IQ, Foundry IQ, Fabric IQ and Web IQ answer different kinds of questions.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="100" width="410" height="520" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="285.0" y="309" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Work IQ</text>
+<text x="285.0" y="355" font-size="30" fill="#57606a" text-anchor="middle">How people work:</text>
+<text x="285.0" y="397" font-size="30" fill="#57606a" text-anchor="middle">mail, meetings,</text>
+<text x="285.0" y="439" font-size="30" fill="#57606a" text-anchor="middle">chats, files</text>
+<rect x="530" y="100" width="410" height="520" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="735.0" y="309" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Foundry IQ</text>
+<text x="735.0" y="355" font-size="30" fill="#57606a" text-anchor="middle">Curated knowledge</text>
+<text x="735.0" y="397" font-size="30" fill="#57606a" text-anchor="middle">bases with agentic</text>
+<text x="735.0" y="439" font-size="30" fill="#57606a" text-anchor="middle">retrieval, citations</text>
+<rect x="980" y="100" width="410" height="520" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="1185.0" y="309" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Fabric IQ</text>
+<text x="1185.0" y="355" font-size="30" fill="#57606a" text-anchor="middle">Business entities</text>
+<text x="1185.0" y="397" font-size="30" fill="#57606a" text-anchor="middle">and data through</text>
+<text x="1185.0" y="439" font-size="30" fill="#57606a" text-anchor="middle">an ontology</text>
+<rect x="1430" y="100" width="410" height="520" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="1635.0" y="309" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Web IQ</text>
+<text x="1635.0" y="355" font-size="30" fill="#57606a" text-anchor="middle">Web grounding APIs</text>
+<text x="1635.0" y="397" font-size="30" fill="#57606a" text-anchor="middle">REST and an</text>
+<text x="1635.0" y="439" font-size="30" fill="#57606a" text-anchor="middle">MCP endpoint</text>
+<rect x="80" y="700" width="1760" height="270" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="960.0" y="826" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Pick the IQ by the question the agent must answer</text>
+<text x="960.0" y="872" font-size="30" fill="#57606a" text-anchor="middle">They work best combined; availability differs per agent type and capability</text>
+</svg>

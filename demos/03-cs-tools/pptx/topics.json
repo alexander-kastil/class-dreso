@@ -1,32 +1,34 @@
 {
   "topics": [
     {
+      "spec": "01",
       "title": "Prompt Tool & Code Interpreter",
-      "subtitle": "A fixed instruction for the canteen order"
+      "subtitle": "Typed inputs, prompt builder and Python for calculations"
     },
     {
-      "title": "Dataverse: Knowledge & Business Records",
-      "subtitle": "Travel claims saved as table rows"
-    },
-    {
+      "spec": "03",
       "title": "Connector Tools: Prebuilt Connectors",
-      "subtitle": "One Teams action, filled from the chat"
+      "subtitle": "One action per tool, inputs, credentials and Dataverse"
     },
     {
+      "spec": "04",
       "title": "Agent Flows: Deterministic Automation",
-      "subtitle": "Fixed steps with a prompt and a reviewer"
+      "subtitle": "Fixed steps, AI actions and human review"
     },
     {
+      "spec": "05",
       "title": "Custom Connectors & REST APIs",
-      "subtitle": "The legacy path and an MCP facade in front of it"
+      "subtitle": "OpenAPI, Entra ID sign-in and the MCP facade"
     },
     {
+      "spec": "06",
       "title": "Computer Use: Apps Without APIs",
-      "subtitle": "Reading and filling web apps by screen"
+      "subtitle": "Screenshot loop, guardrails and credit cost"
     },
     {
+      "spec": "07",
       "title": "MCP Servers as Agent Tools",
-      "subtitle": "Discovery, views, questions, tasks and Work IQ"
+      "subtitle": "Server, apps, elicitation, tasks, discovery and IQ tools"
     }
   ]
 }

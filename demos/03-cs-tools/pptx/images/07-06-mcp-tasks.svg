@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">MCP Tasks for long-running calls</title>
+<desc id="d">The server returns a task ID at once and the client polls the status until the result is completed.</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="140" width="380" height="300" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="270.0" y="281" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Call</text>
+<text x="270.0" y="327" font-size="30" fill="#57606a" text-anchor="middle">long tool call</text>
+<line x1="468" y1="290" x2="532" y2="290" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="540" y="140" width="380" height="300" rx="16" fill="#fff6e5" stroke="#e0a534" stroke-width="2"/>
+<text x="730.0" y="281" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Task ID at once</text>
+<text x="730.0" y="327" font-size="30" fill="#57606a" text-anchor="middle">status: working</text>
+<line x1="928" y1="290" x2="992" y2="290" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1000" y="140" width="380" height="300" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="1190.0" y="260" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Client polls</text>
+<text x="1190.0" y="306" font-size="30" fill="#57606a" text-anchor="middle">short status,</text>
+<text x="1190.0" y="348" font-size="30" fill="#57606a" text-anchor="middle">may cancel</text>
+<line x1="1388" y1="290" x2="1452" y2="290" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1460" y="140" width="380" height="300" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1650.0" y="281" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Completed</text>
+<text x="1650.0" y="327" font-size="30" fill="#57606a" text-anchor="middle">fetch the result</text>
+<rect x="80" y="560" width="860" height="400" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="510.0" y="709" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Statuses</text>
+<text x="510.0" y="755" font-size="30" fill="#57606a" text-anchor="middle">working</text>
+<text x="510.0" y="797" font-size="30" fill="#57606a" text-anchor="middle">input_required</text>
+<text x="510.0" y="839" font-size="30" fill="#57606a" text-anchor="middle">completed</text>
+<rect x="980" y="560" width="860" height="400" rx="16" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="1410.0" y="688" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Why</text>
+<text x="1410.0" y="734" font-size="30" fill="#57606a" text-anchor="middle">Calls are built for seconds;</text>
+<text x="1410.0" y="776" font-size="30" fill="#57606a" text-anchor="middle">one client ends a call after</text>
+<text x="1410.0" y="818" font-size="30" fill="#57606a" text-anchor="middle">100 seconds</text>
+<text x="1410.0" y="860" font-size="30" fill="#57606a" text-anchor="middle">Task is stored: resume by ID</text>
+</svg>

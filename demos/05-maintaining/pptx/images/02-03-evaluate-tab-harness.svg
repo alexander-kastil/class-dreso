@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
+  <title id="t">The Evaluation tab of a Standard agent and the Evaluate tab of a Copilot harness agent</title>
+  <desc id="d">Set types and limits: Standard runs single response or conversation sets, up to 100 questions; the harness runs conversations of up to six question and answer pairs, at most 20 per set. Sources: Standard takes a CSV upload, Quick and Full question sets, Preview chat or cases written by hand; the harness takes a CSV import up to 5 MB, an AI-generated set or cases written by hand. Test methods, up to five per set: Standard uses Answer quality, Content safety, Tool use, Meaning match, Text match, Keyword match, Exact match and Custom; the harness uses General quality as the default, Content safety, Compare meaning, Capability use, Keyword match, Text similarity, Exact match and Classification. User profile: Standard uses a chosen profile with its connections; the harness uses the signed-in user only, and manual authentication is not supported.</desc>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <style>
+    svg { font-size: 30px; }
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #24292f; }
+    .h { font-size: 34px; font-weight: 600; }
+    .l { font-weight: 600; fill: #57606a; }
+    .s { fill: #57606a; }
+    .m { font-size: 28px; }
+  </style>
+
+  <rect x="340" y="40" width="740" height="90" rx="18" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="710" y="97" text-anchor="middle">Standard: Evaluation tab</text>
+  <rect x="1110" y="40" width="750" height="90" rx="18" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+  <text class="h" x="1485" y="97" text-anchor="middle">Copilot harness: Evaluate tab</text>
+
+  <text class="l" x="60" y="196">Set types</text>
+  <text class="l" x="60" y="236">and limits</text>
+  <rect x="340" y="150" width="740" height="150" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="372" y="206">Single response or Conversation</text>
+  <text x="372" y="256">Up to 100 questions</text>
+  <rect x="1110" y="150" width="750" height="150" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="1142" y="206">Up to 20 conversations per set</text>
+  <text x="1142" y="256">Six question and answer pairs each</text>
+
+  <text class="l" x="60" y="370">Sources</text>
+  <rect x="340" y="320" width="740" height="150" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="372" y="376">CSV upload, Quick and Full sets,</text>
+  <text x="372" y="426">Preview chat, written by hand</text>
+  <rect x="1110" y="320" width="750" height="150" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="1142" y="376">CSV import up to 5 MB,</text>
+  <text x="1142" y="426">AI-generated, written by hand</text>
+
+  <text class="l" x="60" y="540">Test methods</text>
+  <text class="s" x="60" y="580">up to five</text>
+  <text class="s" x="60" y="620">per set</text>
+  <rect x="340" y="490" width="740" height="380" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <g class="m">
+    <rect x="364" y="514" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="533" y="556" text-anchor="middle">Answer quality</text>
+    <rect x="718" y="514" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="887" y="556" text-anchor="middle">Content safety</text>
+    <rect x="364" y="602" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="533" y="644" text-anchor="middle">Tool use</text>
+    <rect x="718" y="602" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="887" y="644" text-anchor="middle">Meaning match</text>
+    <rect x="364" y="690" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="533" y="732" text-anchor="middle">Text match</text>
+    <rect x="718" y="690" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="887" y="732" text-anchor="middle">Keyword match</text>
+    <rect x="364" y="778" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="533" y="820" text-anchor="middle">Exact match</text>
+    <rect x="718" y="778" width="338" height="64" rx="12" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+    <text x="887" y="820" text-anchor="middle">Custom</text>
+  </g>
+  <rect x="1110" y="490" width="750" height="380" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <g class="m">
+    <rect x="1134" y="514" width="343" height="64" rx="12" fill="#f3edff" stroke="#24292f" stroke-width="3"/>
+    <text x="1305" y="556" text-anchor="middle" font-weight="600">General quality</text>
+    <rect x="1493" y="514" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1664" y="556" text-anchor="middle">Content safety</text>
+    <rect x="1134" y="602" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1305" y="644" text-anchor="middle">Compare meaning</text>
+    <rect x="1493" y="602" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1664" y="644" text-anchor="middle">Capability use</text>
+    <rect x="1134" y="690" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1305" y="732" text-anchor="middle">Keyword match</text>
+    <rect x="1493" y="690" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1664" y="732" text-anchor="middle">Text similarity</text>
+    <rect x="1134" y="778" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1305" y="820" text-anchor="middle">Exact match</text>
+    <rect x="1493" y="778" width="343" height="64" rx="12" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+    <text x="1664" y="820" text-anchor="middle">Classification</text>
+  </g>
+  <text class="s" x="1110" y="912">General quality is the default</text>
+
+  <text class="l" x="60" y="990">User profile</text>
+  <rect x="340" y="940" width="740" height="110" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="372" y="1006">A chosen profile with its connections</text>
+  <rect x="1110" y="940" width="750" height="110" rx="18" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+  <text x="1142" y="986">The signed-in user only</text>
+  <text class="s" x="1142" y="1028">No manual authentication</text>
+</svg>

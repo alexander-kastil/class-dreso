@@ -7,7 +7,7 @@ Knowledge base for Microsoft at work in low code: Copilot Studio, Copilot Cowork
 ```text
 demos/readme.md                      outline of the class: Duration, Audience, Prerequisites & Requirements, Modules, one section per module, Schedule
 demos/NN-<module>/readme.md          module readme, 6 modules from 01-intro to 06-cowork
-demos/NN-<module>/NN-<topic>/        readme.md (teaching), demo-<slug>.md and presenter-<slug>.md where the topic has demos (none in 01-intro and 01 to 03 of 05-cs-maintaining), companion folders, _images/
+demos/NN-<module>/NN-<topic>/        readme.md (teaching), demo-<slug>.md and presenter-<slug>.md where the topic has demos (none in 01-intro and 01, 03 and 04 of 05-maintaining), companion folders, _images/
 demos/03-cs-tools/07-mcp/NN-<subtopic>/  the one topic with subtopics (01-own-mcp-server to 05-microsoft-iq): readme.md, demo trio, _images/; 07-mcp/readme.md links them
 demos/NN-<module>/pptx/images/       slide diagrams NN-MM-<slug>.svg, in every module
 demos/03-cs-tools/pptx/              also the module deck 03-cs-tools.pptx and .pdf with NN-MM-*.md specs and topics.json, recovered from the OneDrive class folder Classes\dreso
@@ -31,7 +31,7 @@ readme.md                            class overview
 CHANGELOG.md                         change log
 ```
 
-Module and topic numbers are two-digit, in delivery order; do not reorganize them. Copilot Studio spans `02-cs-basics` to `05-cs-maintaining`. Every topic has a teaching readme and a Hands-On Demo, filed inside its `NN-<topic>/` folder, and a Hands-On Lab in the matching `labs/` folder where the topic has one; lab numbering restarts at `lab-01` per topic. A doc that shows a slide diagram embeds that slide's file by relative path; a diagram no slide uses sits in `_images/` beside the doc.
+Module and topic numbers are two-digit, in delivery order; do not reorganize them. Copilot Studio spans `02-cs-basics` to `05-maintaining`. Every topic has a teaching readme and a Hands-On Demo, filed inside its `NN-<topic>/` folder, and a Hands-On Lab in the matching `labs/` folder where the topic has one; lab numbering restarts at `lab-01` per topic. A doc that shows a slide diagram embeds that slide's file by relative path; a diagram no slide uses sits in `_images/` beside the doc.
 
 ## Harness
 

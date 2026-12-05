@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" style="font-family:Segoe UI,Helvetica,Arial,sans-serif">
+<style>svg { font-size: 26px; }</style>
+<title id="t">Lab flow</title>
+<desc id="d">['HR agent'] uses ['Excel Online and', 'flow tools'] to reach ['Rows and results', 'in the chat'].</desc>
+<rect width="1920" height="1080" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#8c959f"/></marker></defs>
+<rect x="80" y="360" width="493" height="360" rx="16" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+<text x="326.5" y="531" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Agent</text>
+<text x="326.5" y="577" font-size="30" fill="#57606a" text-anchor="middle">HR agent</text>
+<line x1="581" y1="540" x2="705" y2="540" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="713" y="360" width="493" height="360" rx="16" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
+<text x="959.5" y="510" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Tool</text>
+<text x="959.5" y="556" font-size="30" fill="#57606a" text-anchor="middle">Excel Online and</text>
+<text x="959.5" y="598" font-size="30" fill="#57606a" text-anchor="middle">flow tools</text>
+<line x1="1215" y1="540" x2="1339" y2="540" stroke="#8c959f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1347" y="360" width="493" height="360" rx="16" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+<text x="1593.5" y="510" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Target</text>
+<text x="1593.5" y="556" font-size="30" fill="#57606a" text-anchor="middle">Rows and results</text>
+<text x="1593.5" y="598" font-size="30" fill="#57606a" text-anchor="middle">in the chat</text>
+</svg>

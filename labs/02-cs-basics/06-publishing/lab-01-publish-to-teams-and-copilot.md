@@ -65,7 +65,7 @@ In order to make the agent actually available in a specific target platform (cha
 By default, when you make and agent and publish it with default settings, the agent will be configured for Microsoft authentication, which means that the agent will rely on Microsoft Entra ID authentication in Teams, Power Apps, or Microsoft 365 Copilot.
 With the default authentication settings, the agent can only be published in **Microsoft Teams and Microsoft 365 Copilot** and **SharePoint** channels, as you can notice from the warning message displayed at the top of the **Channels** tab in the previous screenshot. 
 
-![The authentication model is chosen at publish time, with Authenticate with Microsoft (Entra ID) as the default. Teams and Microsoft 365 Copilot and SharePoint are the Microsoft channels; WhatsApp, a custom website, the demo website and the Direct Line API are advanced channels.](../../../demos/05-cs-maintaining/pptx/images/02-01-publish-channels.svg)
+![The authentication model is chosen at publish time, with Authenticate with Microsoft (Entra ID) as the default. Teams and Microsoft 365 Copilot and SharePoint are the Microsoft channels; WhatsApp, a custom website, the demo website and the Direct Line API are advanced channels.](../../../demos/05-maintaining/pptx/images/02-01-publish-channels.svg)
 
 > **Copilot Studio Authentication model:** You can learn more about authentication of agents in Copilot Studio reading the document [Configure user authentication in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/configuration-end-user-authentication).
 

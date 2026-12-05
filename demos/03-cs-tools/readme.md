@@ -55,7 +55,7 @@ The agent then chooses among everything you added by name and description, so a 
 | Get case status | Works with cases. | Retrieve the current status and owner of a case by case ID. Use for status or ownership questions. Returns the case ID, status, and owner. Doesn't change the case. |
 | Submit case update | Handles case requests. | Submit an approved change to a case by case ID. Use only when the requester asks to update a case and approval is recorded. Returns the submission result. Don't use for status questions. |
 
-Test the choice in the Preview chat: send one request each capability should take and one it should refuse, and read the activity map for the source or tool that ran, with its inputs and outputs. [Connector Tools: Prebuilt Connectors](03-connectors/readme.md) goes deeper into descriptions and credentials, and [Generative Orchestration & Multi-Agent Routing](../04-cs-autonomous-agentic/03-multi-agent/readme.md) into connected agents.
+Test the choice in the Preview chat: send one request each capability should take and one it should refuse, and read the activity map for the source or tool that ran, with its inputs and outputs. [Connector Tools: Prebuilt Connectors](03-connectors/readme.md) goes deeper into descriptions and credentials, and [Generative Orchestration & Multi-Agent Routing](../04-agents-in-depth/03-multi-agent/readme.md) into connected agents.
 
 ## Hands-On Demos
 

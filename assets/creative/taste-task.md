@@ -4,7 +4,7 @@
 
 ## Tendencies
 
-- Nothing is added beside the order: no column, item or topic the owner did not ask for.
+- Nothing is added beside the order: no column, item, topic or tool the owner did not ask for.
   Source: "nobody asked for a granted by col"
 - A change leaves everything the order does not name where it was.
   Source: "who the fuck toled you to move the pager??? Fucking asshole!!!"
@@ -16,7 +16,11 @@
   Source: "what todo? is the lab working and adjusted then close the todo"
 - A reply does not mention what was already removed from the work.
   Source: "did we remove the board tool related stuff from the lab? then why are you still mention it"
-- A mismatch the owner asks about gets fixed, not reported.
+- A defect the owner points at gets fixed, not audited, discussed or reported first.
   Source: "i dont want repots - fix it"
 - A question put to the owner says what the assistant wants done, instead of handing the choice back bare.
   Source: "Module 6 now goes from topic 03 straight to 05-agentic-building, because your CLAUDE.md says not to renumber. Should I renumber it to 04? what do you want"
+- An owner's question gets its direct answer when it arrives, also while agents are running.
+  Source: "Fucking asshole. Answer my question!!!!"
+- Work the owner schedules for later is planned now; only its execution waits.
+  Source: "why cant you start to reflect on a merge back plan now? and execute it when all aboive is done... this is how i meant it ... propose the plan"

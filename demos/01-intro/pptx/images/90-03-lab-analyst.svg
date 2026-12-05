@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">Lab 03</title>
+  <desc id="d">Lab 03: four stages from an uploaded workbook to a chart: Upload, Open Analyst and add an Excel workbook; Find trends, The top three trends in plain language; Compare, Average rating per category; Chart, A bar chart, then explore further. Result: Analysis and charts from natural-language prompts.</desc>
+  <style>svg { font-size: 28px; }</style>
+  <rect width="1920" height="1080" fill="#ffffff"/>
+  <rect x="90" y="215" width="382" height="430" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <circle cx="281" cy="310" r="48" fill="#fff6e5" stroke="#e0a534" stroke-width="3"/>
+  <text x="281" y="326" font-size="44" font-weight="700" fill="#24292f" text-anchor="middle">1</text>
+  <text x="281" y="430" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Upload</text>
+  <text x="281" y="505" font-size="30" fill="#57606a" text-anchor="middle">Open Analyst and</text>
+  <text x="281" y="549" font-size="30" fill="#57606a" text-anchor="middle">add an Excel</text>
+  <text x="281" y="593" font-size="30" fill="#57606a" text-anchor="middle">workbook</text>
+  <line x1="482" y1="430" x2="516" y2="430" stroke="#57606a" stroke-width="4"/>
+  <polygon points="530,430 510,418 510,442" fill="#57606a"/>
+  <rect x="542" y="215" width="382" height="430" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <circle cx="734" cy="310" r="48" fill="#fff6e5" stroke="#e0a534" stroke-width="3"/>
+  <text x="734" y="326" font-size="44" font-weight="700" fill="#24292f" text-anchor="middle">2</text>
+  <text x="734" y="430" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Find trends</text>
+  <text x="734" y="505" font-size="30" fill="#57606a" text-anchor="middle">The top three</text>
+  <text x="734" y="549" font-size="30" fill="#57606a" text-anchor="middle">trends in plain</text>
+  <text x="734" y="593" font-size="30" fill="#57606a" text-anchor="middle">language</text>
+  <line x1="935" y1="430" x2="969" y2="430" stroke="#57606a" stroke-width="4"/>
+  <polygon points="983,430 963,418 963,442" fill="#57606a"/>
+  <rect x="995" y="215" width="382" height="430" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <circle cx="1186" cy="310" r="48" fill="#fff6e5" stroke="#e0a534" stroke-width="3"/>
+  <text x="1186" y="326" font-size="44" font-weight="700" fill="#24292f" text-anchor="middle">3</text>
+  <text x="1186" y="430" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Compare</text>
+  <text x="1186" y="505" font-size="30" fill="#57606a" text-anchor="middle">Average rating</text>
+  <text x="1186" y="549" font-size="30" fill="#57606a" text-anchor="middle">per category</text>
+  <line x1="1388" y1="430" x2="1422" y2="430" stroke="#57606a" stroke-width="4"/>
+  <polygon points="1436,430 1416,418 1416,442" fill="#57606a"/>
+  <rect x="1448" y="215" width="382" height="430" rx="22" fill="#eaf2ff" stroke="#8c959f" stroke-width="2"/>
+  <circle cx="1639" cy="310" r="48" fill="#fff6e5" stroke="#e0a534" stroke-width="3"/>
+  <text x="1639" y="326" font-size="44" font-weight="700" fill="#24292f" text-anchor="middle">4</text>
+  <text x="1639" y="430" font-size="36" font-weight="700" fill="#24292f" text-anchor="middle">Chart</text>
+  <text x="1639" y="505" font-size="30" fill="#57606a" text-anchor="middle">A bar chart,</text>
+  <text x="1639" y="549" font-size="30" fill="#57606a" text-anchor="middle">then explore</text>
+  <text x="1639" y="593" font-size="30" fill="#57606a" text-anchor="middle">further</text>
+  <line x1="1639" y1="645" x2="1639" y2="701" stroke="#57606a" stroke-width="4"/>
+  <polygon points="1639,715 1627,695 1651,695" fill="#57606a"/>
+  <rect x="90" y="715" width="1740" height="150" rx="22" fill="#e9f7ef" stroke="#8c959f" stroke-width="2"/>
+  <text x="960" y="777" font-size="28" fill="#57606a" text-anchor="middle">Result</text>
+  <text x="960" y="827" font-size="38" font-weight="700" fill="#24292f" text-anchor="middle">Analysis and charts from natural-language prompts</text>
+</svg>
