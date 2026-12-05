@@ -84,8 +84,8 @@ A version pinned on the Foundry side keeps the specialist stable while its owner
 
 ## Hands-On Demos
 
-- [Run a New Hire Background Check Through a Foundry Agent](demo-compliance-agent-foundry.md): the presenter builds CS-Compliance Agent on Claude Sonnet 4.6, has it collect and confirm a new hire's details, hands them to the social-profiler agent in Microsoft Foundry, and shows the check stop on an invalid email address.
-- [Connect a Foundry Agent to the Help Desk](demo-connect-a-foundry-agent.md) (optional): the presenter enables the Activity Protocol on the Grey Logistics Device Specialist, connects it to the Grey Logistics IT Help Desk, routes a device question to it, and watches a change on the Foundry side reach the help desk.
+- [Run a New Hire Background Check Through a Foundry Agent](01-demo-foundry-agent-background-check.md): the presenter builds CS-Compliance Agent on Claude Sonnet 4.6, has it collect and confirm a new hire's details, hands them to the social-profiler-class agent in Microsoft Foundry, and shows the check stop on an invalid email address.
+- [Connect a Foundry Agent to the Help Desk](02-demo-foundry-agent-connect.md) (optional): the presenter enables the Activity Protocol on the Grey Logistics Device Specialist, connects it to the Grey Logistics IT Help Desk, routes a device question to it, and watches a change on the Foundry side reach the help desk.
 
 ## Hands-On Lab
 

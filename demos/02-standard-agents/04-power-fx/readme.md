@@ -115,8 +115,8 @@ Guard every value a user may skip with `IsBlank` or `Coalesce`, because a blank 
 
 ## Hands-On Demos
 
-- [Prepare a Travel Expense Claim with Power Fx](demo-expense-claim-power-fx.md): the presenter rebuilds the expense pilot as CS-Travel Expense Refund, collects a claim on a six-field card, and lets three Power Fx formulas create a claim ID and ISO dates that are ready to save.
-- [Calculate a Ticket Due Date with Power Fx](demo-power-fx-in-a-topic.md) (optional): the presenter validates an issue description with a formula, maps a priority to service days with `Switch`, calculates a due date that skips weekends, and formats it for the user.
+- [Prepare a Travel Expense Claim with Power Fx](01-demo-power-fx-card-inputs.md): the presenter rebuilds the expense pilot as CS-Travel Expense Refund, collects a claim on a six-field card, and lets three Power Fx formulas create a claim ID and ISO dates that are ready to save.
+- [Calculate a Ticket Due Date with Power Fx](02-demo-power-fx-due-date.md) (optional): the presenter validates an issue description with a formula, maps a priority to service days with `Switch`, calculates a due date that skips weekends, and formats it for the user.
 
 ## Key Topics covered in this module
 

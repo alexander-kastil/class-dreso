@@ -196,7 +196,7 @@ The plugins in this topic work on Copilot Studio agents through the Power Platfo
 
 ## Hands-On Demo
 
-- [Build and migrate an agent from the terminal](demo-build-and-migrate-from-the-terminal.md)
+- [Build and migrate an agent from the terminal](01-demo-agentic-building-terminal.md)
 
 ## Hands-On Lab
 

@@ -13,7 +13,7 @@ The next lab connects this agent to your HR Agent in Copilot Studio, so the HR t
 - How to create a prompt agent in the Foundry portal and test it in the playground
 - How to add a built-in tool (web search) to an agent
 - How to create a toolbox, put a tool into it, and attach it to an agent
-- How a toolbox version becomes the default that every attached agent uses
+- How an agent pins a toolbox version, and how you switch it to a later one
 
 ## Prerequisites
 
@@ -26,7 +26,7 @@ The next lab connects this agent to your HR Agent in Copilot Studio, so the HR t
 
 ### Step 1: Create it
 
-In the Foundry portal, open the class project and select **Build** > **Agents** > **New agent** > **Build an agent**. Enter the name below with your own number, keep the interaction mode **Text**, and select **Create**. Leave **Use the Microsoft Copilot harness** off.
+In the Foundry portal, open the class project and select **Build** > **Agents** > **New agent** > **Build an agent**. Enter the name below with your own number, keep the interaction mode **Text**, and select **Create agent and open playground**. Leave **Use the Microsoft Copilot harness** off.
 
 ```text
 hr-market-researcher-01
@@ -54,9 +54,9 @@ Notice that the agent's name is permanent: you can't change it after you create 
 
 ### Step 1: Add the tool
 
-Under **Tools**, select **Add** > **Add tools**, open the **Configured** tab, select **Web search** and **Add tool**. Keep **Search the web with Bing Search** selected, select **Add**, then **Save and start new chat**.
+A new agent already has web search. Under **Tools**, select **Add** and check that the **Web search** toggle is on; the same menu shows toggles for **Code interpreter** and **Tool search**. Select **Save and start new chat**.
 
-Expected: **Web search** appears under **Tools**, and a new agent version is saved.
+Expected: **Web search** is on under **Tools**, and a new agent version is saved.
 
 > **Note:** Web search costs extra beyond the model, and the query leaves the Azure compliance boundary. Keep company data out of the questions.
 
@@ -74,34 +74,28 @@ Expected: a short answer with a salary range, the year of the figures and the we
 
 ## Exercise 3: Put a tool into a toolbox
 
-A toolbox holds tools once, behind one endpoint, so several agents use the same configuration. You add a calculation tool to a new toolbox and attach it to your agent.
+A toolbox holds tools once, behind one endpoint, so several agents use the same configuration. You create a toolbox with web search and a calculation tool and attach it to your agent.
 
 ### Step 1: Create the toolbox
 
-In the **Tools** section, select **Add a toolbox** > **Create a toolbox**. Under **Basic info**, enter:
+Select **Save** on your agent first, so its instructions are kept. Then select **Build** > **Tools** > **Toolboxes** > **Create toolbox**. Create it from this page, not from the agent's **Add** menu, which creates a toolbox without a name or description. Under **Basic info**, enter:
 
 | Field | Value |
 |-------|-------|
 | Name | `hr-toolbox-01` with your own number |
 | Description | `Shared calculation tools for the HR team: medians, ranges and offer bands from salary figures.` |
 
-### Step 2: Add the tool and publish
+### Step 2: Set the tools
 
-Under **Included**, select **Add** > **Add tool**, pick **Code interpreter**, and give it this description:
+Under **Included**, keep **web_search** and **code_interpreter** and remove any other item. Turn **Tool search** off, then select **Create**.
 
-```text
-Calculates medians, ranges and offer bands from salary figures that the agent found.
-```
+Expected: `hr-toolbox-01` is saved as version 1.
 
-Select **Add**, then **Publish**.
+### Step 3: Attach it to the agent
 
-Expected: the toolbox is published as version 1, which becomes its default version, and Foundry attaches it to your agent. It shows under **Tools** next to **Web search**.
+Open your agent, select **Add** > **Browse toolboxes**, pick `hr-toolbox-01`, select **Attach**, then **Save**.
 
-### Step 3: Save the agent
-
-Select **Save** for the agent.
-
-Expected: a new agent version that carries the toolbox. Every agent attached to `hr-toolbox-01` uses its default version, so a later toolbox version reaches them once you promote it, without changing the agents.
+Expected: under **Tools**, `hr-toolbox-01 v1` lists **web_search** and **code_interpreter**, the instructions are unchanged, and a new agent version is saved. The agent keeps using version 1: to use a later version, change the toolbox and select **Save** (a new version), then on the agent open **Actions for hr-toolbox-01** > **Switch version**, pick the version and **Save** the agent.
 
 ---
 
@@ -121,7 +115,7 @@ Expected: the agent searches the web for the figures, then calls the code interp
 
 Open the run details of the answer in the playground.
 
-Expected: one web search call and one tool call that reaches the toolbox. The agent chose both from their descriptions and your instructions.
+Expected: the run lists the toolbox's tools (`mcp_list_tools`), and the reasoning names web search and then the code interpreter. The agent chose both from the toolbox and your instructions.
 
 ---
 
@@ -131,8 +125,9 @@ Expected: one web search call and one tool call that reaches the toolbox. The ag
 |---------|-------|
 | **Create** fails with a name conflict | Another learner uses the same name; add your account number |
 | `gpt-5-mini` is not in the model list | The class deployment is missing; ask your trainer |
-| **Web search** is not on the **Configured** tab | Tool support differs by region; ask your trainer which region the project uses |
+| The **Web search** toggle is missing from the **Add** menu | Tool support differs by region; ask your trainer which region the project uses |
 | The toolbox call fails with 403 | The agent's identity needs the **Foundry User** role on the project; ask your trainer |
+| Web search fails with "A user error occurred while executing a tool call" | **Tool search** is on in the toolbox; turn it off, save the toolbox and switch the agent to the new version |
 | The agent calculates in its head and never calls the toolbox | The question asks for no calculation, or the tool description is missing; ask for the median explicitly |
 
 ## Tool or toolbox
@@ -141,8 +136,8 @@ Expected: one web search call and one tool call that reaches the toolbox. The ag
 |---|-------------------|-------------------|
 | Where it is configured | On one agent | Once, in the toolbox |
 | Who else uses it | Nobody | Every agent attached to the toolbox |
-| How a change arrives | Edit every agent | Promote a new toolbox version |
-| What the model sees | Every tool definition | The tools, or with tool search only `tool_search` and `call_tool` |
+| How a change arrives | Edit every agent | Save a new toolbox version and switch each agent to it |
+| What the model sees | Every tool definition | The tools, or with tool search only `tool_search` and `call_tool` (web search failed with tool search on) |
 
 ## Reference
 

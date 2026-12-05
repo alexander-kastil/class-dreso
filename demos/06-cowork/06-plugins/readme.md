@@ -121,7 +121,7 @@ Beyond the official Microsoft 365 plugins, the community publishes ready-to-inst
 
 ## Hands-On Demo
 
-- [Extend Cowork with a Community Plugin](demo-01-plugins.md): install the `dietitian` plugin from the awesome-copilot-cowork-plugins repository, confirm its two skills appear in the **Plugins** list of the Workspace panel, and produce a client nutrition assessment and education handout that mix the plugin's expertise with Cowork's built-in Word skill.
+- [Extend Cowork with a Community Plugin](01-demo-cowork-plugins.md): install the `dietitian` plugin from the awesome-copilot-cowork-plugins repository, confirm its two skills appear in the **Plugins** list of the Workspace panel, and produce a client nutrition assessment and education handout that mix the plugin's expertise with Cowork's built-in Word skill.
 
 ---
 

@@ -61,7 +61,7 @@ You are Grey Logistics Help Hub. Act as a front door:
 A connected agent is another published agent with its own lifecycle. You reuse it instead of copying its knowledge into the parent.
 
 1. In Grey Logistics Help Hub, on **Overview**, select **Add agent** in the **Agents** section.
-2. Under **Connect to an external agent**, select **Copilot Studio** and pick **HR Agent** from the list.
+2. Under **Select an agent in your environment**, select **View all** and pick **HR Agent**. (**Connect to an external agent** lists only Fabric, Microsoft Foundry, Microsoft 365 Agents SDK and A2A.)
 3. Replace the description with this text. It is a local copy that you control, and it drives when the parent chooses the HR Agent:
 
 ```text

@@ -45,7 +45,7 @@ Forms for MCP apps are easy to generate: describe the fields, the behavior (step
 
 ## Hands-On Demo
 
-- [Show the Food Catalog as MCP Apps in the Chat](demo-food-catalog-mcp-apps.md): the presenter connects the food catalog server to a Microsoft Copilot harness agent, opens the catalog table and the demand form as views in the chat, books a demand from the form, and compares the form with the Adaptive Card it replaces.
+- [Show the Food Catalog as MCP Apps in the Chat](01-demo-mcp-apps.md): the presenter connects the food catalog server to a Microsoft Copilot harness agent, opens the catalog table and the demand form as views in the chat, books a demand from the form, and compares the form with the Adaptive Card it replaces.
 
 ## Hands-On Lab
 

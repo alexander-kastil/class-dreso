@@ -1,26 +1,10 @@
-# Work IQ & Microsoft IQ
+# Microsoft IQ: Foundry IQ, Fabric IQ and Web IQ
 
-Some MCP servers are hosted by Microsoft. This subtopic covers Work IQ as a tool and the Microsoft IQ family of Foundry IQ, Fabric IQ and Web IQ.
-
-## Work IQ: the work context as a tool
-
-Work IQ is Microsoft's intelligence layer over how people work in Microsoft 365: mail, meetings, chats, files and people. In Copilot Studio it is a managed MCP tool. It is generally available on the Microsoft Copilot harness and added by default to every new agent there.
-
-You scope it by workload: SharePoint, OneDrive, Outlook mail, Teams, Calendar and People are selected by default, and Business apps (Dynamics 365 and Power Apps) is a preview workload you switch on in the agent's settings. Selection is whole workloads only, not single sites or mailboxes. Write operations are on by default, within the signed-in user's permissions, and admins govern the tool in the Microsoft 365 admin center.
-
-Standard agents have no Work IQ tool. They have the older workload tools, such as Mail, Teams, OneDrive, SharePoint, Calendar and Word, which Learn describes as a legacy experience that is not a rebrand of Work IQ and runs on standard licensing. Work IQ runs on Copilot Credits with consumption billing, and no separate spending policy is required.
-
-| Way in | What it is | Use it for |
-|--------|------------|------------|
-| Work IQ tool in a Copilot harness agent | A managed MCP tool, scoped by workload | An agent in Copilot Studio that needs the user's work context |
-| Work IQ MCP server | Tools such as `search_paths`, `get_schema`, `fetch` and `ask` for a coding agent | Reading work signals from a terminal |
-| Work IQ over A2A | Agent-to-agent calls to `https://workiq.svc.cloud.microsoft/a2a/` from your own app | An app of your own that asks Work IQ a question |
-
-The class repository carries a small A2A client in [`src/work-iq-client`](../../../../src/work-iq-client). It signs in with the Microsoft Authentication Library, sends one `SendMessage` request with A2A version 1.0, and prints the answer with its citations; every call runs as the signed-in user, so the answer matches what Copilot Chat gives the same person. See [Work IQ in Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/add-work-iq) and the [Work IQ A2A overview](https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/a2a/overview).
+Some MCP servers are hosted by Microsoft. This subtopic covers the Microsoft IQ family of Foundry IQ, Fabric IQ and Web IQ; Work IQ as a tool has its own topic, [Work IQ as a Tool](../../07-work-iq/readme.md).
 
 ## Microsoft IQ: Foundry, Fabric and Web
 
-Work IQ is one of four capabilities of Microsoft IQ, the intelligence layer that grounds agents in shared context. Each answers a different kind of question, each stands alone, and Microsoft says they work best combined.
+Work IQ, covered in [Work IQ as a Tool](../../07-work-iq/readme.md), is one of four capabilities of Microsoft IQ, the intelligence layer that grounds agents in shared context. Each answers a different kind of question, each stands alone, and Microsoft says they work best combined.
 
 | IQ | Reasons over | Reaches an agent as | Status and limits |
 |----|--------------|---------------------|-------------------|
@@ -52,8 +36,7 @@ An agent has one Foundry IQ connection. After saving, rename the tool and descri
 
 ## Hands-On Demos
 
-- [Give an Agent the Work Context with Work IQ](demo-work-iq-tool.md): the presenter scopes the Work IQ tool of a Microsoft Copilot harness agent by workload, then calls the Work IQ A2A endpoint from the class .NET client and compares the three IQ servers in the tool gallery.
-- [Build a Foundry IQ Knowledge Base and Connect It to an Agent](demo-foundry-iq-knowledge-base.md): the presenter turns the Aurora Provisions sourcing policy and incident log into a Foundry IQ knowledge base, connects it to a Microsoft Copilot harness agent, and traces an answer that combines both documents.
+- [Build a Foundry IQ Knowledge Base and Connect It to an Agent](01-demo-mcp-foundry-iq.md): the presenter turns the Aurora Provisions sourcing policy and incident log into a Foundry IQ knowledge base, connects it to a Microsoft Copilot harness agent, and traces an answer that combines both documents.
 
 ## Hands-On Lab
 

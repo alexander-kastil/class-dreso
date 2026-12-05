@@ -32,7 +32,7 @@ Governance comes from the connector layer. Copilot Studio reaches MCP servers th
 
 ## Hands-On Demo
 
-- [Connect the Help Desk Agent to the Microsoft Learn MCP Server](demo-connect-an-mcp-server.md) (optional): the presenter adds the Microsoft Learn Docs MCP Server from the catalog, inspects its tools, restricts them with **Allow all**, routes Microsoft how-to questions to it in the instructions, and connects the same server a second time through the onboarding wizard.
+- [Connect the Help Desk Agent to the Microsoft Learn MCP Server](01-demo-mcp-connect-server.md) (optional): the presenter adds the Microsoft Learn Docs MCP Server from the catalog, inspects its tools, restricts them with **Allow all**, routes Microsoft how-to questions to it in the instructions, and connects the same server a second time through the onboarding wizard.
 
 ## Hands-On Lab
 

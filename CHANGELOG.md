@@ -7,8 +7,15 @@
 - The Foundry agents topic explains the Foundry toolbox, how it benefits agents, and whether Copilot and Copilot Studio can use it. The Microsoft IQ topic adds a Foundry IQ knowledge base demo, lab and setup doc.
 - Lab 02 of the GitHub MCP module (`labs/03-cs-tools/07-mcp`) manages a software project through the GitHub MCP server, in English and German, with a connection diagram.
 - The MCP demos of module 03 cover elicitation and tasks, MCP apps and the food catalog MCP server, with the food catalog server's new elicitation on `submit_demand` and `run_reorder_check` task tool.
+- Module 5 gets demos for monitoring sessions and for Agent 365 cost, 10 minutes each, and the demo guide lists the M365 admin links for quick navigation.
+- The agent flow lab of module 3 writes its result to a SharePoint list, and participants get the list schema and how to create it.
 
 ### Changed
+
+- The presenter files of the demos link the Copilot Studio agent they use at the top of the file.
+- The demo file names carry a number prefix per feature.
+- Demo guides are `NN-demo-<feature>.md` and their presenter notes `NN-presenter-<feature>.md`, sharing the feature slug, because the owner said "demos should be demo-<slug>, presenters presenter-<slug>"; the `demo-presenter-` names are gone.
+- The module 3 labs table has Description and Minutes columns in place of Focus.
 
 - Module 5 topics are reordered: Monitoring and Evaluations first, then Publishing and Channels for standard and harness agents, then ALM, Solutions and git-based deployment, and Agent 365 last. Their demo readmes (`demos/05-cs-maintaining`) follow the new order.
 - Module 5 Test and Evaluate Copilot Studio Agents removed; its topic Test and Evaluate Standard Agents is now topic 04 of Publishing & Maintaining Copilot Studio Agents (demos and labs)

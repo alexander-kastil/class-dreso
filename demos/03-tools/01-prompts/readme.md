@@ -83,8 +83,8 @@ The prompt tool belongs to Standard agents. In Microsoft Copilot harness agents 
 
 ## Hands-On Demos
 
-- [Calculate the Canteen Order with a Prompt](demo-food-order-prompt.md): the presenter gives CS-Food Stock Buddy a prompt that takes the demand and the stock as JSON and returns the quantity to order per dish, called from a topic that passes both values without asking the user.
-- [Triage and Analyze Help Desk Tickets with Prompt Tools](demo-prompt-tool-with-code-interpreter.md) (optional): the presenter drafts a triage prompt with Prompt assistant, locks its output to JSON, then builds a second prompt whose code interpreter computes backlog statistics that a model alone would guess.
+- [Calculate the Canteen Order with a Prompt](01-demo-prompt-tool-calculation.md): the presenter gives CS-Food Stock Buddy a prompt that takes the demand and the stock as JSON and returns the quantity to order per dish, called from a topic that passes both values without asking the user.
+- [Triage and Analyze Help Desk Tickets with Prompt Tools](02-demo-prompt-code-interpreter.md) (optional): the presenter drafts a triage prompt with Prompt assistant, locks its output to JSON, then builds a second prompt whose code interpreter computes backlog statistics that a model alone would guess.
 
 ## Hands-On Lab
 

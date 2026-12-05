@@ -30,15 +30,15 @@ Guided, copy-paste demos that put each topic to work. Most run on one shared sce
 
 | Topic | Demo |
 |-------|------|
-| [Getting Started with Cowork](01-intro/readme.md) | [Compile a Q3 Business Review Deck](01-intro/demo-01-quarterly-review.md) |
-| [Getting Started with Cowork](01-intro/readme.md) | [Schedule a Meeting Where Your Week Has Room](01-intro/demo-02-workiq-scheduling.md) |
-| [Understanding Skills](02-built-in-skills/readme.md) | [Produce a Competitive Market Brief](02-built-in-skills/demo-01-research-brief.md) |
-| [Creating Custom Skills](03-custom-skills/readme.md) | [Turn a Market Brief into a Repeatable Product Pitch](03-custom-skills/demo-01-product-pitch-skill.md) |
-| [Creating Custom Skills](03-custom-skills/readme.md) | [Build a Reusable Meeting-Prep Skill](03-custom-skills/demo-02-meeting-prep-skill.md) |
-| [Organizing Work with Projects](04-projects/readme.md) | [Run the Q3 Close as a Project](04-projects/demo-01-q3-close-project.md) |
-| [Scheduled Prompts & Event-Driven Tasks](05-automation/readme.md) | [Automate a Weekly Status Report](05-automation/demo-01-automation.md) |
-| [Extending Cowork with Plugins](06-plugins/readme.md) | [Extend Cowork with a Community Plugin](06-plugins/demo-01-plugins.md) |
-| [Human-in-the-Loop: Staying in Control](07-staying-in-control/readme.md) | [Turn a Partner Meeting into a Follow-Up Package](07-staying-in-control/demo-01-follow-up.md) |
+| [Getting Started with Cowork](01-intro/readme.md) | [Compile a Q3 Business Review Deck](01-intro/01-demo-cowork-office-deck.md) |
+| [Getting Started with Cowork](01-intro/readme.md) | [Schedule a Meeting Where Your Week Has Room](01-intro/02-demo-cowork-calendar-scheduling.md) |
+| [Understanding Skills](02-built-in-skills/readme.md) | [Produce a Competitive Market Brief](02-built-in-skills/01-demo-cowork-deep-research.md) |
+| [Creating Custom Skills](03-custom-skills/readme.md) | [Turn a Market Brief into a Repeatable Product Pitch](03-custom-skills/01-demo-cowork-skill-pitch.md) |
+| [Creating Custom Skills](03-custom-skills/readme.md) | [Build a Reusable Meeting-Prep Skill](03-custom-skills/02-demo-cowork-skill-meeting-prep.md) |
+| [Organizing Work with Projects](04-projects/readme.md) | [Run the Q3 Close as a Project](04-projects/01-demo-cowork-project.md) |
+| [Scheduled Prompts & Event-Driven Tasks](05-automation/readme.md) | [Automate a Weekly Status Report](05-automation/01-demo-cowork-scheduled-task.md) |
+| [Extending Cowork with Plugins](06-plugins/readme.md) | [Extend Cowork with a Community Plugin](06-plugins/01-demo-cowork-plugins.md) |
+| [Human-in-the-Loop: Staying in Control](07-staying-in-control/readme.md) | [Turn a Partner Meeting into a Follow-Up Package](07-staying-in-control/01-demo-cowork-mail-follow-up.md) |
 
 ## Hands-On Learning
 

@@ -12,7 +12,7 @@ You connect the knowledge base to Food Stock Buddy, the Microsoft Copilot harnes
 
 - How to add a Foundry IQ knowledge base to a Microsoft Copilot harness agent
 - How a connection with your own identity decides what the agent may read
-- How a description makes the agent choose between Foundry IQ and Work IQ
+- How the instructions make the agent choose between Foundry IQ and Work IQ
 - How to tell from the activity trace which source an answer came from
 
 ## Prerequisites
@@ -56,44 +56,34 @@ Notice that the agent now has three places to look: the Food Catalog server, the
 
 ### Step 1: Create the connection
 
-On the **Build** tab, select **Tools** in the components panel. In the **Add a tool** dialog, select **Foundry IQ**, then **Create new connection**. Fill in the connection:
+On the **Build** tab, select **Tools** in the components panel. In the **Add a tool** dialog, search for `Foundry IQ`, open **Azure - Foundry IQ**, then **Foundry IQ Knowledge Retrieval MCP**. Under **Choose a connection**, select **Create new connection** and fill it in:
 
 | Field | Value |
 |-------|-------|
-| Authentication type | **Microsoft Entra ID Integrated** |
+| Authentication type | **Microsoft Entra ID Integrated** (the default is API key) |
 | Foundry IQ Search Service endpoint | The endpoint your trainer shared |
 
-Select **Create**, then **Next**.
+Select **Create** and pick your account in the Microsoft sign-in window.
 
-Expected: the connection is created and Copilot Studio lists the knowledge bases your account may read.
+Expected: the connection is created and the **Configure the server** page opens.
 
 ### Step 2: Add the knowledge base
 
-Select `aurora-sourcing-kb`, then **Add to agent**, then **Save**.
+On **Configure the server**, wait about 10 seconds until the **Knowledge Base Name** list fills, select `aurora-sourcing-kb`, then **Add**.
 
 Expected: the **Tools** section of the **Build** tab shows the Foundry IQ connection next to Work IQ and the Food Catalog server. With **Microsoft Entra ID Integrated** every search runs as the signed-in user, so a colleague without read access gets no results from the same agent.
 
 ---
 
-## Exercise 3: Describe the tool
+## Exercise 3: See what tells the two document tools apart
 
-### Step 1: Rename it
+The agent now has two tools that read documents: Work IQ over your files and mail, and the knowledge base. The Foundry IQ tool has no name or description field of its own, so the agent's instructions from Exercise 1 and the knowledge base's retrieval instructions are what send policy and incident questions to it.
 
-Select the Foundry IQ connection in the **Tools** section and set the name:
+### Step 1: Open the tool
 
-```text
-Aurora sourcing policy and incidents
-```
+Select **Foundry IQ Knowledge Retrieval MCP** in the **Tools** section and read the **Edit tool** dialog: **Connection**, **Tools** with `knowledge_base_retrieve`, **Inputs** and **Tool permissions**. Select **Cancel**.
 
-### Step 2: Write the description
-
-Paste this description and select **Save**:
-
-```text
-Aurora Provisions sourcing policy SP-14 for the 2026 organic green tea contract, with eligibility rules R1 to R4, award rules R5 to R8 and the documentation duties, and the supplier incident log with severity and status as of 2026-03-15. Use for questions about supplier eligibility, incidents, the concentration cap and the award rules. It holds no scorecard figures such as on-time delivery, defect rate or price index.
-```
-
-Expected: the tool list shows the new name. The description says what the knowledge base holds, when to use it and what it does not hold, which is what the agent reads when it chooses.
+Expected: the dialog lists `knowledge_base_retrieve` under **Tools** and offers no name or description to change.
 
 ---
 
@@ -168,9 +158,9 @@ Expected: the trace shows a Work IQ call and no Foundry IQ step, because the que
 | Symptom | Cause |
 |---------|-------|
 | **Foundry IQ** is missing in **Add a tool** | The agent runs on the Standard harness; Food Stock Buddy was created from the home page cards, which use the Microsoft Copilot harness |
-| `aurora-sourcing-kb` is not in the list | Your account has no read access yet, or the role assignment is still propagating; ask your trainer and retry after a few minutes |
+| `aurora-sourcing-kb` is not in the list | The list takes about 10 seconds to fill; if it stays empty, your account has no read access yet or the role assignment is still propagating, so ask your trainer and retry after a few minutes |
 | The connection fails at **Create** | The endpoint is incomplete; it starts with `https://` and ends with `.search.windows.net` |
-| The policy question goes to Work IQ | The description is missing or still the default; paste the description from Exercise 3 and start a new conversation |
+| The policy question goes to Work IQ | The agent's instructions don't name the knowledge base; check the instructions from Exercise 1 and start a new conversation |
 | Adding a second Foundry IQ connection fails | An agent has one Foundry IQ connection; remove the first one with **x** |
 
 ## Knowledge source or Foundry IQ

@@ -93,8 +93,8 @@ Choose the facade when several agents or clients need the same managed toolset, 
 
 ## Hands-On Demos
 
-- [Give the Canteen Agent Live Stock from a REST API](demo-food-catalog-rest-connector.md) (optional, self-study): the presenter turns the food catalog's OpenAPI file into the CS-Food Catalog custom connector, gives CS-Food Stock Buddy three tools from it, and replaces the sample stock with the live list.
-- [Call a Public API from a Topic and as a REST API Tool](demo-rest-api-tool.md) (optional, self-study): the presenter calls a public holiday API with an HTTP request node in a topic, then describes the same endpoint in OpenAPI and adds it as a REST API tool the orchestrator chooses on its own.
+- [Give the Canteen Agent Live Stock from a REST API](01-demo-rest-api-custom-connector.md) (optional, self-study): the presenter turns the food catalog's OpenAPI file into the CS-Food Catalog custom connector, gives CS-Food Stock Buddy three tools from it, and replaces the sample stock with the live list.
+- [Call a Public API from a Topic and as a REST API Tool](02-demo-rest-api-public-api.md) (optional, self-study): the presenter calls a public holiday API with an HTTP request node in a topic, then describes the same endpoint in OpenAPI and adds it as a REST API tool the orchestrator chooses on its own.
 
 ## Hands-On Lab
 

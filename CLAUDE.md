@@ -7,8 +7,8 @@ Knowledge base for Microsoft at work in low code: Copilot Studio, Copilot Cowork
 ```text
 demos/readme.md                      outline of the class: Duration, Audience, Prerequisites & Requirements, Modules, one section per module, Schedule
 demos/NN-<module>/readme.md          module readme, 6 modules from 01-intro to 06-cowork
-demos/NN-<module>/NN-<topic>/        readme.md (teaching), demo-<slug>.md and presenter-<slug>.md where the topic has demos (none in 01-intro and 01, 03 and 04 of 05-maintaining), companion folders, _images/
-demos/03-tools/06-mcp/NN-<subtopic>/  the one topic with subtopics (01-own-mcp-server to 05-microsoft-iq): readme.md, demo trio, _images/; 06-mcp/readme.md links them
+demos/NN-<module>/NN-<topic>/        readme.md (teaching), NN-demo-<feature>.md and NN-presenter-<feature>.md per demo (NN = order in the topic readme, one feature slug shared by both, one presenter per demo: H1, Guide, Agents, one paragraph, main steps) where the topic has demos (none in 01-intro and 01, 03 and 04 of 05-maintaining), companion folders, _images/
+demos/03-tools/06-mcp/NN-<subtopic>/  the one topic with subtopics (01-own-mcp-server to 05-microsoft-iq): readme.md, NN-demo and NN-presenter pair, _images/; 06-mcp/readme.md links them
 demos/NN-<module>/pptx/images/       slide diagrams NN-MM-<slug>.svg, in every module
 demos/03-tools/pptx/              also the module deck 03-tools.pptx and .pdf with NN-MM-*.md specs and topics.json, recovered from the OneDrive class folder Classes\dreso
 labs/NN-<module>/                    readme.md (one lab table, Deutsch column, none in 01-intro), NN-<topic>/lab-NN-<slug>.md and -de.md where German was asked for, _images/; 01-intro and 06-cowork keep their labs at the module root; every lab opens with a `**Requirements & Setup:**` line under its H1 that links its setup docs
@@ -21,6 +21,7 @@ src/food-demand-agent/               declarative agent app package with an MCP p
 src/food-shop/                       Angular sample app
 src/food-catalog-service/            catalog service of the food shop (.NET)
 src/work-iq-client/                  Work IQ A2A console client (.NET)
+src/hr-a2a-agent/                    HR agent on Microsoft Agent Framework served over A2A (.NET): Dockerfile, deploy.azcli for Azure Container Apps
 src/assets/                          food-api-swagger.json, candidates/, hr-documents/
 src/main.bicep, deploy-apis.azcli, deploy-apis.ps1  deployment of the sample projects
 src/readme.md                        overview of the sample projects
@@ -47,7 +48,7 @@ Orchestration runs in the installed plugins and the house rules in `~/.claude/CL
 - No comments of any kind in code under `src/` (`//`, `/* */`, `///`, `#`, JSDoc, `TODO`, commented-out code); delete any you meet in a file you edit, keep prose in `readme.md`.
 - No error handling in scripts unless explicitly requested.
 - Labs run with no command-line tool on the learner's machine (no PnP PowerShell, `npx`, `dotnet run`, dev tunnels) and build on the hosted class services; presenter demos may use them.
-- This repo is a sourcing repo: no schedule changes and no day plans. Classes are defined in `classes/` and handled with `/class-authoring-plugin:create-class` (`help` lists the commands); a new module enters a class only when the owner names that class.
+- This repo is built from the class source `D:\git-classes\copilot-at-work` (`classes/dreso/class.yml`, handled with `/class-authoring-plugin:create-class`; `help` lists the commands): no schedule changes and no day plans here, and a new module enters a class only when the owner names that class. A topic added, moved or split here is done in the source too, when the owner says (owner, 2026-12-05: "we have to do this split also in source", "add the a2a demo after is has been checked"); until then it joins the port list in `tasks/lessons.md` in the turn that makes it.
 - German lab versions (`-de.md`) are written only when the owner asks for German in that request.
 - While the repo turns into a knowledge base, `demos/readme.md` and the topic lists of the module readmes stay untouched, and slide specs are not changed: slide changes are recorded in the module's `pptx-delta-index.md` for a later deck run.
 

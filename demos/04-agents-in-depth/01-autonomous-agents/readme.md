@@ -76,8 +76,8 @@ Frequent triggers also count against service quotas, and an agent that exceeds t
 
 ## Hands-On Demos
 
-- [Answer Return Requests from a Shared Mailbox with an Autonomous Agent](demo-returns-agent-mailbox-trigger.md): the presenter rebuilds CS-Returns Agent on the returns policy, adds a mail tool on maker credentials and a shared-mailbox trigger, and follows a replayed and a published run on the **Activity** page.
-- [Trigger an Autonomous Agent from a SharePoint List](demo-trigger-an-autonomous-agent.md) (optional): the presenter adds a SharePoint item-created trigger to the Grey Logistics IT Help Desk agent, tests it with a recorded event, reads the payload and the plan in the activity map, and opens the flow behind the trigger.
+- [Answer Return Requests from a Shared Mailbox with an Autonomous Agent](01-demo-autonomous-agent-mail.md): the presenter rebuilds CS-Returns Agent on the returns policy, adds a mail tool on maker credentials and a shared-mailbox trigger, and follows a replayed and a published run on the **Activity** page.
+- [Trigger an Autonomous Agent from a SharePoint List](02-demo-autonomous-agent-sharepoint.md) (optional): the presenter adds a SharePoint item-created trigger to the Grey Logistics IT Help Desk agent, tests it with a recorded event, reads the payload and the plan in the activity map, and opens the flow behind the trigger.
 
 ## Hands-On Lab
 

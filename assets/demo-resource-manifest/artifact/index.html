@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo and lab resources: where we are → where we go to</title>
+<style>
+  :root{
+    --paper:#F7F5F1; --card:#FFFFFF; --border:#E7E3DB; --border-soft:#EFECE6;
+    --ink:#1C1C1A; --body:#4A4844; --muted:#8C877D;
+    --gold:#B8912F; --gold-soft:#D9C48A; --track:#E7E3DB;
+    --green:#4E7A52; --amber:#9A7418;
+    --sans:'Inter','Inter var',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    --mono:ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#161513; --card:#1E1C19; --border:#302D28; --border-soft:#282520;
+      --ink:#F2EFE9; --body:#BAB4A9; --muted:#8C877D;
+      --gold:#D9AE4E; --gold-soft:#7A6329; --track:#302D28;
+      --green:#7FAE84; --amber:#D2A63F;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#161513; --card:#1E1C19; --border:#302D28; --border-soft:#282520;
+    --ink:#F2EFE9; --body:#BAB4A9; --muted:#8C877D;
+    --gold:#D9AE4E; --gold-soft:#7A6329; --track:#302D28;
+    --green:#7FAE84; --amber:#D2A63F;
+  }
+  :root[data-theme="light"]{
+    --paper:#F7F5F1; --card:#FFFFFF; --border:#E7E3DB; --border-soft:#EFECE6;
+    --ink:#1C1C1A; --body:#4A4844; --muted:#8C877D;
+    --gold:#B8912F; --gold-soft:#D9C48A; --track:#E7E3DB;
+    --green:#4E7A52; --amber:#9A7418;
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+       font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;}
+
+  .sheet{max-width:980px;margin:0 auto;padding:76px 64px 90px;}
+  section{margin-top:62px;}
+
+  .kicker{font-size:17px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;margin:0;}
+  .subkicker{font-size:11.5px;font-weight:500;letter-spacing:.19em;text-transform:uppercase;
+             color:var(--muted);margin:13px 0 0;}
+  h1{font-size:31px;font-weight:700;letter-spacing:-.028em;line-height:1.18;margin:30px 0 0;
+     max-width:24ch;text-wrap:balance;}
+  .lede{margin:22px 0 0;max-width:74ch;color:var(--body);font-size:14.5px;line-height:1.78;}
+  .lede b{font-weight:600;color:var(--ink);}
+  .sec-label{margin:0 0 20px;font-size:11.5px;letter-spacing:.19em;text-transform:uppercase;}
+  .sec-label b{font-weight:800;color:var(--ink);}
+  .sec-label span{font-weight:500;color:var(--muted);}
+  h2{font-size:21px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px;}
+  h3{font-size:14px;font-weight:700;margin:34px 0 12px;letter-spacing:-.005em;}
+  h3 span{font-weight:500;color:var(--muted);}
+
+  .scroll{overflow-x:auto;border:1px solid var(--border);border-radius:7px;background:var(--card);}
+  table{border-collapse:collapse;width:100%;font-size:12.8px;min-width:44rem;}
+  th,td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--border-soft);vertical-align:top;}
+  th{font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;
+     color:var(--muted);white-space:nowrap;}
+  td{color:var(--body);font-variant-numeric:tabular-nums;line-height:1.5;}
+  tr:last-child td{border-bottom:none;}
+  td.m{font-family:var(--mono);font-size:12px;color:var(--ink);}
+  td b{color:var(--ink);font-weight:600;}
+  td a{color:var(--ink);text-decoration-color:var(--gold-soft);text-underline-offset:2px;}
+
+  code{font-family:var(--mono);font-size:.88em;background:var(--paper);
+       border:1px solid var(--border-soft);padding:.04em .3em;border-radius:3px;word-break:break-word;}
+  td code{white-space:normal;}
+
+  .state{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.15em;
+         text-transform:uppercase;padding:2px 7px;border-radius:4px;border:1px solid var(--border);
+         color:var(--muted);white-space:nowrap;}
+  .state.code{color:var(--green);border-color:var(--green);}
+  .state.portal{color:var(--amber);border-color:var(--amber);}
+
+  pre{margin:0;padding:18px 20px;background:var(--card);border:1px solid var(--border);border-radius:7px;
+      overflow:auto;font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--ink);
+      max-height:640px;tab-size:2;}
+  pre .c{color:var(--muted);}
+
+  .diagram{background:var(--card);border:1px solid var(--border);border-radius:7px;padding:18px 14px 10px;
+           margin-top:30px;overflow-x:auto;}
+  .diagram svg{display:block;width:100%;min-width:760px;height:auto;font-family:var(--sans);}
+  .bx{fill:var(--paper);stroke:var(--border);stroke-width:1;}
+  .bx-core{fill:var(--card);stroke:var(--ink);stroke-width:1.5;}
+  .bx-gold{fill:var(--card);stroke:var(--gold);stroke-width:1.5;}
+  .t{fill:var(--ink);font-size:12px;font-weight:600;}
+  .tm{fill:var(--ink);font-size:11px;font-family:var(--mono);}
+  .ta{fill:var(--amber);font-size:10.5px;font-weight:600;}
+  .tg{fill:var(--muted);font-size:10.5px;}
+  .th{fill:var(--muted);font-size:10px;font-weight:700;letter-spacing:.19em;}
+  .ln{stroke:var(--border);stroke-width:1.2;fill:none;}
+  .ln-ink{stroke:var(--muted);stroke-width:1.2;fill:none;}
+  .ln-gold{stroke:var(--gold);stroke-width:2;fill:none;}
+
+  .verdict{list-style:none;margin:18px 0 0;padding:0;max-width:78ch;}
+  .verdict li, ul.h li{position:relative;padding-left:15px;margin-bottom:7px;font-size:13.8px;
+            color:var(--body);line-height:1.6;}
+  .verdict li::before, ul.h li::before{content:'';position:absolute;left:0;top:.72em;width:6px;height:1px;background:var(--gold);}
+  .verdict li b, ul.h li b{font-weight:600;color:var(--ink);}
+  ul.h{list-style:none;margin:10px 0 0;padding:0;max-width:82ch;}
+
+  .entry{display:grid;grid-template-columns:44px 1fr;gap:0 18px;padding:20px 0;
+         border-bottom:1px solid var(--border);}
+  .entry:first-of-type{border-top:1px solid var(--border);}
+  .entry .num{font-size:22px;font-weight:800;color:var(--gold);line-height:1;padding-top:2px;}
+  .entry h4{font-size:15px;font-weight:700;margin:0;letter-spacing:-.012em;}
+  .entry dl{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;margin:9px 0 0;font-size:13px;}
+  .entry dt{font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);padding-top:3px;}
+  .entry dd{margin:0;color:var(--body);line-height:1.55;}
+
+  .total{margin-top:54px;background:var(--ink);border-radius:8px;padding:26px 30px;display:flex;
+         justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;}
+  .total .k{font-size:10.5px;font-weight:600;letter-spacing:.19em;text-transform:uppercase;color:#9C968A;}
+  .total .v{font-size:27px;font-weight:700;color:var(--paper);letter-spacing:-.03em;line-height:1.15;
+            margin-top:9px;}
+  .total .side{text-align:right;color:#9C968A;font-size:12.5px;line-height:1.75;}
+  .total .side b{color:var(--paper);font-weight:600;}
+
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--border);
+         font-size:11.5px;letter-spacing:.04em;color:var(--muted);line-height:1.9;}
+
+  @media (max-width:720px){
+    .sheet{padding:48px 22px 64px;}
+    h1{font-size:25px;}
+    .entry{grid-template-columns:30px 1fr;gap:0 12px;}
+    .entry .num{font-size:17px;}
+    .entry dl{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header>
+    <p class="kicker">Class resources</p>
+    <p class="subkicker">Design reflection · 2026-12-05 · class-dreso and copilot-at-work</p>
+    <h1>Where we are → where we go to</h1>
+    <p class="lede">
+      <b>Verdict: yes.</b> One <code>resources.yml</code> per module, structured data only, that indexes the
+      native deployment artifacts and carries the checks and the playbook. Microsoft ships no manifest that spans
+      Power Platform, Azure, Foundry and Microsoft 365, so the file is ours and every step in it calls a Microsoft tool
+      or is marked portal-only.
+    </p>
+
+    <div class="diagram">
+      <svg viewBox="0 0 900 420" role="img" aria-label="Today: resource knowledge in seven places. Target: one manifest per module feeding native artifacts, the playbook, the receipt and generated outputs.">
+        <text class="th" x="10" y="16">TODAY</text>
+        <text class="th" x="350" y="16">TARGET</text>
+
+        <path class="ln" d="M280 56 C320 56 320 210 350 210"/>
+        <path class="ln" d="M280 110 C320 110 320 210 350 210"/>
+        <path class="ln" d="M280 164 C320 164 320 210 350 210"/>
+        <path class="ln" d="M280 218 C320 218 320 210 350 210"/>
+        <path class="ln" d="M280 272 C320 272 320 210 350 210"/>
+        <path class="ln" d="M280 326 C320 326 320 210 350 210"/>
+        <path class="ln" d="M280 380 C320 380 320 210 350 210"/>
+
+        <path class="ln-ink" d="M520 210 C560 210 560 72 600 72"/>
+        <path class="ln-ink" d="M520 210 C560 210 560 166 600 166"/>
+        <path class="ln-gold" d="M520 210 C560 210 560 260 600 260"/>
+        <path class="ln-ink" d="M520 210 C560 210 560 354 600 354"/>
+
+        <g>
+          <rect class="bx" x="10" y="34" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="52">Guide "Prerequisites" sections</text>
+          <text class="ta" x="22" y="68">free text, names without ids</text>
+
+          <rect class="bx" x="10" y="88" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="106">Lab "Requirements &amp; Setup" line</text>
+          <text class="ta" x="22" y="122">links to setup docs only</text>
+
+          <rect class="bx" x="10" y="142" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="160">setup/*.md and setup/scripts</text>
+          <text class="ta" x="22" y="176">manual portal steps, no check</text>
+
+          <rect class="bx" x="10" y="196" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="214">src/cs-schema</text>
+          <text class="ta" x="22" y="230">no botid, environment or host</text>
+
+          <rect class="bx" x="10" y="250" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="268">main.bicep · deploy-apis.azcli · .ps1</text>
+          <text class="ta" x="22" y="284">three diverging paths, lab hosts in none</text>
+
+          <rect class="bx" x="10" y="304" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="322">catalog.yml · class.yml</text>
+          <text class="ta" x="22" y="338">no resource keys</text>
+
+          <rect class="bx" x="10" y="358" width="270" height="44" rx="6"/>
+          <text class="t" x="22" y="376">Runbooks in D:\claude-scratch</text>
+          <text class="ta" x="22" y="392">off repo, roles recorded nowhere</text>
+        </g>
+
+        <rect class="bx-core" x="350" y="150" width="170" height="120" rx="7"/>
+        <text class="tm" x="366" y="178">resources.yml</text>
+        <text class="tg" x="366" y="198">one per module</text>
+        <text class="tg" x="366" y="214">ids, refs, enums, URLs</text>
+        <text class="tg" x="366" y="230">units · roles · checks</text>
+        <text class="tg" x="366" y="246">playbook</text>
+
+        <rect class="bx" x="600" y="44" width="290" height="56" rx="6"/>
+        <text class="t" x="612" y="66">Native artifacts, referenced by path</text>
+        <text class="tg" x="612" y="84">cs-schema clone · azure.yaml · infra/ · settings json</text>
+
+        <rect class="bx" x="600" y="138" width="290" height="56" rx="6"/>
+        <text class="t" x="612" y="160">Playbook runner</text>
+        <text class="tg" x="612" y="178">provision · verify · teardown</text>
+
+        <rect class="bx-gold" x="600" y="232" width="290" height="56" rx="6"/>
+        <text class="t" x="612" y="254">receipt.json per module</text>
+        <text class="tg" x="612" y="272">every check, pass or fail, before class</text>
+
+        <rect class="bx" x="600" y="326" width="290" height="56" rx="6"/>
+        <text class="t" x="612" y="348">Generated outputs</text>
+        <text class="tg" x="612" y="366">setup line · requirements package · course.json</text>
+      </svg>
+    </div>
+  </header>
+
+  <!-- ============================================================ 1 -->
+  <section>
+    <p class="sec-label"><b>1 · Where we are</b> <span>· state on 2026-12-05</span></p>
+
+    <h3>Where resource knowledge lives <span>· 13 places, none joined</span></h3>
+    <div class="scroll"><table>
+      <tr><th>Source</th><th>Form</th><th>Carries</th><th>Missing</th></tr>
+      <tr><td class="m">demos/**/demo-*.md ## Prerequisites</td><td>free text</td><td>agent names, roles, hosts, placeholders such as <code>&lt;your shared returns mailbox&gt;</code></td><td>ids, environment, checks</td></tr>
+      <tr><td class="m">labs/**/lab-*.md Requirements &amp; Setup</td><td>links</td><td>which setup doc applies</td><td>hosts, agents, roles; A2A lab names its host <code>https://&lt;host&gt;/a2a/hr-agent</code></td></tr>
+      <tr><td class="m">setup/01 to 10, foundry-project.md, foundry-iq-knowledge-base.md</td><td>manual portal steps</td><td>licenses, billing, site, Work IQ, Foundry project, knowledge base</td><td>machine check, resource id</td></tr>
+      <tr><td class="m">setup/permissions.md, connectors.md</td><td>tables</td><td>role per lab, three <code>lab-*</code> hosts</td><td>demos, Azure RBAC, Foundry roles</td></tr>
+      <tr><td class="m">setup/scripts/*.ps1</td><td>PowerShell</td><td>users, licenses, environments, Dataverse roles, Graph role grants</td><td>link from any demo or lab</td></tr>
+      <tr><td class="m">src/cs-schema/schema.json</td><td>JSON</td><td>16 component kinds mapped to disk path and UI path per harness</td><td>botid, environment, connections, hosts</td></tr>
+      <tr><td class="m">src/cs-schema/schema-notes.json</td><td>JSON with prose</td><td>whatItDoes, maturity, gaps per agent</td><td>versions, hosts, resources</td></tr>
+      <tr><td class="m">src/cs-schema/agents, cs-agents</td><td>.mcs.yml clones</td><td>topics, actions, <code>connectionreferences</code>, <code>settings.schemaName</code></td><td>botid (no <code>.mcs/conn.json</code> on disk), which demo uses the agent</td></tr>
+      <tr><td class="m">src/main.bicep, deploy-apis.azcli, deploy-apis.ps1, hr-a2a-agent/deploy.azcli</td><td>Bicep, az CLI</td><td>dev hosts, plans, storage, ACR, Container App, two role assignments</td><td><code>lab-food-catalog-api</code>, <code>lab-human-resource-mcp</code>, <code>lab-hr-service</code>: created by no script</td></tr>
+      <tr><td class="m">copilot-at-work azure.yaml, infra/</td><td>azd</td><td>four services</td><td>two of four service paths do not exist; no hooks; App Insights id hard-coded</td></tr>
+      <tr><td class="m">copilot-at-work catalog.yml, classes/*/class.yml</td><td>YAML</td><td>module, topic, demo and lab ids and paths; free-text prerequisites</td><td>resources, agents, deployments</td></tr>
+      <tr><td class="m">D:\claude-scratch\{bot-ids, demo-agents, demo-check}\runbook.md</td><td>Markdown</td><td>pac, Dataverse and az rest commands; portal steps P1 to P13</td><td>off repo, not replayable, no role assignment</td></tr>
+      <tr><td class="m">live tenant (Dataverse bots)</td><td>rows</td><td>botid, template, name per agent</td><td>a mirror in any repo</td></tr>
+    </table></div>
+
+    <h3>What broke today, and the manifest key that catches it</h3>
+    <div class="scroll"><table>
+      <tr><th>Failure</th><th>Cause</th><th>Caught by</th></tr>
+      <tr><td>Guide says "Grey Logistics IT Help Desk", tenant has "CS-Grey Logistics IT Help Desk"; MCP apps demo needed "CH-Food Stock Buddy"</td><td>names in prose, no id</td><td class="m">agents[].bindings.botid, agents[].aliases</td></tr>
+      <tr><td>Meeting Prep Buddy, Sourcing Desk, Grey Logistics Software Licensing existed in no environment</td><td>no list of required agents</td><td class="m">units[].requires.agents + dataverse.bot_published</td></tr>
+      <tr><td>Help desk agent carried the pieces of 2 of 16 demos</td><td>no component list per demo</td><td class="m">agents[].components + dataverse.component_exists</td></tr>
+      <tr><td>Connectors pointed at <code>cs-food-catalog-api</code> and <code>cs-hr-mcp-server</code>: no DNS</td><td>connector host tracked nowhere</td><td class="m">tools[].host + http.status</td></tr>
+      <tr><td>Connection "CS-Microsoft Foundry" pointed at a project that does not exist</td><td>endpoint typed by hand</td><td class="m">connections[].endpoint → environments[]</td></tr>
+      <tr><td>Five role assignments made, none recorded</td><td>roles live in guide text</td><td class="m">roles[] + azure.role_assigned</td></tr>
+      <tr><td><code>social-profiler</code> is a production agent the demo would have rewritten</td><td>no ownership marker</td><td class="m">agents[].lifecycle: production</td></tr>
+      <tr><td>Portal saves did not persist (Work IQ scoping, instructions)</td><td>portal step without proof</td><td class="m">playbook step.check</td></tr>
+      <tr><td>pac 2.14.1 push and publish crashed after the server write; <code>isAgentConnectable</code>, <code>isDeepReasoningEnabled</code> dropped</td><td>tool gap</td><td class="m">agents[].settings + dataverse.bot_setting</td></tr>
+      <tr><td>No Help Desk Requests list, no shared mailbox for the trigger, no Entra manager on the presenter</td><td>tenant data in prose</td><td class="m">m365.lists, m365.mailboxes, graph.user_manager_set</td></tr>
+      <tr><td>Finished components and test sets collided with live builds by name</td><td>no "must not exist"</td><td class="m">units[].builds + dataverse.bot_absent</td></tr>
+      <tr><td>AI Search Basic left running, about 74 USD per month</td><td>no teardown</td><td class="m">azure.resources[].lifecycle, monthly_cost_usd, playbook.teardown</td></tr>
+    </table></div>
+
+    <h3>Deployable from code versus portal-only</h3>
+    <div class="scroll"><table>
+      <tr><th>Resource</th><th>Tool</th><th>Status</th></tr>
+      <tr><td>Agent definition: topics, actions, knowledge, instructions</td><td class="m">pac copilot push · VS Code extension apply</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Agent publish</td><td class="m">pac copilot publish</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Agent settings, component cleanup</td><td class="m">Dataverse Web API: PATCH bots, DELETE botcomponents</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Custom connector host</td><td class="m">pac connector download · update</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Connection references, environment variables</td><td class="m">pac solution create-settings + import</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Users, licenses, environments, security roles</td><td class="m">create-copilot-studio-users.ps1 · pac admin assign-user</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Entra directory roles, Work IQ service principal</td><td class="m">Graph PowerShell · az ad sp create</td><td><span class="state code">code</span></td></tr>
+      <tr><td>App Service, storage, ACR, Container App, Azure RBAC</td><td class="m">Bicep through azd provision · az CLI</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Foundry model deployment, prompt agent</td><td class="m">azd azure.yaml (azure.ai.project, azure.ai.agent) · SDK create_version</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Foundry agent Activity protocol</td><td class="m">az rest PATCH</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Agent Framework A2A agent (hr-a2a-agent)</td><td class="m">az containerapp · azd deploy</td><td><span class="state code">code</span></td></tr>
+      <tr><td>SharePoint list and site</td><td class="m">Graph · PnP Invoke-PnPSiteTemplate</td><td><span class="state code">code</span></td></tr>
+      <tr><td>Connection consent (OAuth)</td><td class="m">Copilot Studio</td><td><span class="state portal">portal</span></td></tr>
+      <tr><td>Prompt tools, agent flows, event triggers, channels</td><td class="m">Copilot Studio</td><td><span class="state portal">portal</span></td></tr>
+      <tr><td>Foundry agent tool, Foundry IQ tool, computer-use tool on an agent</td><td class="m">Copilot Studio</td><td><span class="state portal">portal</span></td></tr>
+      <tr><td>Flow sharing, hosted browser, move data across regions</td><td class="m">Power Platform admin center</td><td><span class="state portal">portal</span></td></tr>
+      <tr><td>Billing plan, spending policy, Cowork tenant settings, shared mailbox</td><td class="m">Microsoft 365 admin center</td><td><span class="state portal">portal</span></td></tr>
+    </table></div>
+
+    <h3>What Microsoft offers <span>· from Microsoft Learn</span></h3>
+    <div class="scroll"><table>
+      <tr><th>Surface</th><th>Covers</th><th>Status</th><th>Gap for us</th></tr>
+      <tr><td><a href="https://learn.microsoft.com/power-platform/developer/cli/reference/copilot">pac copilot</a></td><td>init, clone, pull, push, pack, publish, status</td><td>no preview label</td><td>settings dropped on push; no connection consent</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/power-platform/alm/conn-ref-env-variables-build-tools">pac solution create-settings</a></td><td>deployment settings file for connection references and environment variables</td><td>no preview label</td><td>needs the agent in a solution</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/power-platform/alm/pipelines">Power Platform pipelines</a></td><td>one solution artifact through ordered stages</td><td>no preview label</td><td>Power Platform only</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/power-platform/developer/cli/reference/admin#pac-admin-assign-user">pac admin assign-user</a></td><td>security role per user or application user</td><td>no preview label</td><td>one user per call</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/microsoft-copilot-studio/visual-studio-code-extension-overview">Copilot Studio VS Code extension</a></td><td>YAML agent definition, sync with the cloud</td><td>GA</td><td>VS Code commands, no CLI</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/azure/developer/azure-developer-cli/azd-schema">azd azure.yaml</a></td><td>services, hooks before and after provision, deploy, down</td><td>GA</td><td>Azure and Foundry only; no role key, roles go in Bicep</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/azure/foundry/agents/quickstarts/quickstart-hosted-agent">azd azure.ai.agents extension</a></td><td>hosted and prompt agents, project, connection, toolbox as services</td><td>not stated</td><td>Foundry only</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/azure/templates/microsoft.authorization/2015-07-01/roleassignments">Bicep roleAssignments</a>, <a href="https://learn.microsoft.com/graph/templates/bicep/reference/overview?view=graph-bicep-1.0">Graph Bicep types</a></td><td>Azure RBAC; Entra groups, applications, app role assignments</td><td>GA, v1.0</td><td>no group membership type</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/azure/foundry/concepts/rbac-foundry">Foundry roles</a></td><td>Foundry User, Foundry Agent Consumer at project or agent scope through az CLI</td><td>GA</td><td>SDK does not assign roles</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/plugins/declarative-agents-multi-environment">Microsoft 365 Agents Toolkit</a></td><td>env files, atk provision, deploy, publish per target</td><td>GA</td><td>declarative agents only</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/sharepoint/dev/solution-guidance/pnp-remote-provisioning">PnP provisioning</a></td><td>site and tenant templates</td><td>open source, no SLA</td><td>permissions inside templates not confirmed</td></tr>
+      <tr><td><a href="https://learn.microsoft.com/azure/lab-services/tutorial-setup-lab">Azure Lab Services</a></td><td>VM labs from templates</td><td>retires 2027-06-28</td><td>VMs, not tenants</td></tr>
+      <tr><td><b>Lab provisioning manifest across platforms</b></td><td colspan="3">not found on Microsoft Learn</td></tr>
+    </table></div>
+  </section>
+
+  <!-- ============================================================ 2 -->
+  <section>
+    <p class="sec-label"><b>2 · Where we go to</b> <span>· the manifest</span></p>
+
+    <ul class="verdict">
+      <li><b>One file per module</b>, <code>demos/NN-&lt;module&gt;/resources.yml</code>, plus one tenant baseline <code>setup/resources.yml</code> that modules import. Validated by <code>resources.schema.json</code>.</li>
+      <li><b>An index, not an engine.</b> Agent YAML stays in <code>src/cs-schema</code>, Bicep in <code>infra/</code>, parameters in <code>azure.yaml</code>. The manifest holds the path and the join key, never a copy.</li>
+      <li><b>Checks are the product.</b> Every agent, host, role and tenant item has a typed check; <code>verify</code> writes one receipt per module. Each of today's twelve failures maps to a check that would have failed first.</li>
+    </ul>
+
+    <h3>Value rules <span>· enforced by the validator</span></h3>
+    <div class="scroll"><table>
+      <tr><th>Rule</th><th>Effect</th></tr>
+      <tr><td>Allowed value types</td><td>id, reference to an id, enum, path, URL, GUID, system name exactly as the system stores it, bool, number, <code>null</code></td></tr>
+      <tr><td>Rejected keys</td><td class="m">description, notes, comment, summary, title, why, text</td></tr>
+      <tr><td>Secrets and personal values</td><td>never a value; only <code>*_var</code> keys that name an environment variable</td></tr>
+      <tr><td><code>null</code></td><td>declared and not yet resolved; <code>verify</code> fails on it</td></tr>
+      <tr><td>References</td><td>every id used in <code>units</code>, <code>checks</code> and <code>playbook</code> resolves in the file or in an <code>imports</code> entry</td></tr>
+      <tr><td>Paths</td><td>every <code>source</code>, <code>guide</code> and <code>path</code> exists on disk</td></tr>
+    </table></div>
+
+    <h3>Schema <span>· top-level keys</span></h3>
+    <div class="scroll"><table>
+      <tr><th>Key</th><th>Item fields</th><th>Enums</th></tr>
+      <tr><td class="m">schema</td><td>integer</td><td class="m">1</td></tr>
+      <tr><td class="m">module</td><td class="m">id, path, labs_path</td><td></td></tr>
+      <tr><td class="m">imports[]</td><td class="m">module, agents[], hosts[], m365[], roles[], licenses[], credits[]</td><td></td></tr>
+      <tr><td class="m">environments[]</td><td class="m">id, kind, environment_id, dataverse_url, geo, project_endpoint, subscription_var, tenant_var</td><td class="m">kind: power_platform | foundry_project | azure_subscription | m365_tenant</td></tr>
+      <tr><td class="m">principals[]</td><td class="m">id, kind, ref_var, name</td><td class="m">kind: user | group | service_principal | managed_identity | agent_identity</td></tr>
+      <tr><td class="m">agents[]</td><td class="m">id, platform, kind, harness, template, display_name, aliases[], schema_name, source, parent, model, protocols[], host, lifecycle, bindings[{environment, botid | agent_name}], settings{}, components{children[], connected[], tools[], triggers[], knowledge[]}</td><td class="m">platform: copilot_studio | foundry | agent_framework<br>kind: standard | child | prompt | hosted | a2a<br>harness: standard | microsoft_copilot<br>lifecycle: class | shared | production</td></tr>
+      <tr><td class="m">tools[]</td><td class="m">id, kind, agent, connector_id, connection, host, path, source, mailbox, list</td><td class="m">kind: connector | custom_connector | mcp | rest | agent_flow | prompt | computer_use | foundry_agent | foundry_iq | a2a | event_trigger</td></tr>
+      <tr><td class="m">connections[]</td><td class="m">id, connector_id, reference_logical_name, display_name, auth, consent, endpoint</td><td class="m">auth: oauth_maker | oauth_user | api_key | entra_agent | none<br>consent: portal | none</td></tr>
+      <tr><td class="m">hosts[]</td><td class="m">id, kind, url, url_from, port, health_path, auth, source, deployment</td><td class="m">kind: app_service | container_app | static_web_app | foundry | external</td></tr>
+      <tr><td class="m">azure</td><td class="m">deployments[{id, tool, path, resource_group, location, subscription_var}], resources[{id, type, name, sku, deployment, lifecycle, monthly_cost_usd}]</td><td class="m">tool: azd | bicep | az_cli</td></tr>
+      <tr><td class="m">foundry</td><td class="m">models[{id, environment, name, deployment}], knowledge_bases[{id, name, search, storage, container}], toolboxes[{id, name}]</td><td></td></tr>
+      <tr><td class="m">m365</td><td class="m">sites[{id, url}], lists[{id, site, name, columns[{name, type}]}], files[{id, site, name, url_var}], mailboxes[{id, kind, address_var}], channels[{id, team_var, name}]</td><td class="m">mailbox kind: shared | user<br>column type: text | note | number | choice | datetime</td></tr>
+      <tr><td class="m">roles[]</td><td class="m">id, plane, role, role_definition_id, principal, scope, grant{tool, command | script}</td><td class="m">plane: entra | power_platform | dataverse | azure_rbac | foundry | sharepoint | exchange | teams</td></tr>
+      <tr><td class="m">licenses[]</td><td class="m">id, sku, principal</td><td></td></tr>
+      <tr><td class="m">credits[]</td><td class="m">id, meter, billing, environment, setup</td><td class="m">meter: copilot_credits | work_iq | azure_consumption<br>billing: billing_plan | spending_policy | subscription</td></tr>
+      <tr><td class="m">settings[]</td><td class="m">id, plane, environment, key, value, tool</td><td class="m">plane: power_platform_admin | m365_admin | copilot_studio</td></tr>
+      <tr><td class="m">cli[]</td><td class="m">id, min_version</td><td class="m">id: az | azd | pac | docker | dotnet | node | pnp</td></tr>
+      <tr><td class="m">units[]</td><td class="m">id, kind, audience, guide, catalog_id, requires{agents, tools, connections, hosts, models, m365, roles, licenses, credits, settings, cli}, builds{agents, tools, agent_names[], settings{}}, checks[]</td><td class="m">kind: demo | lab<br>audience: presenter | learner</td></tr>
+      <tr><td class="m">checks[]</td><td class="m">id, kind, targets[], expect{}</td><td class="m">dataverse.bot_published | dataverse.bot_absent | dataverse.bot_setting | dataverse.component_exists | http.status | a2a.agent_card | azure.resource_exists | azure.role_assigned | foundry.agent_exists | foundry.agent_protocol | foundry.model_deployed | graph.list_exists | graph.mailbox_exists | graph.user_manager_set | pp.role_assigned | pp.environment_geo | cli.min_version | portal.manual</td></tr>
+      <tr><td class="m">playbook</td><td class="m">provision[], verify[], teardown[]; step: id, tool, command | script | call, portal, targets[], creates[], needs[], check</td><td class="m">tool: pac | azd | bicep | az | graph | dataverse | pnp | sdk | ps1 | portal<br>portal: copilot_studio | power_platform_admin | m365_admin | foundry | azure</td></tr>
+    </table></div>
+
+    <h3>Example <span>· demos/04-agents-in-depth/resources.yml, values from the tenant and the repo on 2026-12-05</span></h3>
+<pre>schema: 1
+module: {id: 04-agents-in-depth, path: demos/04-agents-in-depth, labs_path: labs/04-agents-in-depth}
+
+imports:
+  - {module: setup, roles: [role-maker, role-site-member], licenses: [lic-class], credits: [cr-copilot, cr-azure], m365: [site-demo]}
+  - {module: 02-standard-agents, agents: [hr-agent, expense-refund]}
+  - {module: 03-tools, agents: [travel-agent, health-advisor], hosts: [host-hr-mcp]}
+
+environments:
+  - {id: pp-class, kind: power_platform, environment_id: Default-d92b247e-90e0-4469-a129-6a32866c0d0a,
+     dataverse_url: "https://orgaa1e572d.crm4.dynamics.com", geo: europe}
+  - {id: foundry-class, kind: foundry_project, subscription_var: AZURE_SUBSCRIPTION_ID,
+     project_endpoint: "https://integrations.services.ai.azure.com/api/projects/integrations"}
+  - {id: m365, kind: m365_tenant, tenant_var: AZURE_TENANT_ID}
+
+principals:
+  - {id: presenter, kind: user, ref_var: PRESENTER_UPN}
+  - {id: learners, kind: group, ref_var: CLASS_GROUP_ID}
+  - {id: sp-hr-a2a-local, kind: service_principal, ref_var: HR_A2A_SP_CLIENT_ID}
+  - {id: mi-hr-a2a, kind: managed_identity, name: id-hr-a2a-agent}
+
+agents:
+  - id: helpdesk
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    template: default-2.1.0
+    display_name: CS-Grey Logistics IT Help Desk
+    aliases: [Grey Logistics IT Help Desk]
+    schema_name: iits_CSContosoITHelpDesk
+    source: src/cs-schema/cs-agents/CS-Grey Logistics IT Help Desk
+    lifecycle: shared
+    bindings: [{environment: pp-class, botid: 481983ea-f2cd-f111-a05a-7c1e528616d5}]
+    settings: {isAgentConnectable: true}
+    components:
+      children: [account-access]
+      connected: [licensing]
+      tools: [tool-device-specialist]
+      triggers: [trigger-helpdesk-requests]
+  - id: account-access
+    platform: copilot_studio
+    kind: child
+    parent: helpdesk
+    display_name: Account Access
+    lifecycle: class
+  - id: licensing
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    template: default-2.1.0
+    display_name: Grey Logistics Software Licensing
+    schema_name: null
+    source: src/cs-schema/agents/Grey Logistics Software Licensing
+    lifecycle: class
+    bindings: [{environment: pp-class, botid: c63e668e-6992-44c2-aaf0-599e6aca3727}]
+    settings: {isAgentConnectable: true}
+  - id: returns
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    template: default-2.1.0
+    display_name: CS-Returns Agent
+    aliases: [Returns Agent]
+    schema_name: cr915_CSReturnsAgent
+    source: src/cs-schema/cs-agents/CS-Returns Agent
+    lifecycle: shared
+    bindings: [{environment: pp-class, botid: ef2c30e4-83cd-f111-a05a-7c1e528616d5}]
+    components: {tools: [tool-outlook-mail-mcp], triggers: [trigger-returns-mail]}
+  - id: travel-planner
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    template: default-2.1.0
+    display_name: CS-Business Travel Planner
+    aliases: [Business Travel Planner]
+    schema_name: iits_CSBusinessTravelPlanner
+    source: src/cs-schema/cs-agents/CS-Business Travel Planner
+    lifecycle: shared
+    bindings: [{environment: pp-class, botid: 8f9d08ee-83cd-f111-a05a-7c1e528616d5}]
+    components: {connected: [travel-agent, health-advisor, expense-refund]}
+  - id: compliance
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    template: default-2.1.0
+    display_name: CS-Compliance Agent
+    aliases: [Compliance Agent]
+    schema_name: iits_CSComplianceAgent
+    source: src/cs-schema/cs-agents/CS-Compliance Agent
+    lifecycle: shared
+    bindings: [{environment: pp-class, botid: 23bdf5f8-83cd-f111-a05a-7c1e528616d5}]
+    components: {tools: [tool-social-profiler]}
+  - id: hr-front-desk
+    platform: copilot_studio
+    kind: standard
+    harness: standard
+    display_name: HR Front Desk
+    lifecycle: class
+  - id: device-specialist
+    platform: foundry
+    kind: prompt
+    model: gpt-5-mini
+    protocols: [responses, activity]
+    lifecycle: class
+    bindings: [{environment: foundry-class, agent_name: grey-logistics-device-specialist}]
+  - id: social-profiler-class
+    platform: foundry
+    kind: prompt
+    model: gpt-5.4-mini
+    protocols: [responses, activity]
+    lifecycle: class
+    bindings: [{environment: foundry-class, agent_name: social-profiler-class}]
+  - id: hr-a2a
+    platform: agent_framework
+    kind: a2a
+    model: gpt-5-mini
+    source: src/hr-a2a-agent
+    host: host-hr-a2a
+    lifecycle: shared
+
+tools:
+  - {id: tool-device-specialist, kind: foundry_agent, agent: device-specialist, connection: conn-foundry}
+  - {id: tool-social-profiler, kind: foundry_agent, agent: social-profiler-class, connection: conn-foundry}
+  - {id: tool-hr-a2a, kind: a2a, host: host-hr-a2a, path: /a2a/hr-agent}
+  - {id: tool-outlook-mail-mcp, kind: mcp, connection: conn-outlook-mail-mcp}
+  - {id: trigger-returns-mail, kind: event_trigger, connection: conn-office365, mailbox: mbx-returns,
+     source: "src/cs-schema/cs-agents/CS-Returns Agent/workflows/CS-Whenanewemailarrivesinasharedmailbox-bdd8c6a7-95cd-f111-a05a-7c1e528616d5"}
+  - {id: trigger-helpdesk-requests, kind: event_trigger, connection: conn-sharepoint, list: list-helpdesk-requests}
+
+connections:
+  - {id: conn-office365, connector_id: /providers/Microsoft.PowerApps/apis/shared_office365,
+     reference_logical_name: iits_sharedoffice365_8c122, auth: oauth_maker, consent: portal}
+  - {id: conn-copilot-studio, connector_id: /providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio,
+     reference_logical_name: iits_sharedmicrosoftcopilotstudio_4afe9, auth: oauth_maker, consent: portal}
+  - {id: conn-outlook-mail-mcp, connector_id: /providers/Microsoft.PowerApps/apis/shared_a365outlookmailmcp,
+     reference_logical_name: cr915_CSReturnsAgent.shared_a365outlookmailmcp.7e4ceaad72584349968dc88587480051,
+     auth: oauth_maker, consent: portal}
+  - {id: conn-sharepoint, connector_id: /providers/Microsoft.PowerApps/apis/shared_sharepointonline,
+     reference_logical_name: null, auth: oauth_maker, consent: portal}
+  - {id: conn-foundry, connector_id: null, display_name: CS-Microsoft Foundry, endpoint: foundry-class,
+     reference_logical_name: null, auth: oauth_user, consent: portal}
+
+hosts:
+  - {id: host-hr-a2a, kind: container_app, url_from: azure.resources.ca-hr-a2a.fqdn, port: 8088,
+     health_path: /.well-known/agent-card.json, auth: none, source: src/hr-a2a-agent, deployment: dep-hr-a2a}
+
+azure:
+  deployments:
+    - {id: dep-hr-a2a, tool: az_cli, path: src/hr-a2a-agent/deploy.azcli,
+       resource_group: rg-cowork-copilot-studio, location: westeurope, subscription_var: AZURE_SUBSCRIPTION_ID}
+  resources:
+    - {id: acr, type: Microsoft.ContainerRegistry/registries, name: acrcoworkcopilot, sku: Basic, deployment: dep-hr-a2a, lifecycle: shared}
+    - {id: cae, type: Microsoft.App/managedEnvironments, name: cae-cowork-copilot, deployment: dep-hr-a2a, lifecycle: shared}
+    - {id: ca-hr-a2a, type: Microsoft.App/containerApps, name: hr-a2a-agent, deployment: dep-hr-a2a, lifecycle: class}
+    - {id: id-hr-a2a, type: Microsoft.ManagedIdentity/userAssignedIdentities, name: id-hr-a2a-agent, deployment: dep-hr-a2a, lifecycle: shared}
+    - {id: law, type: Microsoft.OperationalInsights/workspaces, name: law-cowork-copilot, lifecycle: shared}
+
+foundry:
+  models:
+    - {id: gpt-5-mini, environment: foundry-class, name: gpt-5-mini, deployment: gpt-5-mini}
+    - {id: gpt-5.4-mini, environment: foundry-class, name: gpt-5.4-mini, deployment: gpt-5.4-mini}
+
+m365:
+  lists:
+    - id: list-helpdesk-requests
+      site: site-demo
+      name: Help Desk Requests
+      columns: [{name: Description, type: note}, {name: Priority, type: text}, {name: Triage note, type: note}]
+  files:
+    - {id: file-returns-policy, site: site-demo, name: returns-policy.docx, url_var: RETURNS_POLICY_URL}
+    - {id: file-gym-doc, site: site-demo, name: "No Pain - No Gain Europe's Premier Employee Gym Experience.docx", url_var: GYM_DOC_URL}
+  mailboxes:
+    - {id: mbx-returns, kind: shared, address_var: RETURNS_MAILBOX}
+    - {id: mbx-test-sender, kind: user, address_var: TEST_SENDER_UPN}
+
+roles:
+  - {id: role-foundry-user-presenter, plane: foundry, role: Foundry User, principal: presenter, scope: foundry-class,
+     grant: {tool: az, command: role assignment create}}
+  - {id: role-foundry-consumer-presenter, plane: foundry, role: Foundry Agent Consumer, principal: presenter, scope: foundry-class,
+     grant: {tool: az, command: role assignment create}}
+  - {id: role-foundry-user-learners, plane: foundry, role: Foundry User, principal: learners, scope: foundry-class,
+     grant: {tool: az, command: role assignment create}}
+  - {id: role-foundry-user-sp, plane: foundry, role: Foundry User, principal: sp-hr-a2a-local, scope: foundry-class,
+     grant: {tool: az, command: role assignment create}}
+  - {id: role-foundry-user-mi, plane: foundry, role: Foundry User, principal: mi-hr-a2a, scope: foundry-class,
+     grant: {tool: az, script: src/hr-a2a-agent/deploy.azcli}}
+  - {id: role-acrpull-mi, plane: azure_rbac, role: AcrPull, role_definition_id: 7f951dda-4ed3-4680-a7ca-43fe172d538d,
+     principal: mi-hr-a2a, scope: azure.resources.acr, grant: {tool: az, script: src/hr-a2a-agent/deploy.azcli}}
+  - {id: role-mailbox-full-access, plane: exchange, role: FullAccess, principal: presenter, scope: mbx-returns,
+     grant: {tool: portal, portal: m365_admin}}
+
+settings:
+  - {id: set-flow-sharing, plane: power_platform_admin, environment: pp-class, key: solution_aware_flow_sharing, value: true, tool: portal}
+  - {id: set-event-triggers, plane: power_platform_admin, environment: pp-class, key: data_policy_event_triggers_allowed, value: true, tool: portal}
+
+cli:
+  - {id: az, min_version: null}
+  - {id: docker, min_version: null}
+  - {id: pac, min_version: 2.9.3}
+
+units:
+  - id: demo-returns-mailbox-trigger
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/01-autonomous-agents/demo-returns-agent-mailbox-trigger.md
+    requires: {m365: [mbx-returns, mbx-test-sender, file-returns-policy], connections: [conn-office365, conn-outlook-mail-mcp],
+               roles: [role-maker, role-mailbox-full-access], settings: [set-flow-sharing, set-event-triggers], credits: [cr-copilot]}
+    builds: {agents: [returns], tools: [trigger-returns-mail]}
+    checks: [chk-mailboxes, chk-settings]
+  - id: demo-trigger-an-autonomous-agent
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/01-autonomous-agents/demo-trigger-an-autonomous-agent.md
+    requires: {agents: [helpdesk], m365: [list-helpdesk-requests], connections: [conn-sharepoint],
+               roles: [role-maker, role-site-member], settings: [set-flow-sharing, set-event-triggers], credits: [cr-copilot]}
+    builds: {tools: [trigger-helpdesk-requests]}
+    checks: [chk-bots, chk-list, chk-settings]
+  - id: demo-deep-reasoning
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/02-deep-reasoning/demo-deep-reasoning.md
+    requires: {agents: [helpdesk], roles: [role-maker], credits: [cr-copilot]}
+    builds: {settings: {helpdesk: {isDeepReasoningEnabled: true}}}
+    checks: [chk-bots, chk-geo]
+  - id: demo-business-travel-planner
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/03-multi-agent/demo-business-travel-planner.md
+    requires: {agents: [travel-agent, health-advisor, expense-refund], m365: [file-gym-doc], roles: [role-maker], credits: [cr-copilot]}
+    builds: {agents: [travel-planner]}
+    checks: [chk-bots]
+  - id: demo-route-to-child-and-connected-agents
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/03-multi-agent/demo-route-to-child-and-connected-agents.md
+    requires: {agents: [helpdesk, licensing], roles: [role-maker], credits: [cr-copilot]}
+    builds: {agents: [account-access]}
+    checks: [chk-bots, chk-connectable]
+  - id: demo-create-a-foundry-agent
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/04-foundry-agents/demo-create-a-foundry-agent.md
+    requires: {models: [gpt-5-mini], roles: [role-foundry-user-presenter], credits: [cr-azure], cli: [az]}
+    builds: {agents: [device-specialist]}
+    checks: [chk-models, chk-foundry-roles]
+  - id: demo-connect-a-foundry-agent
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/05-connect-foundry-agents/demo-connect-a-foundry-agent.md
+    requires: {agents: [helpdesk, device-specialist], connections: [conn-foundry],
+               roles: [role-maker, role-foundry-consumer-presenter], credits: [cr-copilot, cr-azure], cli: [az]}
+    builds: {tools: [tool-device-specialist]}
+    checks: [chk-bots, chk-foundry-agents, chk-foundry-protocol, chk-foundry-roles]
+  - id: demo-compliance-agent-foundry
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/05-connect-foundry-agents/demo-compliance-agent-foundry.md
+    requires: {agents: [social-profiler-class], connections: [conn-foundry],
+               roles: [role-maker, role-foundry-consumer-presenter], credits: [cr-copilot, cr-azure]}
+    builds: {agents: [compliance], tools: [tool-social-profiler]}
+    checks: [chk-foundry-agents, chk-foundry-protocol, chk-foundry-roles]
+  - id: demo-connect-an-hr-agent-over-a2a
+    kind: demo
+    audience: presenter
+    guide: demos/04-agents-in-depth/06-a2a/demo-connect-an-hr-agent-over-a2a.md
+    requires: {agents: [hr-a2a], hosts: [host-hr-a2a, host-hr-mcp], models: [gpt-5-mini],
+               roles: [role-maker, role-foundry-user-presenter, role-foundry-user-sp, role-foundry-user-mi, role-acrpull-mi],
+               credits: [cr-copilot, cr-azure], cli: [az, docker]}
+    builds: {agents: [hr-front-desk], tools: [tool-hr-a2a]}
+    checks: [chk-a2a-card, chk-hosts, chk-models, chk-azure-roles, chk-absent]
+  - id: lab-create-an-autonomous-agent
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent.md
+    requires: {agents: [hr-agent], hosts: [host-hr-mcp], roles: [role-maker, role-site-member],
+               settings: [set-flow-sharing], licenses: [lic-class], credits: [cr-copilot], cli: []}
+    checks: [chk-hosts, chk-settings]
+  - id: lab-supplier-recommendation
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation.md
+    requires: {roles: [role-maker], licenses: [lic-class], credits: [cr-copilot], cli: []}
+    checks: [chk-geo]
+  - id: lab-parent-and-child-agents
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents.md
+    requires: {agents: [hr-agent], roles: [role-maker], licenses: [lic-class], credits: [cr-copilot], cli: []}
+    builds: {agent_names: [Grey Logistics Help Hub, Grey Logistics IT Basics]}
+  - id: lab-create-a-foundry-agent-with-a-toolbox
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/04-foundry-agents/lab-01-create-a-foundry-agent-with-a-toolbox.md
+    requires: {models: [gpt-5-mini], roles: [role-foundry-user-learners], credits: [cr-azure], cli: []}
+    builds: {agent_names: ["hr-market-researcher-{nn}"]}
+    checks: [chk-models, chk-foundry-roles]
+  - id: lab-connect-the-foundry-agent-to-the-hr-agent
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/05-connect-foundry-agents/lab-01-connect-the-foundry-agent-to-the-hr-agent.md
+    requires: {agents: [hr-agent], roles: [role-maker, role-foundry-user-learners], licenses: [lic-class], credits: [cr-copilot, cr-azure], cli: []}
+    checks: [chk-foundry-roles]
+  - id: lab-connect-the-hr-a2a-agent
+    kind: lab
+    audience: learner
+    guide: labs/04-agents-in-depth/06-a2a/lab-01-connect-the-hr-a2a-agent.md
+    requires: {agents: [hr-a2a], hosts: [host-hr-a2a], roles: [role-maker], licenses: [lic-class], credits: [cr-copilot], cli: []}
+    builds: {agent_names: ["Front Desk {nn}"]}
+    checks: [chk-a2a-card]
+
+checks:
+  - {id: chk-bots, kind: dataverse.bot_published, targets: [helpdesk, licensing, travel-agent, health-advisor, expense-refund]}
+  - {id: chk-connectable, kind: dataverse.bot_setting, targets: [licensing], expect: {isAgentConnectable: true}}
+  - {id: chk-absent, kind: dataverse.bot_absent, targets: [hr-front-desk]}
+  - {id: chk-hosts, kind: http.status, targets: [host-hr-mcp], expect: {dns: true, status_below: 500}}
+  - {id: chk-a2a-card, kind: a2a.agent_card, targets: [host-hr-a2a], expect: {status: 200, url_host_is_public: true}}
+  - {id: chk-models, kind: foundry.model_deployed, targets: [gpt-5-mini, gpt-5.4-mini]}
+  - {id: chk-foundry-agents, kind: foundry.agent_exists, targets: [device-specialist, social-profiler-class]}
+  - {id: chk-foundry-protocol, kind: foundry.agent_protocol, targets: [device-specialist, social-profiler-class], expect: {protocol: activity}}
+  - {id: chk-foundry-roles, kind: azure.role_assigned,
+     targets: [role-foundry-user-presenter, role-foundry-consumer-presenter, role-foundry-user-learners]}
+  - {id: chk-azure-roles, kind: azure.role_assigned, targets: [role-foundry-user-sp, role-foundry-user-mi, role-acrpull-mi]}
+  - {id: chk-list, kind: graph.list_exists, targets: [list-helpdesk-requests], expect: {columns: all}}
+  - {id: chk-mailboxes, kind: graph.mailbox_exists, targets: [mbx-returns, mbx-test-sender]}
+  - {id: chk-geo, kind: pp.environment_geo, targets: [pp-class], expect: {in: [unitedstates, europe]}}
+  - {id: chk-settings, kind: portal.manual, targets: [set-flow-sharing, set-event-triggers]}
+  - {id: chk-cli, kind: cli.min_version, targets: [az, docker, pac]}
+
+playbook:
+  provision:
+    - {id: p01, tool: az, command: cognitiveservices account deployment create, creates: [gpt-5-mini, gpt-5.4-mini], check: chk-models}
+    - {id: p02, tool: az, command: role assignment create,
+       creates: [role-foundry-user-presenter, role-foundry-consumer-presenter, role-foundry-user-learners, role-foundry-user-sp],
+       check: chk-foundry-roles}
+    - {id: p03, tool: sdk, call: agents.create_version, targets: [device-specialist, social-profiler-class], needs: [p01], check: chk-foundry-agents}
+    - {id: p04, tool: az, command: rest --method patch, targets: [device-specialist, social-profiler-class], needs: [p03], check: chk-foundry-protocol}
+    - {id: p05, tool: az, script: src/hr-a2a-agent/deploy.azcli,
+       creates: [acr, cae, ca-hr-a2a, id-hr-a2a, role-acrpull-mi, role-foundry-user-mi], needs: [p01], check: chk-a2a-card}
+    - {id: p06, tool: graph, command: "POST /sites/{site}/lists", creates: [list-helpdesk-requests], check: chk-list}
+    - {id: p07, tool: portal, portal: m365_admin, creates: [mbx-returns, role-mailbox-full-access], check: chk-mailboxes}
+    - {id: p08, tool: portal, portal: power_platform_admin, creates: [set-flow-sharing, set-event-triggers], check: chk-settings}
+    - {id: p09, tool: pac, command: copilot push, targets: [helpdesk, licensing]}
+    - {id: p10, tool: dataverse, command: PATCH bots, targets: [helpdesk, licensing], needs: [p09], check: chk-connectable}
+    - {id: p11, tool: pac, command: copilot publish, targets: [helpdesk, licensing], needs: [p10], check: chk-bots}
+    - {id: p12, tool: portal, portal: copilot_studio, targets: [conn-office365, conn-sharepoint, conn-outlook-mail-mcp, conn-foundry], needs: [p11]}
+  verify:
+    - {id: v01, tool: dataverse, checks: [chk-bots, chk-connectable, chk-absent]}
+    - {id: v02, tool: az, checks: [chk-models, chk-foundry-agents, chk-foundry-protocol, chk-foundry-roles, chk-azure-roles]}
+    - {id: v03, tool: graph, checks: [chk-list, chk-mailboxes]}
+    - {id: v04, tool: pac, checks: [chk-geo, chk-cli]}
+    - {id: v05, tool: az, checks: [chk-hosts, chk-a2a-card]}
+    - {id: v06, tool: portal, portal: power_platform_admin, checks: [chk-settings]}
+  teardown:
+    - {id: t01, tool: dataverse, command: DELETE bots, targets: [hr-front-desk, account-access]}
+    - {id: t02, tool: dataverse, command: DELETE bots, targets: ["Grey Logistics Help Hub", "Front Desk {nn}"]}
+    - {id: t03, tool: sdk, call: agents.delete, targets: ["hr-market-researcher-{nn}"]}
+    - {id: t04, tool: graph, command: "DELETE /sites/{site}/lists/{list}/items", targets: [list-helpdesk-requests]}
+    - {id: t05, tool: az, command: containerapp delete, targets: [ca-hr-a2a]}</pre>
+
+    <h3>What the example shows</h3>
+    <div class="scroll"><table>
+      <tr><th>Fact</th><th>Value</th></tr>
+      <tr><td>Units</td><td>9 demos, 6 labs</td></tr>
+      <tr><td><code>null</code> values, each a real gap today</td><td><code>licensing.schema_name</code> (clone folder not on disk), two <code>reference_logical_name</code>, the Foundry connector id, two CLI minimum versions</td></tr>
+      <tr><td>Provision steps</td><td>12, of which 3 portal-only (p07, p08, p12)</td></tr>
+      <tr><td>Not yet scriptable inside provision</td><td>the <code>builds</code> of the demos: Foundry agent tool, event triggers, child agent. They are built live or by a portal step added per demo.</td></tr>
+      <tr><td>Teardown</td><td>touches <code>lifecycle: class</code> only; <code>shared</code> and <code>production</code> are never deleted</td></tr>
+    </table></div>
+  </section>
+
+  <!-- ============================================================ 3 -->
+  <section>
+    <p class="sec-label"><b>3 · Integrations</b> <span>· one join key each, no copied data</span></p>
+    <div class="scroll"><table>
+      <tr><th>System</th><th>File</th><th>Join key</th><th>Direction</th><th>Change needed</th></tr>
+      <tr><td><b>cs-schema</b></td><td class="m">agents/&lt;name&gt;/settings.mcs.yml, connectionreferences.mcs.yml, schema.json</td><td class="m">agents[].source, schema_name, connections[].reference_logical_name; components keys = schema.json locations kinds</td><td>validator reads both, fails on disagreement</td><td>none in cs-schema</td></tr>
+      <tr><td><b>copilot-studio-sync clone</b></td><td class="m">.mcs/conn.json (EnvironmentId, AgentId, DataverseEndpoint)</td><td class="m">agents[].bindings + environments[]</td><td>manifest → conn.json for <code>reattachAgent</code>; a new clone writes its botid back</td><td>generator for conn.json</td></tr>
+      <tr><td><b>catalog.yml</b></td><td class="m">modules[], topics[] (id NN/&lt;slug&gt;)</td><td class="m">units[].catalog_id, module.id</td><td>catalog.py lists the manifest path per module</td><td>one key <code>resources</code> in modules[]</td></tr>
+      <tr><td><b>class.yml</b></td><td class="m">classes/&lt;slug&gt;/class.yml schedule ref:</td><td class="m">ref → units[].guide</td><td>class resource set = union of the units its schedule references</td><td>free-text prerequisites become generated</td></tr>
+      <tr><td><b>define-requirements package</b></td><td class="m">NN-&lt;module&gt;.md: Requirements, Smoke test</td><td class="m">roles[], licenses[], credits[], settings[]; checks[]</td><td>manifest → Requirements rows (Requirement, Admin role, Where) and Smoke test steps with Expected</td><td>package reads the manifest instead of the guides</td></tr>
+      <tr><td><b>guide-run receipt.json</b></td><td class="m">preflight.json, receipt.json</td><td class="m">units[].checks → preflight; verdict preconditions</td><td>manifest → preflight before a run; <code>verify</code> writes the same receipt shape per module</td><td>receipt kind <code>module-readiness</code></td></tr>
+      <tr><td><b>azd azure.yaml</b></td><td class="m">azure.yaml, infra/main.bicep</td><td class="m">azure.deployments[].path; services ↔ hosts[].deployment; azure.ai.agent ↔ agents[platform: foundry]</td><td>azd deploys; a postprovision hook calls the playbook runner for the pac, Dataverse and Graph steps</td><td>repair two service paths, add the <code>lab-*</code> hosts and role assignments to Bicep</td></tr>
+      <tr><td><b>agentic-teacher, course platform</b></td><td class="m">assets/courses/&lt;class&gt;/course.json; Lab and Demo rows; GET /api/labs/{id}, /api/demos/{id}</td><td class="m">units[].id ↔ Lab and Demo</td><td>import writes each unit's resolved slice next to MarkdownContent</td><td>one JSON field per Lab and Demo, after unification</td></tr>
+      <tr><td><b>agentic-teacher, MCP side</b></td><td class="m">classes/&lt;slug&gt;/, get_class_text, classupload.py</td><td class="m">file path in the class folder</td><td>resources.yml ships with the class upload; <code>get_class_text</code> returns it unchanged</td><td>none now; a typed read tool after unification</td></tr>
+      <tr><td><b>agentic-teacher lab eval</b></td><td class="m">labs/&lt;name&gt;/eval.json, tools/teacher-eval/run-eval.mjs</td><td class="m">units[].checks</td><td>readiness checks run before the lab eval</td><td>none now</td></tr>
+    </table></div>
+  </section>
+
+  <!-- ============================================================ 4 -->
+  <section>
+    <p class="sec-label"><b>4 · The path</b> <span>· deliverable and proof per phase</span></p>
+
+    <div class="entry"><div class="num">1</div><div>
+      <h4>Schema and validator</h4>
+      <dl>
+        <dt>Deliverable</dt><dd><code>resources.schema.json</code> and <code>resources.py validate</code></dd>
+        <dt>Proof</dt><dd>The module 04 example validates. A copy with a <code>description</code> key, a dangling reference or a missing path is rejected with exit code 1.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">2</div><div>
+      <h4>Module 04 manifest and verify</h4>
+      <dl>
+        <dt>Deliverable</dt><dd><code>demos/04-agents-in-depth/resources.yml</code>, <code>setup/resources.yml</code>, <code>resources.py verify</code></dd>
+        <dt>Proof</dt><dd>A receipt with verdict <code>verified</code> against the live tenant, and a second run with one host renamed that returns <code>failed</code> on exactly that check.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">3</div><div>
+      <h4>Coverage</h4>
+      <dl>
+        <dt>Deliverable</dt><dd>Manifests for 03-tools and 05-maintaining, then 02 and 06</dd>
+        <dt>Proof</dt><dd>Every demo and lab guide in <code>catalog.yml</code> has exactly one unit: <code>resources.py coverage</code> prints 0 missing, 0 orphaned.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">4</div><div>
+      <h4>Provision</h4>
+      <dl>
+        <dt>Deliverable</dt><dd>One azd path (<code>azure.yaml</code>, <code>infra/</code>) with the <code>lab-*</code> hosts and the role assignments in Bicep; <code>resources.py provision</code> for the pac, Dataverse, Graph and SDK steps; a printed list for the portal steps</dd>
+        <dt>Proof</dt><dd>A new resource group and a second environment reach <code>verified</code> from the playbook alone; the receipt counts the portal steps taken.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">5</div><div>
+      <h4>Teardown</h4>
+      <dl>
+        <dt>Deliverable</dt><dd><code>resources.py teardown</code></dd>
+        <dt>Proof</dt><dd><code>azure.resource_exists</code> is false for every <code>lifecycle: class</code> resource; every <code>shared</code> and <code>production</code> item still passes its check.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">6</div><div>
+      <h4>Generated outputs</h4>
+      <dl>
+        <dt>Deliverable</dt><dd>The lab Requirements &amp; Setup line, the define-requirements package, the guide-run preflight, <code>.mcs/conn.json</code></dd>
+        <dt>Proof</dt><dd>Regenerating changes no file: <code>diff -q</code> reports 0 differences.</dd>
+      </dl></div></div>
+
+    <div class="entry"><div class="num">7</div><div>
+      <h4>agentic-teacher</h4>
+      <dl>
+        <dt>Deliverable</dt><dd>Now: the manifest ships in the class folder. After the two codebases are unified: the resolved slice per Lab and Demo and one typed read tool.</dd>
+        <dt>Proof</dt><dd><code>get_class_text</code> returns the manifest; later <code>GET /api/labs/{id}</code> returns the unit's roles, hosts and checks.</dd>
+      </dl></div></div>
+
+    <h3>Decisions for the owner</h3>
+    <div class="scroll"><table>
+      <tr><th>#</th><th>Decision</th><th>Recommended</th><th>Alternative</th></tr>
+      <tr><td>1</td><td>Repo that owns the manifests</td><td>copilot-at-work, shipped to class-dreso by the class build</td><td>class-dreso</td></tr>
+      <tr><td>2</td><td>File place and name</td><td class="m">demos/NN-&lt;module&gt;/resources.yml</td><td class="m">src/resources/NN-&lt;module&gt;.yml</td></tr>
+      <tr><td>3</td><td>Format</td><td>YAML, as catalog.yml and class.yml</td><td>JSON</td></tr>
+      <tr><td>4</td><td>Tenant ids</td><td>a <code>bindings</code> list per agent, one entry per environment</td><td>one file per tenant</td></tr>
+      <tr><td>5</td><td>Home of the runner</td><td>a script in the class-authoring plugin</td><td>a script in the repo</td></tr>
+      <tr><td>6</td><td>Azure path that survives</td><td><code>azure.yaml</code> + <code>infra/</code>; <code>src/main.bicep</code> and <code>deploy-apis.*</code> retire</td><td>keep the az CLI scripts</td></tr>
+      <tr><td>7</td><td>Agent names in guides</td><td>guides keep the plain name, the manifest maps it through <code>aliases</code></td><td>guides use the CS- name</td></tr>
+      <tr><td>8</td><td>Environment for the proof</td><td>a dedicated class environment bound to the class group</td><td>the default environment, as today</td></tr>
+      <tr><td>9</td><td>agentic-teacher before unification</td><td>file in the class folder only</td><td>entity fields now, on the course platform</td></tr>
+    </table></div>
+  </section>
+
+  <div class="total">
+    <div>
+      <div class="k">Verdict</div>
+      <div class="v">One resources.yml per module</div>
+    </div>
+    <div class="side">
+      First proof: <b>module 04 verify receipt</b><br>
+      15 units · 12 provision steps · 3 portal-only
+    </div>
+  </div>
+
+  <footer>
+    Sources: the eight fact files in assets/demo-resource-manifest/research, the cited repo files, the Dataverse bot listing of 2026-12-05.
+    Bot ids, schema names, hosts and connection reference names are as found; every value not found is <code>null</code>.
+    No secret and no account address appears in the manifest.
+  </footer>
+
+</div>
+</body>
+</html>

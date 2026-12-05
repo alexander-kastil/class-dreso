@@ -56,7 +56,7 @@ Check that an answer really came from the server. When a reply names people or d
 
 ## Hands-On Demo
 
-- [Schedule Restaurant Staff Through an HR MCP Server](demo-restaurant-hr-mcp.md): the presenter rebuilds CS-Restaurant HR Manager, connects the repository's HR MCP server through the onboarding wizard, finds staff by role and language, books two shifts after a confirmation, and mails the schedule with an Outlook tool.
+- [Schedule Restaurant Staff Through an HR MCP Server](01-demo-mcp-own-server.md): the presenter rebuilds CS-Restaurant HR Manager, connects the repository's HR MCP server through the onboarding wizard, finds staff by role and language, books two shifts after a confirmation, and mails the schedule with an Outlook tool.
 
 ## Hands-On Lab
 

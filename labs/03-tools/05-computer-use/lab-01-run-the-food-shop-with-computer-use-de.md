@@ -20,9 +20,9 @@ Dauer: etwa 65 Minuten.
 
 - Eine Copilot Studio Environment, in der Computer Use verfügbar ist, und Copilot Credits: Jeder Schritt eines Runs verbraucht mit einem Standard-Model 5 Credits.
 - Der Hosted Browser (Preview) als Machine, den das Tool mit einer bereiten Connection auswählt, wenn Ihre Environment ihn anbietet, oder eine in Power Automate registrierte Windows Machine mit eingeschaltetem **Enable for computer use**.
-- Der Food Shop des Kurses, geöffnet in Ihrem Browser: `https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog`.
+- Der Food Shop des Kurses, geöffnet in Ihrem Browser: `https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog`.
 
-> **Hinweis:** Der Food Shop ist die Angular App in [src/food-shop](../../../src/food-shop), und seine Katalogdaten kommen aus dem .NET Service in [src/food-catalog-service](../../../src/food-catalog-service). Beide sind für den Kurs in der Resource Group `rg-copilotstudio-labs` deployt: der Shop als Static Web App `lab-food-shop` (`https://victorious-sky-029f1cb03.6.azurestaticapps.net`), der Katalog als Web App `lab-food-catalog-service` (`https://lab-food-catalog-service.azurewebsites.net/food`). Alle Teilnehmenden teilen sich einen Katalog, deshalb ändern sich Bestandswerte, während Sie arbeiten.
+> **Hinweis:** Der Food Shop ist die Angular App in [src/food-shop](../../../src/food-shop), und seine Katalogdaten kommen aus dem .NET Service in [src/food-catalog-service](../../../src/food-catalog-service). Beide sind für den Kurs deployt: der Shop als Static Web App `lab-food-shop` in `rg-cowork-copilot-studio` (`https://white-grass-0564e2203.3.azurestaticapps.net`), der Katalog als Web App `lab-food-catalog-service` in `rg-copilot-studio` (`https://lab-food-catalog-service.azurewebsites.net/food`). Alle Teilnehmenden teilen sich einen Katalog, deshalb ändern sich Bestandswerte, während Sie arbeiten.
 
 ## Übung 1: Den Shop Assistant erstellen
 
@@ -50,7 +50,7 @@ Eine Bestandsprüfung ist eine Seite, die eine Person Zeile für Zeile liest. Da
 2. Fügen Sie diese Instructions ein und wählen Sie **Add and configure**:
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog.
 2. Wait until the Catalog table shows its rows with the columns Id, Name, Price and In Stock.
 3. Return every row as a JSON array of objects with the fields name, price and inStock, using the values exactly as shown, and nothing else.
 ```
@@ -74,7 +74,7 @@ Das Bestands-Tool braucht nur eine Site, darf standardmäßig aber auf jeder Web
 2. Wählen Sie **Add**, belassen Sie **Type** bei **Website**, geben Sie diese Domain ein und wählen Sie **Add**:
 
 ```text
-victorious-sky-029f1cb03.6.azurestaticapps.net
+white-grass-0564e2203.3.azurestaticapps.net
 ```
 
 3. Prüfen Sie, dass **Enforce HTTPS** eingeschaltet ist, wählen Sie **Save** und führen Sie **Test directly** erneut aus.
@@ -88,7 +88,7 @@ Nachfüllen heißt: ein Gericht öffnen, ein Feld ändern und speichern. Über z
 1. Wählen Sie auf der Seite **Tools** den Eintrag **Add a tool** > **Add new Computer use**, fügen Sie diese Instructions ein und wählen Sie **Add and configure**:
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog.
 2. In the Catalog table, find the row whose Name matches the DishName input and select the pencil icon (Edit) in that row.
 3. On the Edit page, replace the value of In stock with the NewStock input. Do not change Name or Price.
 4. Select Save. No confirmation from me is needed.
@@ -121,7 +121,7 @@ Telefonische Bestellungen laufen über denselben Shop, den auch Kundinnen und Ku
 1. Fügen Sie ein drittes Computer Use Tool mit diesen Instructions hinzu und wählen Sie **Add and configure**:
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food.
 2. On the card of the dish that matches the DishName input, select the plus button (Add one <dish>) as many times as the Quantity input says.
 3. Check that the Actions panel shows the expected number of items in cart, then select Checkout.
 4. On the Checkout page, replace Name with the CustomerName input and E-Mail with the CustomerEmail input. Keep all other fields as they are.

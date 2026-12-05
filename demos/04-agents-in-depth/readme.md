@@ -20,11 +20,11 @@ The shift underneath all of this is generative orchestration: the planning layer
 
 | Topic | Description |
 |-------|-------------|
-| [Autonomous Agents & Event Triggers](01-autonomous-agents/demo-trigger-an-autonomous-agent.md) | The help desk agent triages each new request in a SharePoint list, sets its priority and writes a triage note back, with nobody in the chat |
-| [Generative Orchestration & Multi-Agent Routing](03-multi-agent/demo-route-to-child-and-connected-agents.md) | The help desk hands account problems to a child agent and licensing questions to a connected agent |
-| [Deep Reasoning Models](02-deep-reasoning/demo-deep-reasoning.md) (optional) | Order a ticket backlog twice, once on the default model and once with deep reasoning, and compare the result |
-| [Microsoft Foundry Agents: Core Concepts](04-foundry-agents/demo-create-a-foundry-agent.md) | Build a device specialist as a prompt agent in Microsoft Foundry and test it |
-| [Foundry Agents in Copilot Studio](05-connect-foundry-agents/demo-connect-a-foundry-agent.md) | Connect the device specialist to the help desk, route device questions to it, and watch a rule change in Foundry reach the help desk |
+| [Autonomous Agents & Event Triggers](01-autonomous-agents/02-demo-autonomous-agent-sharepoint.md) | The help desk agent triages each new request in a SharePoint list, sets its priority and writes a triage note back, with nobody in the chat |
+| [Generative Orchestration & Multi-Agent Routing](03-multi-agent/02-demo-multi-agent-child-connected.md) | The help desk hands account problems to a child agent and licensing questions to a connected agent |
+| [Deep Reasoning Models](02-deep-reasoning/01-demo-deep-reasoning-prioritize.md) (optional) | Order a ticket backlog twice, once on the default model and once with deep reasoning, and compare the result |
+| [Microsoft Foundry Agents: Core Concepts](04-foundry-agents/01-demo-foundry-agent-create.md) | Build a device specialist as a prompt agent in Microsoft Foundry and test it |
+| [Foundry Agents in Copilot Studio](05-connect-foundry-agents/02-demo-foundry-agent-connect.md) | Connect the device specialist to the help desk, route device questions to it, and watch a rule change in Foundry reach the help desk |
 
 ## Labs
 

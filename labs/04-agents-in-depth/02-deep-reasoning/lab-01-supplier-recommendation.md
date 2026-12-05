@@ -54,7 +54,7 @@ With deep reasoning on, the agent decides for itself which steps deserve the slo
 
 1. Stay on the **Advanced** page of **Settings** for the Sourcing Advisor.
 2. Turn on **Deep reasoning (preview)**.
-3. Read the preview notice, including the note that data may be processed outside your region, and confirm.
+3. The switch turns on at once, with no confirmation, and shows a tip about the `reason` keyword.
 4. Return to the agent overview.
 
 Expected: **Deep reasoning (preview)** shows as enabled in **Settings**, next to generative orchestration. Nothing about the agent's behavior has changed yet, because no request has been hard enough to trigger it and no instruction asks for it.

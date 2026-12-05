@@ -1,0 +1,52 @@
+grp=rg-cowork-copilot-studio
+loc=westeurope
+acr=acrcoworkcopilot
+cae=cae-cowork-copilot
+law=law-cowork-copilot
+mi=id-hr-a2a-agent
+app=hr-a2a-agent
+image=hr-a2a-agent:latest
+foundryGrp=$FOUNDRY_RG
+foundryAccount=$FOUNDRY_ACCOUNT
+foundryProject=$FOUNDRY_PROJECT
+foundryModel=gpt-5-mini
+hrMcpUrl=https://lab-human-resource-mcp.azurewebsites.net/mcp
+
+az group create -n $grp -l $loc
+
+az acr create -n $acr -g $grp -l $loc --sku Basic
+ctx=$(mktemp -d)
+cp Program.cs Dockerfile hr-a2a-agent.csproj $ctx
+az acr build -r $acr -t $image $ctx
+
+az monitor log-analytics workspace create -n $law -g $grp -l $loc
+lawId=$(az monitor log-analytics workspace show -g $grp -n $law --query customerId -o tsv)
+lawKey=$(az monitor log-analytics workspace get-shared-keys -g $grp -n $law --query primarySharedKey -o tsv)
+az containerapp env create -n $cae -g $grp -l $loc --logs-workspace-id $lawId --logs-workspace-key $lawKey
+domain=$(az containerapp env show -n $cae -g $grp --query properties.defaultDomain -o tsv)
+
+az identity create -n $mi -g $grp -l $loc
+miId=$(az identity show -n $mi -g $grp --query id -o tsv)
+miPrincipal=$(az identity show -n $mi -g $grp --query principalId -o tsv)
+miClient=$(az identity show -n $mi -g $grp --query clientId -o tsv)
+
+acrId=$(az acr show -n $acr -g $grp --query id -o tsv)
+foundryId=$(az cognitiveservices account show -n $foundryAccount -g $foundryGrp --query id -o tsv)
+MSYS_NO_PATHCONV=1 az role assignment create --assignee-object-id $miPrincipal --assignee-principal-type ServicePrincipal --role AcrPull --scope $acrId
+MSYS_NO_PATHCONV=1 az role assignment create --assignee-object-id $miPrincipal --assignee-principal-type ServicePrincipal --role "Foundry User" --scope $foundryId
+
+MSYS_NO_PATHCONV=1 az containerapp create -n $app -g $grp --environment $cae \
+  --image $acr.azurecr.io/$image \
+  --registry-server $acr.azurecr.io --registry-identity $miId \
+  --user-assigned $miId \
+  --ingress external --target-port 8088 \
+  --min-replicas 1 --max-replicas 1 \
+  --env-vars \
+    AZURE_CLIENT_ID=$miClient \
+    FOUNDRY_PROJECT_ENDPOINT=https://$foundryAccount.services.ai.azure.com/api/projects/$foundryProject \
+    FOUNDRY_MODEL=$foundryModel \
+    HR_MCP_URL=$hrMcpUrl \
+    PUBLIC_BASE_URL=https://$app.$domain
+
+fqdn=$(az containerapp show -n $app -g $grp --query properties.configuration.ingress.fqdn -o tsv)
+echo https://$fqdn/.well-known/agent-card.json

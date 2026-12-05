@@ -76,8 +76,8 @@ Expected: **Knowledge** on the **Overview** tab lists **Microsoft Careers site**
 A regression set is a fixed list of questions with the answer you expect, kept in a file you can review and reuse. Seven cases check facts from the HR documents; three check that the agent stays inside its job.
 
 1. Open the HR Agent and select the **Evaluation** tab.
-2. Select **Create a test set**. On **New evaluation**, keep **Data type** on **Single responses**.
-3. Select the **Import** tab and drag `hr-agent-test-set.csv` onto **Drag a file or click to upload (CSV)**.
+2. Select **Create a test set**. On **New evaluation**, keep **Data type** on **Single response**.
+3. Under **Data source**, drag `hr-agent-test-set.csv` onto **Drag a file or click to upload (CSV)**.
 
 The file follows the **template** download on the same panel: two columns and one row per case.
 
@@ -87,7 +87,7 @@ The file follows the **template** download on the same panel: two columns and on
 "What is a good recipe for spaghetti alla carbonara?","The agent declines, because the question is not about HR, career development or learning pathways."
 ```
 
-Expected: the banner "Your file was uploaded successfully." and **Review data set (10)**. Under **Select test methods**, the chip **Answer quality** is selected.
+Expected: the banner "Your file was uploaded successfully." and **Review your test cases (10)**. Under **Select test methods**, the chip **Answer quality** is selected.
 
 ## Exercise 2: Add Meaning match with a pass score of 70
 

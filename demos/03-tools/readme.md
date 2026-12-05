@@ -36,7 +36,7 @@ Among the tools, Learn sets an order: a connector first, an MCP server for custo
 | Connector | The system is a supported service and the agent needs one defined resource and operation | You choose which actions the agent may call |
 | MCP server | No connector fits, a team already runs a server, several agents share the tools, or the API changes often | Every tool the server exposes is available until you turn single tools off, and the server author writes the descriptions |
 | Agent flow or workflow | A fixed multistep process, such as update, notify and assign in that order | A flow does not reason; a request that needs judgment stays with the agent |
-| Foundry IQ, Fabric IQ, Work IQ | A team already maintains a tuned knowledge base in Foundry, the data sits in a Fabric semantic model, or the answer is in the user's mail, meetings and files | See [Work IQ & Microsoft IQ](06-mcp/05-microsoft-iq/readme.md) |
+| Foundry IQ, Fabric IQ, Work IQ | A team already maintains a tuned knowledge base in Foundry, the data sits in a Fabric semantic model, or the answer is in the user's mail, meetings and files | See [Work IQ as a Tool](07-work-iq/readme.md) and [Microsoft IQ: Foundry IQ, Fabric IQ and Web IQ](06-mcp/05-microsoft-iq/readme.md) |
 
 Every approach then runs as somebody. With end-user credentials the agent reaches only what the signed-in user may access, and actions are recorded under that user; with maker-provided credentials everyone acts with the maker's access, so those credentials get only the permissions the agent needs. Read access never implies write access, a data policy can block a tool so it shows as disabled, and an admin can turn maker-provided credentials off for an environment, which sends every tool back to the user's own sign-in.
 
@@ -62,17 +62,17 @@ Test the choice in the Preview chat: send one request each capability should tak
 
 | Topic | Description |
 |-------|-------------|
-| [Prompt Tool & Code Interpreter](01-prompts/demo-prompt-tool-with-code-interpreter.md) | Two prompt tools for the help desk agent: one returns every triage in the same JSON shape, one calculates exact backlog figures with code interpreter |
-| [Connector Tools: Prebuilt Connectors](02-connectors/demo-connector-tools.md) | Three prebuilt connector tools chained from one sentence, then shared in a component collection |
-| [Agent Flows: Deterministic Automation](03-agent-flows/demo-build-an-agent-flow.md) | The ticket-logging sequence built once as an agent flow and called by the help desk agent as a tool |
+| [Prompt Tool & Code Interpreter](01-prompts/02-demo-prompt-code-interpreter.md) | Two prompt tools for the help desk agent: one returns every triage in the same JSON shape, one calculates exact backlog figures with code interpreter |
+| [Connector Tools: Prebuilt Connectors](02-connectors/02-demo-connector-tools-chain.md) | Three prebuilt connector tools chained from one sentence, then shared in a component collection |
+| [Agent Flows: Deterministic Automation](03-agent-flows/02-demo-agent-flow-as-tool.md) | The ticket-logging sequence built once as an agent flow and called by the help desk agent as a tool |
 | Dataverse: Knowledge & Business Records | The help desk agent answers supplier offer comparisons from two Dataverse tables and records a new offer after confirmation |
-| [Custom Connectors & REST APIs](04-rest-api/demo-rest-api-tool.md) (optional) | A public holiday API called from a topic with an HTTP request node, then as a REST API tool, with the two paths compared |
-| [Computer Use: Apps Without APIs](05-computer-use/demo-computer-use.md) | The help desk agent reads values from one web app and types records into another inside the boundaries you set |
-| [MCP Servers as Agent Tools](06-mcp/04-mcp-in-copilot-studio/demo-connect-an-mcp-server.md) | The help desk agent connected to the Microsoft Learn MCP Server, with control over which of its tools the agent may call |
-| [MCP Servers as Agent Tools](06-mcp/02-mcp-apps/demo-food-catalog-mcp-apps.md) | The food catalog server connected to a Microsoft Copilot harness agent, with the catalog table and the demand form as views in the chat |
-| [MCP Servers as Agent Tools](06-mcp/03-elicitation-and-tasks/demo-elicitation-and-tasks.md) | A demand above stock that makes the server ask for a delivery date in Copilot Cowork, and a reorder check that runs as an MCP task |
-| [MCP Servers as Agent Tools](06-mcp/05-microsoft-iq/demo-work-iq-tool.md) | The Work IQ tool of a Microsoft Copilot harness agent scoped by workload, the Work IQ A2A endpoint called from .NET, and the IQ servers compared |
-| [MCP Servers as Agent Tools](06-mcp/05-microsoft-iq/demo-foundry-iq-knowledge-base.md) | A sourcing policy and an incident log turned into a Foundry IQ knowledge base, connected to a Microsoft Copilot harness agent, with one answer drawn from both documents |
+| [Custom Connectors & REST APIs](04-rest-api/02-demo-rest-api-public-api.md) (optional) | A public holiday API called from a topic with an HTTP request node, then as a REST API tool, with the two paths compared |
+| [Computer Use: Apps Without APIs](05-computer-use/01-demo-computer-use-legacy-app.md) | The help desk agent reads values from one web app and types records into another inside the boundaries you set |
+| [MCP Servers as Agent Tools](06-mcp/04-mcp-in-copilot-studio/01-demo-mcp-connect-server.md) | The help desk agent connected to the Microsoft Learn MCP Server, with control over which of its tools the agent may call |
+| [MCP Servers as Agent Tools](06-mcp/02-mcp-apps/01-demo-mcp-apps.md) | The food catalog server connected to a Microsoft Copilot harness agent, with the catalog table and the demand form as views in the chat |
+| [MCP Servers as Agent Tools](06-mcp/03-elicitation-and-tasks/01-demo-mcp-elicitation-tasks.md) | A demand above stock that makes the server ask for a delivery date in Copilot Cowork, and a reorder check that runs as an MCP task |
+| [MCP Servers as Agent Tools](07-work-iq/01-demo-work-iq-work-context.md) | The Work IQ tool of a Microsoft Copilot harness agent scoped by workload, the Work IQ A2A endpoint called from .NET, and the IQ servers compared |
+| [MCP Servers as Agent Tools](06-mcp/05-microsoft-iq/01-demo-mcp-foundry-iq.md) | A sourcing policy and an incident log turned into a Foundry IQ knowledge base, connected to a Microsoft Copilot harness agent, with one answer drawn from both documents |
 
 ## Labs
 

@@ -60,4 +60,4 @@ Support is uneven. Microsoft Foundry agents run long MCP calls in background mod
 
 ## Hands-On Demo
 
-- [Ask Mid-Task and Run Long Jobs with the Food Catalog Server](demo-elicitation-and-tasks.md): the presenter books a demand that exceeds stock so the server asks for a delivery date in Copilot Cowork, then runs the reorder check as an MCP task and watches its status in Claude Code.
+- [Ask Mid-Task and Run Long Jobs with the Food Catalog Server](01-demo-mcp-elicitation-tasks.md): the presenter books a demand that exceeds stock so the server asks for a delivery date in Copilot Cowork, then runs the reorder check as an MCP task and watches its status in Claude Code.

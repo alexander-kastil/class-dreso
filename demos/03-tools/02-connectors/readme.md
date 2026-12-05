@@ -80,8 +80,8 @@ A synced connector indexes the content into Microsoft Graph ahead of time, so an
 
 ## Hands-On Demos
 
-- [Post Trip Summaries to Teams with a Connector Tool](demo-travel-agent-teams-tool.md): the presenter rebuilds the Travel Agent as CS-Travel Agent, collects a booking in a topic, and adds one Microsoft Teams action as a tool whose inputs the agent fills from the conversation to post a trip summary to a channel.
-- [Give the Help Desk Agent Connector Tools](demo-connector-tools.md) (optional): the presenter adds Office 365 Users and Outlook tools, fixes one input to the signed-in user, requires confirmation before mail goes out, watches the orchestrator chain the tools in one request, and moves them into a component collection.
+- [Post Trip Summaries to Teams with a Connector Tool](01-demo-connector-teams-post.md): the presenter rebuilds the Travel Agent as CS-Travel Agent, collects a booking in a topic, and adds one Microsoft Teams action as a tool whose inputs the agent fills from the conversation to post a trip summary to a channel.
+- [Give the Help Desk Agent Connector Tools](02-demo-connector-tools-chain.md) (optional): the presenter adds Office 365 Users and Outlook tools, fixes one input to the signed-in user, requires confirmation before mail goes out, watches the orchestrator chain the tools in one request, and moves them into a component collection.
 
 ## Hands-On Lab
 

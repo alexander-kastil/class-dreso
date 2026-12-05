@@ -108,8 +108,8 @@ An evaluation's tool use method can't grade a route to a connected or child agen
 
 ## Hands-On Demos
 
-- [Connect Your Travel Specialists Behind One Front Door](demo-business-travel-planner.md): the presenter builds CS-Business Travel Planner, connects CS-Travel Agent, CS-Health Advisor and CS-Travel Expense Refund, adds a child agent for gym benefits, and traces each question to the agent that answered it.
-- [Route Requests to Child and Connected Agents](demo-route-to-child-and-connected-agents.md) (optional): the presenter splits the Grey Logistics IT Help Desk into an account-access child agent and a connected software-licensing agent, traces each route in the activity map, and tests a request that matches no specialist.
+- [Connect Your Travel Specialists Behind One Front Door](01-demo-multi-agent-front-door.md): the presenter builds CS-Business Travel Planner, connects CS-Travel Agent, CS-Health Advisor and CS-Travel Expense Refund, adds a child agent for gym benefits, and traces each question to the agent that answered it.
+- [Route Requests to Child and Connected Agents](02-demo-multi-agent-child-connected.md) (optional): the presenter splits the Grey Logistics IT Help Desk into an account-access child agent and a connected software-licensing agent, traces each route in the activity map, and tests a request that matches no specialist.
 
 ## Hands-On Lab
 

@@ -27,7 +27,7 @@ Copilot Studio reaches a Foundry agent over the Activity Protocol, which a new a
 
 ### Step 1: Publish for yourself
 
-In the Foundry portal, open `hr-market-researcher-01`, select **Publish** > **Teams and Microsoft Copilot**, choose the scope **Just you**, and complete the publish.
+In the Foundry portal, open `hr-market-researcher-01`, select **Publish** > **Teams & Microsoft 365 Copilot**. Fill in **Short description**, **Description**, **Azure bot services** and **Developer**, select **Next: Publish options**, keep the default scope **Just you**, and select **Publish**.
 
 Expected: the publish completes. The agent's **Endpoints** still list only Responses and A2A, which Learn describes as expected; the Activity Protocol is on behind them.
 
@@ -45,7 +45,7 @@ Create a new connection with the class project endpoint, sign in with your class
 
 ### Step 3: Describe the specialist
 
-Fill in the agent entry and select **Add Agent**:
+Fill in the agent entry and select **Add and configure**:
 
 | Field | Value |
 |-------|-------|

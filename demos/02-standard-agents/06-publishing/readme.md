@@ -69,8 +69,8 @@ Copilot Studio also builds agents that extend Microsoft Copilot Chat directly, o
 
 ## Hands-On Demos
 
-- [Publish CS-HR Buddy to Teams and Microsoft Copilot](demo-publish-hr-buddy.md): the presenter turns on Microsoft sign-in and agent connections, publishes CS-HR Buddy to the Microsoft 365 and Microsoft Teams channel, tests it in Teams, shares it with a security group, and rolls out a change with one republish.
-- [Publish the Help Desk Agent to Teams and SharePoint](demo-publish-to-teams-and-copilot.md) (optional): the presenter publishes the agent, installs it in Teams and finds it in Microsoft Copilot, deploys it to a SharePoint site, republishes a change, and shares it with teammates through the availability options.
+- [Publish CS-HR Buddy to Teams and Microsoft Copilot](01-demo-publishing-microsoft-copilot.md): the presenter turns on Microsoft sign-in and agent connections, publishes CS-HR Buddy to the Microsoft 365 and Microsoft Teams channel, tests it in Teams, shares it with a security group, and rolls out a change with one republish.
+- [Publish the Help Desk Agent to Teams and SharePoint](02-demo-publishing-teams-sharepoint.md) (optional): the presenter publishes the agent, installs it in Teams and finds it in Microsoft Copilot, deploys it to a SharePoint site, republishes a change, and shares it with teammates through the availability options.
 
 ## Hands-On Lab
 

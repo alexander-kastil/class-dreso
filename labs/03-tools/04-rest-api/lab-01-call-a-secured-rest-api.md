@@ -96,7 +96,7 @@ Anyone who can reach the URL can read and delete candidate records. That is acce
 
 Go to [Power Automate](https://make.powerautomate.com) and switch to the environment prepared for you with the environment picker in the top right corner. Navigate to **More**, **Discover all**, then **Custom connectors**.
 
-If a cookie banner covers the page, answer it before you start: answering it later reloads the page and discards the unsaved connector. Select **New custom connector**, then **Import from OpenAPI file**. Name the connector `HR-Services` and select [`hr-service-swagger.json`](hr-service-swagger.json) in this lab folder. Select **Continue**.
+If a cookie banner covers the page, answer it before you start: answering it later reloads the page and discards the unsaved connector. Select **New custom connector**, then **Import an OpenAPI file**. Name the connector `HR-Services` and select [`hr-service-swagger.json`](hr-service-swagger.json) in this lab folder. Select **Continue**.
 
 Use that file, not `hr-service/src/openapi.json`. The service ships an OpenAPI 3.0 specification, and Power Platform custom connectors are built on Swagger 2.0, so the 3.0 file is rejected or imported with missing operations. `hr-service-swagger.json` is the same API expressed in Swagger 2.0, with three additions that matter downstream:
 
@@ -133,7 +133,7 @@ A 200 response with the candidate list means the connector reaches the hosted se
 
 Open [Copilot Studio](https://copilotstudio.microsoft.com) in the same environment and edit your `Agentic HR` agent. Go to **Tools** (or **Actions**, depending on your release) and select **+ Add a tool**.
 
-Search for `HR-Services`, select **See all**, select the **Get all candidates** operation, then **Add and configure**. Configure:
+Search for `HR-Services`, select the **Get all candidates** operation from the results, then **Add and configure**. Configure:
 
 | Field | Value |
 | --- | --- |

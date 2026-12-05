@@ -66,8 +66,8 @@ Validate inside the card where you can, because it saves a round trip. Inputs su
 
 ## Hands-On Demos
 
-- [Collect a Canteen Order Demand on an Adaptive Card](demo-food-demand-card.md): the presenter builds CS-Food Stock Buddy with one card where the canteen manager types a number per dish, binds the nine typed outputs to variables, and keeps the demand in `Global.orderDemand` for the order calculation.
-- [Collect a Software Request with an Adaptive Card](demo-collect-input-with-a-card.md) (optional): the presenter builds a software request card from JSON, checks the generated variables, confirms the submission in a message, makes the card greet the user with Power Fx, and shows what happens when a user types a message while the card waits.
+- [Collect a Canteen Order Demand on an Adaptive Card](01-demo-adaptive-card-number-inputs.md): the presenter builds CS-Food Stock Buddy with one card where the canteen manager types a number per dish, binds the nine typed outputs to variables, and keeps the demand in `Global.orderDemand` for the order calculation.
+- [Collect a Software Request with an Adaptive Card](02-demo-adaptive-card-form.md) (optional): the presenter builds a software request card from JSON, checks the generated variables, confirms the submission in a message, makes the card greet the user with Power Fx, and shows what happens when a user types a message while the card waits.
 
 ## Hands-On Lab
 

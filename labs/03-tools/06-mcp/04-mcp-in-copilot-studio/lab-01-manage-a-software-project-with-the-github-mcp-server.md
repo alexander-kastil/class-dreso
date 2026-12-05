@@ -26,14 +26,14 @@ flowchart LR
     A["Copilot Studio<br/>GitHub Project Buddy"] --> B["MCP tool<br/>registration"]
     B --> C["Your connection<br/>signed in to GitHub"]
     C --> D["GitHub MCP Server<br/>api.githubcopilot.com/mcp"]
-    D --> E["Repository<br/>alexander-kastil/copilot-at-work<br/>(issues)"]
+    D --> E["Repository<br/>alexander-kastil/class-dreso<br/>(issues)"]
 ```
 
 The registration is defined once in your environment. The connection holds your GitHub sign-in, so the server sees your user, not a shared service account. A second participant with a different GitHub account gets a different connection and different permissions on the same repository.
 
 ## The sample project
 
-The repository [alexander-kastil/copilot-at-work](https://github.com/alexander-kastil/class-dreso) is already seeded with issues #1 to #14 from [project-seed.json](github-mcp/project-seed.json).
+The repository [alexander-kastil/class-dreso](https://github.com/alexander-kastil/class-dreso) is already seeded with issues #1 to #14 from [project-seed.json](github-mcp/project-seed.json).
 
 | Issue | Title | Notes |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ The repository [alexander-kastil/copilot-at-work](https://github.com/alexander-k
 
 The labels are `epic`, `feature`, `bug`, `documentation`, `devops`, `frontend` and `backend`. The milestones are Sprint 1, Sprint 2 and Sprint 3.
 
-To use another repository instead, run `setup-project.sh` from the [github-mcp](github-mcp/requirements.md) folder against it and replace `alexander-kastil/copilot-at-work` in the agent instructions of Exercise 1; the issue numbers match when the repository is empty before the script runs.
+To use another repository instead, run `setup-project.sh` from the [github-mcp](github-mcp/requirements.md) folder against it and replace `alexander-kastil/class-dreso` in the agent instructions of Exercise 1; the issue numbers match when the repository is empty before the script runs.
 
 ## The tools on offer
 
@@ -99,7 +99,7 @@ repository through the GitHub MCP server
 
 ```text
 You are a project assistant for a software team. You work on the GitHub repository
-alexander-kastil/copilot-at-work, a room booking app.
+alexander-kastil/class-dreso, a room booking app.
 Always name the issue numbers, for example #5, whenever you mention an issue, and keep the answers short.
 Before you create, change or close anything, tell the user exactly what you are about to do and wait for
 a clear yes. Never change an issue that the user did not ask about.
@@ -118,7 +118,7 @@ Generative orchestration is already on for a new agent. To check it, open **Sett
 
 ### Step 1: Find the ready-made server
 
-In your agent, open the overflow menu in the agent header (it shows as **+7**), select **Tools**, then **Add a tool**. Select the **Model Context Protocol** tab, type `GitHub` into the search box and press Enter.
+In your agent, select the **Tools** tab, then **Add a tool**. Filter on **Model Context Protocol**, type `GitHub` into the search box and press Enter.
 
 Select **Github MCP Server** (publisher GitHub). It is a ready-made entry: you need no server URL, no client ID and no client secret, and the sign-in in the next step is the whole setup.
 
@@ -216,7 +216,7 @@ Expected: the agent asks for confirmation, then closes #13 with `issue_write` an
 
 ## Exercise 5: Publish to Microsoft 365 Copilot
 
-Select **Channels** (in the overflow menu **+7**), then the **Microsoft 365 and Microsoft Teams** card. **Make agent available in Microsoft 365 Copilot** is already ticked; if it is not, tick it.
+Select the **Channels** tab, then the **Microsoft 365 and Microsoft Teams** card. **Make agent available in Microsoft 365 Copilot** is already ticked; if it is not, tick it.
 
 Select **Add channel**: the message "The channel was added" appears. **Save** stays grey when nothing changed. Select **Publish** again.
 

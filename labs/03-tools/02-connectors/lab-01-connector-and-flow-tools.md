@@ -17,7 +17,7 @@ In this lab you will learn:
 
 This lab starts from a Standard agent named HR Agent with its description and instructions. If you built it in the Basics labs, for example in [Create Your First Copilot Studio Agent](../../02-standard-agents/01-standard-agents/lab-01-create-your-first-agent.md), open it from **Agents** and skip this section. Otherwise create it now:
 
-1. Go to [Copilot Studio](https://copilotstudio.microsoft.com), on **Home** select **Other ways to build**, then, under **Build with standard orchestration**, select **Agent** with the **Standard** badge.
+1. Go to [Copilot Studio](https://copilotstudio.microsoft.com), on **Home**, under **Explore what else is possible with agents**, select **Agent** with the **Standard** badge.
 2. In the **Name your agent** dialog, enter `HR Agent` and select **Create**.
 3. Wait until the agent has finished setting up (the **Edit** commands stay disabled for about a minute). On the **Overview** tab, select **Edit** in the **Details** section, paste the following text into **Description** and select **Save**.
 
@@ -69,7 +69,7 @@ You can also create a new tool from scratch with the **Add new** tiles **Compute
 
 If you don't find the option you are looking for in the list of popular items, simply switch to the **All** group and search by text what you are looking for.
 
-To complete the current step, choose the tool **Excel Online (Business)** and then select **List rows present in a table**. If no connection is preselected, open the **Connection** dropdown, select **Create new connection** and then **Create**. A **Connect to Excel Online (Business)** dialog asks for an optional **Display name**, and then an account picker opens.
+To complete the current step, choose the tool **Excel** (the Excel Online (Business) connector) and then select **List rows present in a table**. If no connection is preselected, open the **Connection** dropdown, select **Create new connection** and then **Create**. A **Connect to Excel Online (Business)** dialog asks for an optional **Display name**, and then an account picker opens.
 
 ![The dialog to connect to the target Power Platform connector with details about the connection, if any, or a button to create a new connection. There is also a back button to start over.](_images/create-action-excel-connector-03.png)
 
@@ -122,6 +122,8 @@ You can browse the sites, libraries, files, and tables through the native UI of 
 
 Now select the **Save** button in the upper right corner of the screen to save the updated tool.
 
+> **Note:** If the first **Save** shows **An unexpected error occurred while saving the tool** and the spinner keeps turning, reload the page. The inputs are saved; enter the name and description again if they were lost and select **Save** once more.
+
 ### Step 2: Testing the new tool
 
 You are now ready to publish the updated agent and to play with it in the integrated test panel or in Microsoft Teams.
@@ -156,17 +158,28 @@ The flow has an initial triggering action with name `When an agent calls the flo
 
 ![The properties of the trigger action with four input arguments for firstname, lastname, role, and expertise. There is also the list of supported type for input arguments.](_images/create-action-flow-connector-02.png)
 
-For the sake of being able to add new candidates, add four input parameters to the trigger one by one with **Add an input** > **Text**, and give each one a description such as `The candidate's first name`, so that the agent fills the right value into each input:
+For the sake of being able to add new candidates, add four input parameters to the trigger one by one with **Add an input** > **Text**. Each new input arrives named **Text**, **Text 1**, **Text 2** and so on: overwrite that first field with the name below, and give each one a description in the second field, such as `The candidate's first name`, so that the agent fills the right value into each input:
 
-- Firstname: text
-- Lastname: text
-- Role: text
-- Expertise: text
+| Name | Type | Description |
+| --- | --- | --- |
+| `Firstname` | Text | The candidate's first name |
+| `Lastname` | Text | The candidate's last name |
+| `Role` | Text | The candidate's role |
+| `Expertise` | Text | The candidate's expertise |
+
+> **Note:** Name the inputs before you add the flow to the agent. Renaming them afterwards empties the tool's **Inputs**; remove the tool and add the flow again from **Workflows**.
 
 Now add, between the two pre-created actions, a new action of type **Add a row into a table** from the **Excel Online (Business)** connector.
-Configure the new flow action in order to target the Excel spreadsheet with the list of candidates. Map the column fields of the row, under **Advanced parameters** > **Show all**, to the actual input parameters defined in the triggering action invoked by Copilot.
+Configure the new flow action in order to target the Excel spreadsheet with the list of candidates. Map the column fields of the row, under **Advanced parameters** > **Show all**, to the actual input parameters defined in the triggering action invoked by Copilot. Each column takes the trigger input of the same name as a token. Behind the names, the designer keys the inputs `text`, `text_1`, `text_2` and `text_3` in the order you added them, so in a column field you can also type `/`, select **Insert expression** and enter the key:
 
-Rename the action into `Add new candidate row`. In the following screenshot you can see how the action is configured.
+| Column | Expression |
+| --- | --- |
+| Firstname | `triggerBody()?['text']` |
+| Lastname | `triggerBody()?['text_1']` |
+| Role | `triggerBody()?['text_2']` |
+| Expertise | `triggerBody()?['text_3']` |
+
+You can rename the action to `Add new candidate row`, as in the screenshot below; the rename did not persist in the current designer, and the flow works the same under the default name **Add a row into a table**. In the following screenshot you can see how the action is configured.
 
 ![The properties of the flow action to add a new row to the Excel spreadsheet table. There are the coordinates of the target file and the column fields mapping to the input argument of the triggering action invoked by Copilot.](_images/create-action-flow-connector-03.png)
 
@@ -189,7 +202,7 @@ Select the new tool, in the next dialog window select **Add and configure** to c
 - Name: Insert new candidate for HR
 - Description: Insert new candidate into the Excel spreadsheet for HR
 
-Select the **Save** button and the new tool based on the Agent flow will be ready.
+Select the **Save** button and the new tool based on the Agent flow will be ready. If the save shows the unexpected error from Step 1, reload the page the same way.
 Now let's trigger the tool with a prompt like the following one:
 
 ```txt
@@ -290,13 +303,13 @@ At the end, the tool action will look like in the following image.
 
 Add an action to **End current topic** and save it.
 
-Now, disable any other custom topic of the agent in the **Enabled** column, such as **Goodbye**, **Greeting**, **Start Over** and **Thank you** on a new agent or the topics of the Basics labs, and invoke the new topic to insert a new candidate row into the Excel spreadsheet using the following prompt:
+Now, disable any other custom topic of the agent in the **Enabled** column, such as **Goodbye**, **Greeting**, **Start Over** and **Thank you** on a new agent or the topics of the Basics labs (one switch at a time: wait until each switch has changed, because fast clicks are ignored), and invoke the new topic to insert a new candidate row into the Excel spreadsheet using the following prompt:
 
 ```txt
 Add a new a new row to the persistence storage
 ```
 
-Fill the adaptive card and submit the request. The tool will be triggered via the topic and you will have yet another new candidate in the Excel spreadsheet.
+Fill the adaptive card and submit the request. The tool will be triggered via the topic and you will have yet another new candidate in the Excel spreadsheet. The topic has no message node, so the chat shows no reply: the activity map shows the run as **Completed**, and the new row in the spreadsheet is the result.
 
 ![The interaction with the topic to create a new candidate row in the Excel spreadsheet and the update table in Excel.](_images/use-action-in-topic-02.png)
 

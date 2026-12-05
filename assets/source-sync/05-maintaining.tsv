@@ -1,0 +1,11 @@
+kind	dreso	source
+changed	demos/05-maintaining/05-agentic-building/01-presenter-agentic-building-terminal.md	demos/07-maintaining/05-agentic-building/01-presenter-agentic-building-terminal.md
+changed	demos/05-maintaining/05-agentic-building/readme.md	demos/07-maintaining/05-agentic-building/readme.md
+changed	demos/05-maintaining/readme.md	demos/07-maintaining/readme.md
+changed	labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md	labs/07-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md
+changed	labs/05-maintaining/05-agentic-building/lab-01-build-and-migrate-from-the-terminal.md	labs/07-maintaining/05-agentic-building/lab-01-build-and-migrate-from-the-terminal.md
+new	demos/05-maintaining/01-monitoring/01-demo-monitoring-sessions.md	demos/07-maintaining/01-monitoring/01-demo-monitoring-sessions.md
+new	demos/05-maintaining/01-monitoring/01-presenter-monitoring-sessions.md	demos/07-maintaining/01-monitoring/01-presenter-monitoring-sessions.md
+new	demos/05-maintaining/03-environments-alm/readme.md	demos/07-maintaining/03-environments-alm/readme.md
+new	demos/05-maintaining/04-agent-365/01-demo-agent-365-cost.md	demos/07-maintaining/04-agent-365/01-demo-agent-365-cost.md
+new	demos/05-maintaining/04-agent-365/01-presenter-agent-365-cost.md	demos/07-maintaining/04-agent-365/01-presenter-agent-365-cost.md

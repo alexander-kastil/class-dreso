@@ -101,7 +101,7 @@ JSON({
 
 ![Image](_images/image_2.png)
 
-3. The **Prompt name** field in the dialog title is prefilled with "Custom prompt" and a date. Clear it and enter:
+3. The **Prompt name** field in the dialog title is prefilled with "Custom prompt" and a date. Clear it and enter the name below followed by your initials, for example `Ticket customer communication AK`. Prompt names must be unique in the environment, and the class shares one:
 
 ```text
 Ticket customer communication
@@ -120,7 +120,7 @@ Write a short, friendly message to the customer about the status of their suppor
 
 ## Ticket details
 ```
-6. Open the **Model** dropdown in the **Instructions** header; the default is **Basic GPT-4.1 mini**. Choose **Standard GPT-4.1**. The list no longer offers GPT-4o.
+6. Open the **Model** dropdown in the **Instructions** header; the default is **Basic GPT-6 Luna**. Choose **Standard GPT Chat Latest**.
 7. Test your prompt: select the **1 input** button under the instructions, paste the sample JSON payload as the sample data, and select **Test prompt**.
 
 ```json

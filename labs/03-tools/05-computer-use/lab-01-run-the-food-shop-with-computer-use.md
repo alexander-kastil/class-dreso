@@ -20,15 +20,15 @@ Duration: about 65 minutes.
 
 - A Copilot Studio environment where computer use is available, and Copilot Credits: each step of a run consumes 5 credits with a standard model.
 - The hosted browser (preview) as the machine, which the tool selects with a ready connection when your environment offers it, or a Windows machine registered in Power Automate with **Enable for computer use** turned on.
-- The class food shop open in your browser: `https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog`.
+- The class food shop open in your browser: `https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog`.
 
-> **Note:** The food shop is the Angular app in [src/food-shop](../../../src/food-shop), and its catalog data comes from the .NET service in [src/food-catalog-service](../../../src/food-catalog-service). Both are deployed for the class in the resource group `rg-copilotstudio-labs`: the shop as the Static Web App `lab-food-shop` (`https://victorious-sky-029f1cb03.6.azurestaticapps.net`), the catalog as the Web App `lab-food-catalog-service` (`https://lab-food-catalog-service.azurewebsites.net/food`). All learners share one catalog, so stock values change while you work.
+> **Note:** The food shop is the Angular app in [src/food-shop](../../../src/food-shop), and its catalog data comes from the .NET service in [src/food-catalog-service](../../../src/food-catalog-service). Both are deployed for the class: the shop as the Static Web App `lab-food-shop` in `rg-cowork-copilot-studio` (`https://white-grass-0564e2203.3.azurestaticapps.net`), the catalog as the Web App `lab-food-catalog-service` in `rg-copilot-studio` (`https://lab-food-catalog-service.azurewebsites.net/food`). All learners share one catalog, so stock values change while you work.
 
 ## Exercise 1: Create the shop assistant
 
 The orchestrator picks a computer use tool by its name and description, and the agent instructions tell it how the tools work together. You create the agent first, so every tool you add later lands in the same place.
 
-1. In Copilot Studio, on **Home** select **Other ways to build**, then, under **Build with standard orchestration**, select **Agent** with the **Standard** badge.
+1. In Copilot Studio, on **Home**, under **Explore what else is possible with agents**, select **Agent** with the **Standard** badge.
 2. In the **Name your agent** dialog, enter `CS-Food Shop Assistant` and confirm.
 3. On the agent's configuration page, select **Edit** in the **Instructions** section, paste these instructions, and select **Save**:
 
@@ -47,15 +47,15 @@ Expected: the configuration page shows CS-Food Shop Assistant with the instructi
 A stock check is a page a person reads row by row. The tool does the same from the instructions you give it, and the test view shows each step it takes.
 
 1. Go to **Tools**, select **Add a tool**, and select the **Add new Computer use** card.
-2. Paste these instructions and select **Add and configure**:
+2. Paste these instructions and select **Add and configure**. The text doesn't reach the tool page: paste it again into the **Instructions** card there.
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog.
 2. Wait until the Catalog table shows its rows with the columns Id, Name, Price and In Stock.
 3. Return every row as a JSON array of objects with the fields name, price and inStock, using the values exactly as shown, and nothing else.
 ```
 
-3. Set **Name** to `CS-Read food stock`, keep **Model** at **Claude Sonnet 4.5**, and replace **Description** with:
+3. Set **Name** to `CS-Read food stock`, keep **Model** at its default (**GPT-6 Sol** is the only model offered in the class tenant), and replace **Description** with:
 
 ```text
 Reads every dish of the Passion for Food catalog with its price and portions in stock from the shop's back office. Use it when a user asks what is in stock, how many portions of a dish are left, or what a dish costs.
@@ -74,7 +74,7 @@ The stock tool needs one site, but by default it may act on any website or app. 
 2. Select **Add**, keep **Type** at **Website**, enter this domain, and select **Add**:
 
 ```text
-victorious-sky-029f1cb03.6.azurestaticapps.net
+white-grass-0564e2203.3.azurestaticapps.net
 ```
 
 3. Check that **Enforce HTTPS** is on, select **Save**, and run **Test directly** again.
@@ -85,17 +85,17 @@ Expected: the allow list shows the shop's domain as a Website and Microsoft Edge
 
 Restocking means opening one dish, changing one field and saving. Two inputs let the orchestrator pass the dish and the new value, so one tool serves every restock.
 
-1. On the **Tools** page, select **Add a tool** > **Add new Computer use**, paste these instructions, and select **Add and configure**:
+1. On the **Tools** page, select **Add a tool** > **Add new Computer use**, paste these instructions, and select **Add and configure**. The text doesn't reach the tool page: paste it again into the **Instructions** card there.
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food/catalog.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog.
 2. In the Catalog table, find the row whose Name matches the DishName input and select the pencil icon (Edit) in that row.
 3. On the Edit page, replace the value of In stock with the NewStock input. Do not change Name or Price.
 4. Select Save. No confirmation from me is needed.
 5. Back on the Catalog page, read the In Stock value of that dish and return it in the form: <DishName>: <In Stock>.
 ```
 
-2. Set **Name** to `CS-Update food stock` and **Description** to the text below, keep **Claude Sonnet 4.5** and the **Hosted browser**, and add the shop's domain under **Allowed websites and desktop apps** as in Exercise 3.
+2. Set **Name** to `CS-Update food stock` and **Description** to the text below, keep the model and the **Hosted browser**, and add the shop's domain under **Allowed websites and desktop apps** as in Exercise 3.
 
 ```text
 Sets the portions in stock of one dish in the Passion for Food back office. Use it when a user asks to restock a dish or to set, raise or lower its stock. Call it once per dish.
@@ -118,10 +118,10 @@ Expected: the preview shows the Catalog page, then the edit page at `/food/catal
 
 Phone orders go through the same shop front a customer uses: the dish cards, the cart and a checkout form. This tool types a customer's details into that form and reports the order number the shop returns.
 
-1. Add a third computer use tool with these instructions and select **Add and configure**:
+1. Add a third computer use tool with these instructions and select **Add and configure**. The text doesn't reach the tool page: paste it again into the **Instructions** card there.
 
 ```text
-1. Go to https://victorious-sky-029f1cb03.6.azurestaticapps.net/food.
+1. Go to https://white-grass-0564e2203.3.azurestaticapps.net/food.
 2. On the card of the dish that matches the DishName input, select the plus button (Add one <dish>) as many times as the Quantity input says.
 3. Check that the Actions panel shows the expected number of items in cart, then select Checkout.
 4. On the Checkout page, replace Name with the CustomerName input and E-Mail with the CustomerEmail input. Keep all other fields as they are.
@@ -188,10 +188,10 @@ Expected: the reply lists each dish it restocked with its new value. The run cal
 Computer use bills each step, so the same request costs more when it needs more screens. The map view of each session shows how many actions every run took.
 
 1. Go to the agent's **Activity** tab and open the session of Exercise 7.
-2. Switch **View** to **Map view** and select each **ExecuteCUA** node in turn.
+2. Open **View** and select **Map view** (the other choice is **Transcript + map view**). The details of each **ExecuteCUA** node show inline under it.
 3. For each node, note the tool, the **Number of actions** in its **Summary**, and multiply that number by 5.
 
-Expected: the map shows one ExecuteCUA node for the stock read and one per restocked dish, each with a **Session replay**, an **Activity** list of its steps and a **Summary** with **Model** Claude Sonnet 4.5, **Machine details** Hosted browser and its **Number of actions**. The sum of all actions times 5 is the Copilot Credits the restock request consumed, and the update runs together cost more than the single read.
+Expected: the map shows one ExecuteCUA node for the stock read and one per restocked dish, each with a **Session replay**, an **Activity** list of its steps and a **Summary** with **Model** gpt-6-sol, **Machine details** Hosted browser and its **Number of actions**. The sum of all actions times 5 is the Copilot Credits the restock request consumed, and the update runs together cost more than the single read.
 
 ## Troubleshooting
 

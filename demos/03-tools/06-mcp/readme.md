@@ -12,7 +12,7 @@ This topic starts with MCP in Copilot Studio's Standard agents (Learn: standard 
 | [MCP Apps: Views in Chat](02-mcp-apps/readme.md) | Tools that bring a table or a form into the chat, and the move from Adaptive Cards to MCP apps |
 | [Elicitation & MCP Tasks](03-elicitation-and-tasks/readme.md) | A server that asks in the middle of a call, and long calls that run in the background |
 | [Copilot Studio MCP: Runtime Discovery](04-mcp-in-copilot-studio/readme.md) | Connecting a server to an agent: three ways, transport and authentication, and controlling the tools |
-| [Work IQ & Microsoft IQ](05-microsoft-iq/readme.md) | Work IQ as a tool and the Microsoft IQ family: Foundry IQ, Fabric IQ and Web IQ |
+| [Microsoft IQ: Foundry IQ, Fabric IQ and Web IQ](05-microsoft-iq/readme.md) | The Microsoft IQ family: Foundry IQ, Fabric IQ and Web IQ |
 
 ## Which client supports what
 

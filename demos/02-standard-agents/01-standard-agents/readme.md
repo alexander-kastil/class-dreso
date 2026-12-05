@@ -87,8 +87,8 @@ Two habits save time from the first day. Test after every change, because the te
 
 ## Hands-On Demos
 
-- [Create the CS-Employee Onboarding Assistant](demo-create-the-onboarding-assistant.md): the presenter re-creates the Employee Onboarding Assistant as a Standard agent with structured instructions, GPT Chat Latest and the original answer settings, then asks the same off-topic question before and after the instructions to show that it stays inside its job.
-- [Create a Standard IT Help Desk Agent](demo-create-a-standard-agent.md) (optional): the presenter creates a Standard agent from a description, tightens its instructions, checks the model, and runs the same question under generative and classic orchestration to show the difference in the test panel.
+- [Create the CS-Employee Onboarding Assistant](01-demo-standard-agent-instructions.md): the presenter re-creates the Employee Onboarding Assistant as a Standard agent with structured instructions, GPT Chat Latest and the original answer settings, then asks the same off-topic question before and after the instructions to show that it stays inside its job.
+- [Create a Standard IT Help Desk Agent](02-demo-standard-agent-create.md) (optional): the presenter creates a Standard agent from a description, tightens its instructions, checks the model, and runs the same question under generative and classic orchestration to show the difference in the test panel.
 
 ## Hands-On Lab
 

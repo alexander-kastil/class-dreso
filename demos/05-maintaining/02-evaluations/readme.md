@@ -224,7 +224,7 @@ The **Agent status** on the **Overview** page carries a warning, opened with **R
 
 ## Hands-On Demo
 
-- [Find the Wrong Answer Behind a Passing Score](demo-evaluate-the-travel-planner.md): import a routing test set for CS-Business Travel Planner, grade it with Answer quality and Meaning match, read each case's route and activity, sort the two failures into an agent problem and a case problem, fix the agent with one change, and compare the runs.
+- [Find the Wrong Answer Behind a Passing Score](01-demo-evaluation-wrong-answer.md): import a routing test set for CS-Business Travel Planner, grade it with Answer quality and Meaning match, read each case's route and activity, sort the two failures into an agent problem and a case problem, fix the agent with one change, and compare the runs.
 
 ## Hands-On Lab
 

@@ -38,7 +38,7 @@ The source is in this repository under [`src/food-catalog-mcp`](../../../../src/
 
 ### Step 1: Create it
 
-Open [Copilot Studio](https://copilotstudio.microsoft.com) and switch to your own environment. On the home page, start a new agent from the cards above **Other ways to build**; this creates an agent powered by the Microsoft Copilot harness, which renders views in the Preview chat.
+Open [Copilot Studio](https://copilotstudio.microsoft.com) and switch to your own environment. On the home page, select **Agent**; this creates an agent powered by the Microsoft Copilot harness, which renders views in the Preview chat.
 
 Name the agent:
 
@@ -54,7 +54,7 @@ Add these instructions to the agent:
 You assist the canteen team with food orders.
 - When the user wants to submit demand, plan an order or buy food, call open_demand_form. Do not ask for the quantities in chat first and do not repeat the dishes of the form in your answer.
 - When the user wants to see the catalog or the stock, call show_food_catalog and answer in at most two sentences.
-- When the user submits the form, you receive a message such as "I submitted demand D-0001: 3 x Wiener Schnitzel". Confirm it in one sentence and offer to calculate the quantity to order.
+- When the user submits the form, you receive a message such as "Please submit this demand: 3 x Wiener Schnitzel (id 1)". Call submit_demand with those lines, confirm the demand number in one sentence and offer to calculate the quantity to order.
 - To calculate the quantity to order, call get_all_food_items and compute orderQuantity = demand + minStock - inStock per dish, at least 0.
 ```
 
@@ -70,8 +70,8 @@ On the **Build** tab, open **Tools** in the components panel and select **Add to
 
 | Field | Value |
 |-------|-------|
-| Name | `Food Catalog` |
-| Description | `The canteen's food catalog. Shows the catalog as a table, opens the demand form, records demand and manages dishes and stock.` |
+| Server name | `Food Catalog` followed by your initials, for example `Food Catalog AK` |
+| Server description | `The canteen's food catalog. Shows the catalog as a table, opens the demand form, records demand and manages dishes and stock.` |
 | Server URL | `https://food-catalog-mcp-apps.azurewebsites.net/api/mcp` |
 | Authentication | None |
 
@@ -79,7 +79,7 @@ Select **Add**.
 
 ### Step 2: Read the tool list
 
-Copilot Studio contacts the server and lists its tools. Review them and select **Save**.
+Under **Select a connection** the server shows **Not connected**. Select **Create new connection**, then **Create**, then **Add**. Open the tool in the **Tools** section to see the tools it lists.
 
 Expected: the list includes `show_food_catalog`, `open_demand_form`, `submit_demand` and the catalog tools such as `get_all_food_items`. Two of them, `show_food_catalog` and `open_demand_form`, declare a view; connecting the server does not create a view by itself.
 
@@ -121,7 +121,7 @@ Expected: the demand form lists every dish with its price and stock and a steppe
 
 Set 2 for Wiener Schnitzel and 1 for Kaiserschmarrn, check that each number is within the stock shown, and select **Submit Demand**.
 
-Expected: the form shows a demand number such as `D-0004` and the saved lines; the agent then answers in one sentence that confirms the demand, because the view sent it the message `I submitted demand D-0004: 2 x Wiener Schnitzel, 1 x Kaiserschmarrn` with your own number.
+Expected: the view sends the message `Please submit this demand: 2 x Wiener Schnitzel (id 1), 1 x Kaiserschmarrn` with the dish ids, the agent calls `submit_demand` and answers in one sentence such as `Demand D-0004 is recorded`, with your own number.
 
 ---
 

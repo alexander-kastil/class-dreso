@@ -100,7 +100,7 @@ Expected: the new site opens on its Home page, with **Documents** already listed
 The lab needs a document library, not a list and not a folder. A library stores files and is what the SharePoint **List folder** action and the Excel connector both read. A custom list stores rows of columns and holds no files at all, so it cannot serve this lab.
 
 1. On the site Home page, select **+ New** in the command bar at the top.
-2. Select **Document library**, then **Create blank document library**.
+2. Select **Document library**. In the **Create a new document library** dialog, scroll to **Start from scratch or reuse** and select **Blank library**.
 3. Set **Name** to exactly:
 
 ```text
@@ -108,7 +108,7 @@ Products
 ```
 
 4. Optionally set **Description** to `Product support material`.
-5. Leave **Show in site navigation** checked, then select **Create**.
+5. Leave **Show in site navigation** checked, then select **Create**. If the dialog stays open, select **Create** again.
 
 Expected: the empty `Products` library opens, and `Products` now appears in the left navigation next to **Documents**. The address bar reads something like `https://greylogistics.sharepoint.com/sites/ProductSupport/Products`.
 
@@ -160,13 +160,13 @@ Every connector input in the lab comes from this table. Fill in your own site ad
 A connector tool is a single action from a Power Platform connector, exposed to the orchestrator as something the agent may call. SharePoint ships as a standard connector, so it is included with every Copilot Studio plan. The **List folder** action returns the items in one folder of one document library, which is exactly the live view a knowledge source cannot give you.
 
 1. Open the HR agent, select the **Tools** tab, then select **+ Add a tool**.
-2. Select the **Connector** group, then the **SharePoint** tile, and select **List folder**.
+2. Select **SharePoint**, search for `folder`, and select **List folder**.
 3. If no connection of your own is selected, select **Connection** > **Create new connection**, then **Create**, and pick your Microsoft 365 account.
 4. Select **Add and configure**.
 
 Expected: the configuration page of the new **List folder** tool opens, with its name, description, inputs, and completion settings.
 
-> **Tip:** If the SharePoint entry shows dozens of actions, filter with the word `folder`. Do not pick **List root folder**; it returns the top level of the site, not the `Products` library, and produces confusing answers later.
+> **Tip:** Do not pick **List root folder**; it returns the top level of the site, not the `Products` library, and produces confusing answers later.
 
 ## Exercise 2: Configure the SharePoint tool so the orchestrator can find it
 
@@ -199,7 +199,7 @@ Please sign in to access the Product Support SharePoint site.
 Products
 ```
 
-6. Select **Save**.
+6. Select **Save**. If the dialog **Save tool with errors?** appears, close it, open the **Inputs** section once, and select **Save** again.
 
 Expected: the tool is listed on the **Tools** tab as **List product support files**, and both inputs show as custom values rather than values the agent must ask the user for.
 
@@ -215,14 +215,14 @@ product, call the "List product support files" tool and answer only from what it
 returns. Name the tool you used in your answer.
 ```
 
-2. Open the test pane and check that **...** > **Show activity map when testing** is on.
+2. Open the test pane. The activity map opens with each answer; if your test pane offers **...** > **Show activity map when testing**, check that it is on.
 3. Send:
 
 ```text
 What product support files are available?
 ```
 
-4. If the agent shows a card asking you to allow the connection, select **Allow**.
+4. If the agent shows a **Connect to continue** card, select **Allow**.
 
 Expected: the answer lists the real file names from your `Products` library and states that it used the SharePoint tool, and the activity map shows a **List product support files** node together with the values it returned.
 
@@ -254,9 +254,11 @@ user asks about availability, stock, quantities, warehouses, or warranty duratio
 | File | `ProductInventory.xlsx` |
 | Table | `Stock` |
 
-In the **Location** list the site appears as **Group - <site name>**. The **Document Library** and **Table** lists stay empty until you select **Refresh**, and **File** is picked with the file browser.
+In the **Location** list the site can appear twice, as **Group - <site name>** and **SharePoint Site - <site name>**; both point to the same site. The **Document Library** and **Table** lists stay empty until you select **Refresh**, and **File** is picked with the file browser.
 
 5. Select **Save**.
+
+> **Note:** If the first **Save** shows **An unexpected error occurred while saving the tool** and the spinner keeps turning, reload the page. The inputs are saved; enter the name and description again if they were lost and select **Save** once more.
 
 Expected: the tool is listed as **Get product stock levels**, and all four inputs show concrete values rather than `Dynamically fill with AI`.
 
@@ -330,7 +332,7 @@ By default a connector tool runs under the credentials of the person chatting wi
 
 1. Open the **List product support files** tool.
 2. Under **Details**, expand **Additional details** and find **Credentials to use**.
-3. Note the current setting of user credentials, and review the **Maker-provided credentials** option without applying it yet.
+3. Note the current setting, **End user credentials**, and review the **Maker-provided credentials** option without applying it yet.
 4. Decide for this scenario: the `Products` library is readable by all employees, so maker-provided credentials remove a needless sign-in step. Select **Maker-provided credentials**.
 5. Select **Save**, start a new test session, and ask the file listing question again.
 

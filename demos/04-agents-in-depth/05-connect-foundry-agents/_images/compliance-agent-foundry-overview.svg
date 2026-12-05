@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-labelledby="t d">
   <title id="t">CS-Compliance Agent collects, confirms, and only then calls CS-Social Profiler in Microsoft Foundry</title>
-  <desc id="d">CS-Compliance Agent runs on Claude Sonnet 4.6 and follows five instruction steps. 1, Initiate Interaction: it explains the purpose of the check and asks for the full name first. 2, Collect Data: one per turn, Jana Novak, jana.novak@example.com and Fabrikam Consulting, with the email format validated. 3, Confirm Details: it repeats all three in a table, and the user answers Yes, that's correct. 4, Prepare Data for Handoff: structured for the social research agent. 5, Run the Background Check: only after the user confirmed the details it calls CS-Social Profiler, the social-profiler agent in Microsoft Foundry on gpt-5.4-mini with Web search, which answers in five sections: Person, Company, Email domain check, Public sources, Notes for the compliance check. In a second run the email jana.novak(at)example fails at step 2: the agent says the format looks invalid, asks for a corrected address, and no CS-Social Profiler node appears. The animation steps through the confirmed run, then the run that stops.</desc>
+  <desc id="d">CS-Compliance Agent runs on Claude Sonnet 4.6 and follows five instruction steps. 1, Initiate Interaction: it explains the purpose of the check and asks for the full name first. 2, Collect Data: one per turn, Jana Novak, jana.novak@example.com and Fabrikam Consulting, with the email format validated. 3, Confirm Details: it repeats all three in a table, and the user answers Yes, that's correct. 4, Prepare Data for Handoff: structured for the social research agent. 5, Run the Background Check: only after the user confirmed the details it calls CS-Social Profiler, the social-profiler-class agent in Microsoft Foundry on gpt-5.4-mini with Web search, which answers in five sections: Person, Company, Email domain check, Public sources, Notes for the compliance check. In a second run the email jana.novak(at)example fails at step 2: the agent says the format looks invalid, asks for a corrected address, and no CS-Social Profiler node appears. The animation steps through the confirmed run, then the run that stops.</desc>
   <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
   <defs>
     <style>
@@ -80,7 +80,7 @@
   <text class="b" x="1250" y="756">Notes for the compliance check</text>
   <rect x="1220" y="848" width="640" height="150" rx="18" fill="#f3edff" stroke="#8c959f" stroke-width="2"/>
   <text class="t" x="1250" y="894">CS-Social Profiler</text>
-  <text class="s" x="1250" y="934">social-profiler in Microsoft Foundry</text>
+  <text class="s" x="1250" y="934">social-profiler-class in Microsoft Foundry</text>
   <text class="s" x="1250" y="970">gpt-5.4-mini, Web search</text>
   <line x1="1080" y1="923" x2="1220" y2="923" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#ah)"/>
   <line x1="1540" y1="848" x2="1540" y2="792" stroke="#57606a" stroke-width="3" fill="none" marker-end="url(#ah)"/>

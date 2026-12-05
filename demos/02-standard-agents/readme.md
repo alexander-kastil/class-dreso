@@ -21,12 +21,12 @@ Standard agents are the ones many clients run in production today: you pick **Ag
 
 | Topic | Description |
 |-------|-------------|
-| [Standard Agents: Create & Configure](01-standard-agents/demo-create-a-standard-agent.md) | Create a Standard IT Help Desk agent, set its identity, instructions, model and orchestration, and prove the scope in the test panel |
-| [Knowledge Sources & Suggested Prompts](02-knowledge/demo-ground-with-knowledge.md) | Ground the help desk agent in public support content and compare answers before and after |
-| [Topics, Entities & Variables](03-topics/demo-build-a-slot-filling-topic.md) | Build a device issue topic that fills slots with custom entities |
-| [Power Fx: Formulas in Topics](04-power-fx/demo-power-fx-in-a-topic.md) | Calculate a ticket due date from priority and weekday with four Power Fx formulas |
-| [Adaptive Cards: Collect Structured Input](05-adaptive-cards/demo-collect-input-with-a-card.md) | Collect a software request with one Adaptive Card that validates its fields |
-| [Publishing to Teams & Copilot](06-publishing/demo-publish-to-teams-and-copilot.md) | Publish the help desk agent to Teams and SharePoint and show one republish reaching every channel |
+| [Standard Agents: Create & Configure](01-standard-agents/02-demo-standard-agent-create.md) | Create a Standard IT Help Desk agent, set its identity, instructions, model and orchestration, and prove the scope in the test panel |
+| [Knowledge Sources & Suggested Prompts](02-knowledge/02-demo-knowledge-public-website.md) | Ground the help desk agent in public support content and compare answers before and after |
+| [Topics, Entities & Variables](03-topics/02-demo-topic-slot-filling.md) | Build a device issue topic that fills slots with custom entities |
+| [Power Fx: Formulas in Topics](04-power-fx/02-demo-power-fx-due-date.md) | Calculate a ticket due date from priority and weekday with four Power Fx formulas |
+| [Adaptive Cards: Collect Structured Input](05-adaptive-cards/02-demo-adaptive-card-form.md) | Collect a software request with one Adaptive Card that validates its fields |
+| [Publishing to Teams & Copilot](06-publishing/02-demo-publishing-teams-sharepoint.md) | Publish the help desk agent to Teams and SharePoint and show one republish reaching every channel |
 
 ## Labs
 
