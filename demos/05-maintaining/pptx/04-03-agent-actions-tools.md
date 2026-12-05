@@ -8,7 +8,7 @@ media-source: nano-banana
 media-file: demos/05-maintaining/pptx/images/04-03-agent-actions-tools.jpg
 subject: object
 visual-prompt: >
-  A still life on a white desk: a printed list of company agents with owner columns, one row marked with a mint highlighter, a pen across it, a closed laptop and a cup of coffee beside it, the printed text soft and unreadable, 2:3 portrait, subject centred.
+  A still life on a smooth matte white laminate surface with no wood grain, planks or wooden floor: a blank sheet with empty table rows, one row marked with a mint highlighter, a pen across it and a white cup of coffee beside it, no printed or handwritten words. A single continuous photograph with no film border, frame edge or any text, 2:3 portrait, subject centred.
 order: 18
 source: demos/05-maintaining/04-agent-365/readme.md
 ---

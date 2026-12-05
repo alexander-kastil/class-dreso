@@ -8,7 +8,7 @@ media-source: nano-banana
 media-file: demos/02-cs-basics/pptx/images/06-03-draft-and-final-copy.jpg
 subject: hands-artefact
 visual-prompt: >
-  Close view of the hands only: on a white desk two copies of the same printed document, the left one covered in pencil edits with a blank mint sticky note on top, the right one clean and clipped into a light blue folder that one hand slides forward to hand over, the printed text soft and unreadable, 2:3 portrait, subject centred.
+  Close view of the hands only, on a smooth matte white laminate surface with no wood grain, planks or wooden floor: two blank sheets of paper side by side, the left one covered in light pencil scribbles and loops with a blank mint sticky note on top, the right one clean and clipped into a light blue folder that one hand slides forward to hand over, no printed or handwritten words. A single continuous photograph with no film border, frame edge or any text, 2:3 portrait, subject centred.
 order: 20
 source: demos/02-cs-basics/06-publishing/readme.md
 ---
