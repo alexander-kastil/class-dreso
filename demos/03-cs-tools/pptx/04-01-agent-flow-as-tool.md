@@ -1,13 +1,13 @@
 ---
 slide: "04-01"
-topic: 04-agent-flows
+topic: 03-agent-flows
 title: "Agent Flows as Tools"
 subtitle: "Deterministic automation for an agent"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/04-01-agent-flow-as-tool.svg
 order: 10
-source: demos/03-cs-tools/04-agent-flows/readme.md
+source: demos/03-cs-tools/03-agent-flows/readme.md
 ---
 
 # Agent Flows as Tools

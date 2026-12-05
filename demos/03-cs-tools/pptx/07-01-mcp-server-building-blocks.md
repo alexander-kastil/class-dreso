@@ -1,13 +1,13 @@
 ---
 slide: "07-01"
-topic: 07-mcp
+topic: 06-mcp
 title: "Building an MCP Server with the C# SDK"
 subtitle: "Tools, resources, apps and tasks"
 layout: split-code
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-01-mcp-server-building-blocks.svg
 order: 18
-source: demos/03-cs-tools/07-mcp/01-own-mcp-server/readme.md
+source: demos/03-cs-tools/06-mcp/01-own-mcp-server/readme.md
 ---
 
 # Building an MCP Server with the C# SDK

@@ -1,13 +1,13 @@
 ---
 slide: "03-04"
-topic: 03-connectors
+topic: 02-connectors
 title: "Dataverse: Knowledge Source and Write Target"
 subtitle: "Reading and writing business records"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/03-04-dataverse-read-and-write.svg
 order: 9
-source: demos/03-cs-tools/03-connectors/readme.md
+source: demos/03-cs-tools/02-connectors/readme.md
 ---
 
 # Dataverse: Knowledge Source and Write Target

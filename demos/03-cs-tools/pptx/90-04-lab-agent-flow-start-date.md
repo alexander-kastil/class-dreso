@@ -1,13 +1,13 @@
 ---
 slide: "90-04"
-topic: 04-agent-flows
+topic: 03-agent-flows
 title: "Lab: Calculate a Start Date with an Agent Flow"
 subtitle: "15 minutes"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/90-04-lab-agent-flow-start-date.svg
 order: 34
-source: demos/03-cs-tools/04-agent-flows/readme.md
+source: demos/03-cs-tools/03-agent-flows/readme.md
 ---
 
 # Lab: Calculate a Start Date with an Agent Flow
@@ -16,7 +16,7 @@ source: demos/03-cs-tools/04-agent-flows/readme.md
 
 - An **agent flow** with a built-in **date action**
 - Called by the HR agent as a **tool**
-- Lab guide: **labs/03-cs-tools/04-agent-flows**
+- Lab guide: **labs/03-cs-tools/03-agent-flows**
 
 ## Speaker Notes
 

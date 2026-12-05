@@ -1,13 +1,13 @@
 ---
 slide: "06-01"
-topic: 06-computer-use
+topic: 05-computer-use
 title: "Computer Use: Screenshot Loop and Guardrails"
 subtitle: "Agents operating screens without an API"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/06-01-computer-use-loop.svg
 order: 16
-source: demos/03-cs-tools/06-computer-use/readme.md
+source: demos/03-cs-tools/05-computer-use/readme.md
 ---
 
 # Computer Use: Screenshot Loop and Guardrails

@@ -1,13 +1,13 @@
 ---
 slide: "03-02"
-topic: 03-connectors
+topic: 02-connectors
 title: "Tool Inputs: Dynamic Fill and Custom Value"
 subtitle: "Who supplies each input"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/03-02-tool-inputs-dynamic-or-custom.svg
 order: 7
-source: demos/03-cs-tools/03-connectors/readme.md
+source: demos/03-cs-tools/02-connectors/readme.md
 ---
 
 # Tool Inputs: Dynamic Fill and Custom Value

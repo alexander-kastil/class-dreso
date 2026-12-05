@@ -4,8 +4,11 @@ topic: 04-agents-in-depth
 title: "Takeaways"
 subtitle: "One habit per topic"
 layout: diagram
-media-source: existing
-media-file: demos/04-agents-in-depth/pptx/images/99-01-takeaways.jpg
+media-source: nano-banana
+media-file: demos/04-agents-in-depth/pptx/images/99-01-four-habits.jpg
+subject: object
+visual-prompt: >
+  A still life on a white table by a bright window: four blank cards in light blue, mint, lavender and pale yellow laid in one neat row, a pen beside them and a small green plant, nobody in frame, no writing on the cards, 2:3 portrait, subject centred.
 order: 29
 source: demos/04-agents-in-depth/readme.md
 ---

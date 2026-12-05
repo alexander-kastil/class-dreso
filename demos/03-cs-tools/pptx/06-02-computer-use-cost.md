@@ -1,13 +1,13 @@
 ---
 slide: "06-02"
-topic: 06-computer-use
+topic: 05-computer-use
 title: "Computer Use: Reasoning, Run History and Credit Cost"
 subtitle: "What each step costs"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/06-02-computer-use-cost.svg
 order: 17
-source: demos/03-cs-tools/06-computer-use/readme.md
+source: demos/03-cs-tools/05-computer-use/readme.md
 ---
 
 # Computer Use: Reasoning, Run History and Credit Cost

@@ -1,13 +1,13 @@
 ---
 slide: "05-02"
-topic: 05-rest-api
+topic: 04-rest-api
 title: "Custom Connector with Microsoft Entra ID"
 subtitle: "Two app registrations and OAuth 2.0"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/05-02-connector-entra-id-oauth.svg
 order: 14
-source: demos/03-cs-tools/05-rest-api/readme.md
+source: demos/03-cs-tools/04-rest-api/readme.md
 ---
 
 # Custom Connector with Microsoft Entra ID

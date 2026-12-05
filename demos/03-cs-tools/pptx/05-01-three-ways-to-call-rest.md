@@ -1,13 +1,13 @@
 ---
 slide: "05-01"
-topic: 05-rest-api
+topic: 04-rest-api
 title: "Three Ways to Call a REST API"
 subtitle: "Custom connector, REST API tool, HTTP request node"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/05-01-three-ways-to-call-rest.svg
 order: 13
-source: demos/03-cs-tools/05-rest-api/readme.md
+source: demos/03-cs-tools/04-rest-api/readme.md
 ---
 
 # Three Ways to Call a REST API

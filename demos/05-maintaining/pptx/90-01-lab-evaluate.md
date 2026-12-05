@@ -8,7 +8,7 @@ media-source: nano-banana
 media-file: demos/05-maintaining/pptx/images/90-01-lab-evaluate.jpg
 subject: hands-artefact
 visual-prompt: >
-  Close view of the hands only: a printed sheet of ten numbered questions on a white desk, half of the lines ticked with a green pen, a second sheet with a few circled lines beside it, the printed text soft and unreadable, 2:3 portrait, subject centred.
+  Close view of the hands only: a printed sheet of numbered questions on a white desk, half of the lines ticked with a green pen, a second sheet with a few circled lines beside it, the printed text soft and unreadable, 2:3 portrait, subject centred.
 order: 20
 source: labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md
 ---

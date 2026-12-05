@@ -4,8 +4,11 @@ topic: 04-foundry-agents
 title: "Foundry agents and Copilot Studio agents"
 subtitle: "Who builds, where it runs and how it reaches users"
 layout: diagram
-media-source: existing
-media-file: demos/04-agents-in-depth/pptx/images/04-04-foundry-agents-and-copilot-studio-agents.jpg
+media-source: nano-banana
+media-file: demos/04-agents-in-depth/pptx/images/04-04-maker-developer-split.jpg
+subject: people-talk
+visual-prompt: >
+  A Power Platform maker and two software developers stand at a white wall board in a bright modern office, the board split into two halves of blank pastel cards, the maker handing one blank card across the middle line to a developer, laptops closed on a white side table, no writing on the cards, 2:3 portrait, subject centred.
 order: 16
 source: demos/04-agents-in-depth/04-foundry-agents/readme.md
 ---

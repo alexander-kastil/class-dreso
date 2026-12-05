@@ -1,13 +1,13 @@
 ---
 slide: "07-08"
-topic: 07-mcp
+topic: 06-mcp
 title: "Connecting an MCP Server to an Agent"
 subtitle: "Selection by description"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-08-connect-an-mcp-server.svg
 order: 25
-source: demos/03-cs-tools/07-mcp/04-mcp-in-copilot-studio/readme.md
+source: demos/03-cs-tools/06-mcp/04-mcp-in-copilot-studio/readme.md
 ---
 
 # Connecting an MCP Server to an Agent

@@ -1,13 +1,13 @@
 ---
 slide: "07-10"
-topic: 07-mcp
+topic: 06-mcp
 title: "Work IQ as a Tool"
 subtitle: "Work context scoped by workload"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-10-work-iq-tool-workloads.svg
 order: 27
-source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
+source: demos/03-cs-tools/06-mcp/05-microsoft-iq/readme.md
 ---
 
 # Work IQ as a Tool

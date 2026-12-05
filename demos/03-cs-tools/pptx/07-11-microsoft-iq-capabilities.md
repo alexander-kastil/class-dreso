@@ -1,13 +1,13 @@
 ---
 slide: "07-11"
-topic: 07-mcp
+topic: 06-mcp
 title: "Microsoft IQ: Work, Foundry, Fabric and Web"
 subtitle: "Pick the IQ by the question"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-11-microsoft-iq-capabilities.svg
 order: 28
-source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
+source: demos/03-cs-tools/06-mcp/05-microsoft-iq/readme.md
 ---
 
 # Microsoft IQ: Work, Foundry, Fabric and Web

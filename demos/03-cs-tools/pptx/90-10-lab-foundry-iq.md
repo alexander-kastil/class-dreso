@@ -1,13 +1,13 @@
 ---
 slide: "90-10"
-topic: 07-mcp
+topic: 06-mcp
 title: "Lab: Ground an Agent in the Hosted Foundry IQ Knowledge Base"
 subtitle: "25 minutes"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/90-10-lab-foundry-iq.svg
 order: 40
-source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
+source: demos/03-cs-tools/06-mcp/05-microsoft-iq/readme.md
 ---
 
 # Lab: Ground an Agent in the Hosted Foundry IQ Knowledge Base
@@ -16,7 +16,7 @@ source: demos/03-cs-tools/07-mcp/05-microsoft-iq/readme.md
 
 - The class **Foundry IQ knowledge base** connected with your own identity
 - The trace shows whether **Foundry IQ or Work IQ** answered
-- Lab guide: **labs/03-cs-tools/07-mcp/05-microsoft-iq**
+- Lab guide: **labs/03-cs-tools/06-mcp/05-microsoft-iq**
 
 ## Speaker Notes
 

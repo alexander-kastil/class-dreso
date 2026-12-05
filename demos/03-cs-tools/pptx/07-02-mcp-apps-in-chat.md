@@ -1,13 +1,13 @@
 ---
 slide: "07-02"
-topic: 07-mcp
+topic: 06-mcp
 title: "MCP Apps: Interfaces in the Chat"
 subtitle: "A tool result the user acts on"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-02-mcp-apps-in-chat.svg
 order: 19
-source: demos/03-cs-tools/07-mcp/02-mcp-apps/readme.md
+source: demos/03-cs-tools/06-mcp/02-mcp-apps/readme.md
 ---
 
 # MCP Apps: Interfaces in the Chat

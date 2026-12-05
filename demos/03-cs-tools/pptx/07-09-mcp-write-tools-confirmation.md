@@ -1,13 +1,13 @@
 ---
 slide: "07-09"
-topic: 07-mcp
+topic: 06-mcp
 title: "Write Tools: Confirmation and Per-Tool Enablement"
 subtitle: "Limiting what an agent may call"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-09-mcp-write-tools-confirmation.svg
 order: 26
-source: demos/03-cs-tools/07-mcp/04-mcp-in-copilot-studio/readme.md
+source: demos/03-cs-tools/06-mcp/04-mcp-in-copilot-studio/readme.md
 ---
 
 # Write Tools: Confirmation and Per-Tool Enablement

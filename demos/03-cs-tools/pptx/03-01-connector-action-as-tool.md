@@ -1,13 +1,13 @@
 ---
 slide: "03-01"
-topic: 03-connectors
+topic: 02-connectors
 title: "Connector Tools: One Action, One Tool"
 subtitle: "Prebuilt Power Platform connectors"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/03-01-connector-action-as-tool.svg
 order: 6
-source: demos/03-cs-tools/03-connectors/readme.md
+source: demos/03-cs-tools/02-connectors/readme.md
 ---
 
 # Connector Tools: One Action, One Tool

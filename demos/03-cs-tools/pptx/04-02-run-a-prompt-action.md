@@ -1,13 +1,13 @@
 ---
 slide: "04-02"
-topic: 04-agent-flows
+topic: 03-agent-flows
 title: "Run a Prompt Action in an Agent Flow"
 subtitle: "One bounded model call at a fixed point"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/04-02-run-a-prompt-action.svg
 order: 11
-source: demos/03-cs-tools/04-agent-flows/readme.md
+source: demos/03-cs-tools/03-agent-flows/readme.md
 ---
 
 # Run a Prompt Action in an Agent Flow

@@ -1,13 +1,13 @@
 ---
 slide: "04-03"
-topic: 04-agent-flows
+topic: 03-agent-flows
 title: "Human Review and Respond to the Agent"
 subtitle: "Answering first, waiting for a person"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/04-03-flow-human-review.svg
 order: 12
-source: demos/03-cs-tools/04-agent-flows/readme.md
+source: demos/03-cs-tools/03-agent-flows/readme.md
 ---
 
 # Human Review and Respond to the Agent

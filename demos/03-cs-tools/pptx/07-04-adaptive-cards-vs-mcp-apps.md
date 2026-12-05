@@ -1,13 +1,13 @@
 ---
 slide: "07-04"
-topic: 07-mcp
+topic: 06-mcp
 title: "From Adaptive Cards to MCP Apps"
 subtitle: "Forms move from topics into the server"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-04-adaptive-cards-vs-mcp-apps.svg
 order: 21
-source: demos/03-cs-tools/07-mcp/02-mcp-apps/readme.md
+source: demos/03-cs-tools/06-mcp/02-mcp-apps/readme.md
 ---
 
 # From Adaptive Cards to MCP Apps

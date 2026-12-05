@@ -1,13 +1,13 @@
 ---
 slide: "07-03"
-topic: 07-mcp
+topic: 06-mcp
 title: "How an MCP App Reaches the Chat"
 subtitle: "ui:// views in a sandboxed iframe"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-03-mcp-app-ui-view.svg
 order: 20
-source: demos/03-cs-tools/07-mcp/02-mcp-apps/readme.md
+source: demos/03-cs-tools/06-mcp/02-mcp-apps/readme.md
 ---
 
 # How an MCP App Reaches the Chat

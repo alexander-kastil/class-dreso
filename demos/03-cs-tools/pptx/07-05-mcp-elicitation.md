@@ -1,13 +1,13 @@
 ---
 slide: "07-05"
-topic: 07-mcp
+topic: 06-mcp
 title: "Elicitation: Asking in the Middle of a Task"
 subtitle: "Form mode and URL mode"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-05-mcp-elicitation.svg
 order: 22
-source: demos/03-cs-tools/07-mcp/03-elicitation-and-tasks/readme.md
+source: demos/03-cs-tools/06-mcp/03-elicitation-and-tasks/readme.md
 ---
 
 # Elicitation: Asking in the Middle of a Task

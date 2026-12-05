@@ -1,13 +1,13 @@
 ---
 slide: "90-08"
-topic: 07-mcp
+topic: 06-mcp
 title: "Lab: Show MCP App Views from the Hosted Food Catalog"
 subtitle: "30 minutes"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/90-08-lab-mcp-app-views.svg
 order: 38
-source: demos/03-cs-tools/07-mcp/02-mcp-apps/readme.md
+source: demos/03-cs-tools/06-mcp/02-mcp-apps/readme.md
 ---
 
 # Lab: Show MCP App Views from the Hosted Food Catalog
@@ -16,7 +16,7 @@ source: demos/03-cs-tools/07-mcp/02-mcp-apps/readme.md
 
 - A Copilot harness agent opens the **catalog table** and the **demand form**
 - The agent calculates an order from a booked demand
-- Lab guide: **labs/03-cs-tools/07-mcp/02-mcp-apps**
+- Lab guide: **labs/03-cs-tools/06-mcp/02-mcp-apps**
 
 ## Speaker Notes
 

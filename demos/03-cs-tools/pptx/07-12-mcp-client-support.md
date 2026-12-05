@@ -1,13 +1,13 @@
 ---
 slide: "07-12"
-topic: 07-mcp
+topic: 06-mcp
 title: "MCP Feature Support by Client"
 subtitle: "Plan a feature from the client in use"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-12-mcp-client-support.svg
 order: 29
-source: demos/03-cs-tools/07-mcp/readme.md
+source: demos/03-cs-tools/06-mcp/readme.md
 ---
 
 # MCP Feature Support by Client

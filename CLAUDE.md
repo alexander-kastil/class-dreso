@@ -8,11 +8,11 @@ Knowledge base for Microsoft at work in low code: Copilot Studio, Copilot Cowork
 demos/readme.md                      outline of the class: Duration, Audience, Prerequisites & Requirements, Modules, one section per module, Schedule
 demos/NN-<module>/readme.md          module readme, 6 modules from 01-intro to 06-cowork
 demos/NN-<module>/NN-<topic>/        readme.md (teaching), demo-<slug>.md and presenter-<slug>.md where the topic has demos (none in 01-intro and 01, 03 and 04 of 05-maintaining), companion folders, _images/
-demos/03-cs-tools/07-mcp/NN-<subtopic>/  the one topic with subtopics (01-own-mcp-server to 05-microsoft-iq): readme.md, demo trio, _images/; 07-mcp/readme.md links them
+demos/03-cs-tools/06-mcp/NN-<subtopic>/  the one topic with subtopics (01-own-mcp-server to 05-microsoft-iq): readme.md, demo trio, _images/; 06-mcp/readme.md links them
 demos/NN-<module>/pptx/images/       slide diagrams NN-MM-<slug>.svg, in every module
 demos/03-cs-tools/pptx/              also the module deck 03-cs-tools.pptx and .pdf with NN-MM-*.md specs and topics.json, recovered from the OneDrive class folder Classes\dreso
 labs/NN-<module>/                    readme.md (one lab table, Deutsch column, none in 01-intro), NN-<topic>/lab-NN-<slug>.md and -de.md where German was asked for, _images/; 01-intro and 06-cowork keep their labs at the module root; every lab opens with a `**Requirements & Setup:**` line under its H1 that links its setup docs
-labs/03-cs-tools/07-mcp/NN-<subtopic>/  mirrors the demo subtopics that have a lab (01, 02, 04, 05), lab-01 per subtopic; 07-mcp/readme.md links them
+labs/03-cs-tools/06-mcp/NN-<subtopic>/  mirrors the demo subtopics that have a lab (01, 02, 04, 05), lab-01 per subtopic; 06-mcp/readme.md links them
 src/cs-schema/                       agents/ (.mcs.yml), cs-agents/ (CS- rebuilds as .mcs.yml), workflows/ (.sync.yaml and .mcs/ json), schema.json, schema-notes.json
 src/food-catalog-mcp/                food catalog MCP server (.NET)
 src/hr-mcp-server/                   HR MCP server (.NET)

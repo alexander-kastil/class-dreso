@@ -4,8 +4,11 @@ topic: 02-cs-basics
 title: "Copilot Studio Basics"
 subtitle: "Standard Agents, Knowledge, Topics and Publishing"
 layout: content
-media-source: existing
-media-file: demos/02-cs-basics/pptx/images/00-01-copilot-studio-basics.jpg
+media-source: nano-banana
+media-file: demos/02-cs-basics/pptx/images/00-01-makers-whiteboard.jpg
+subject: people-talk
+visual-prompt: >
+  Two makers and a business colleague sketch a conversation flow with blank shapes and arrows on a white whiteboard in a bright modern office, one drawing an arrow, the others pointing and smiling, laptops closed on a white table, no readable writing, 2:3 portrait, subject centred.
 order: 1
 source: demos/02-cs-basics/readme.md
 ---

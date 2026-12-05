@@ -1,13 +1,13 @@
 ---
 slide: "03-03"
-topic: 03-connectors
+topic: 02-connectors
 title: "End User and Maker-Provided Credentials"
 subtitle: "Whose access a tool call uses"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/03-03-credentials-end-user-maker.svg
 order: 8
-source: demos/03-cs-tools/03-connectors/readme.md
+source: demos/03-cs-tools/02-connectors/readme.md
 ---
 
 # End User and Maker-Provided Credentials

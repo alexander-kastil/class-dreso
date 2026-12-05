@@ -1,13 +1,13 @@
 ---
 slide: "07-07"
-topic: 07-mcp
+topic: 06-mcp
 title: "Tool Discovery: Connector Contract or MCP Runtime"
 subtitle: "Design time against runtime"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-07-tool-discovery-runtime.svg
 order: 24
-source: demos/03-cs-tools/07-mcp/04-mcp-in-copilot-studio/readme.md
+source: demos/03-cs-tools/06-mcp/04-mcp-in-copilot-studio/readme.md
 ---
 
 # Tool Discovery: Connector Contract or MCP Runtime

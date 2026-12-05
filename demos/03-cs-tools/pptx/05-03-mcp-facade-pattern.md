@@ -1,13 +1,13 @@
 ---
 slide: "05-03"
-topic: 05-rest-api
+topic: 04-rest-api
 title: "MCP Facade in Front of a Legacy API"
 subtitle: "The agent talks MCP, the facade talks REST"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/05-03-mcp-facade-pattern.svg
 order: 15
-source: demos/03-cs-tools/05-rest-api/readme.md
+source: demos/03-cs-tools/04-rest-api/readme.md
 ---
 
 # MCP Facade in Front of a Legacy API

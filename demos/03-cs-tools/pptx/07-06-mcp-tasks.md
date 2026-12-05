@@ -1,13 +1,13 @@
 ---
 slide: "07-06"
-topic: 07-mcp
+topic: 06-mcp
 title: "MCP Tasks: Long-Running Calls"
 subtitle: "A task ID at once, the result when completed"
 layout: diagram
 media-source: opus-svg
 media-file: demos/03-cs-tools/pptx/images/07-06-mcp-tasks.svg
 order: 23
-source: demos/03-cs-tools/07-mcp/03-elicitation-and-tasks/readme.md
+source: demos/03-cs-tools/06-mcp/03-elicitation-and-tasks/readme.md
 ---
 
 # MCP Tasks: Long-Running Calls
