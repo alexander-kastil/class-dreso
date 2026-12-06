@@ -130,35 +130,14 @@ You then publish and maintain what you build: environments and solutions, Micros
   <a href="https://integrations.at/de/#ki-schulung">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="_images/footer-class-builder-dark.webp">
-      <img src="_images/footer-class-builder-light.webp" width="1012" alt="Class Builder by integrations.at, part of the automated learning creation systems">
+      <img src="_images/footer-class-builder-light.webp" width="100%" alt="Class Builder by integrations.at, part of the automated learning creation systems">
     </picture>
   </a>
 </p>
 
-<p align="center">
-  This class was produced with <a href="https://integrations.at/de/#ki-schulung"><b>Class Builder</b></a>, part of the integrations.at automated learning creation systems.<br>
-  The same systems produce learning content on any subject and at any level, from a written guide or narrated slides to an on-demand course with quizzes and a final exam.<br>
-  When the process behind a course changes, the systems regenerate its material.
-</p>
+<p align="center"><a href="https://integrations.at/de/#ki-schulung"><img src="_images/footer-fact-1.webp" width="100%" alt="This class was produced with Class Builder, part of the integrations.at automated learning creation systems."></a><img src="_images/footer-fact-2.webp" width="100%" alt="Any subject, any level: the same systems produce learning content on any subject and at any level."><img src="_images/footer-fact-3.webp" width="100%" alt="From guide to full course: a written guide or narrated slides, up to an on-demand course with quizzes and a final exam."><img src="_images/footer-fact-4.webp" width="100%" alt="Regenerated, not outdated: when the process behind a course changes, the systems regenerate its material."></p>
 
-<table align="center">
-  <tr>
-    <td valign="top" width="50%">
-      <sub><b>LEARNING</b></sub><br><br>
-      <a href="https://integrations.at/team-enablement/">Training &amp; Team Enablement</a><br>
-      <a href="https://integrations.at/team-enablement/in-depth-classes/">Instructor-Led In-Depth Classes</a><br>
-      <a href="https://integrations.at/team-enablement/course-production/">E-Learning for Any Subject</a><br>
-      <a href="https://integrations.at/team-enablement/agentic-educational-solutions/">AI Tutors for Courses and Labs</a>
-    </td>
-    <td valign="top" width="50%">
-      <sub><b>SOLUTIONS</b></sub><br><br>
-      <a href="https://integrations.at/knowledge-catalogue/">What We Build</a><br>
-      <a href="https://integrations.at/ai-at-work/">AI at Work</a><br>
-      <a href="https://integrations.at/agentic-engineering/">Agentic Engineering</a><br>
-      <a href="https://integrations.at/enterprise-ai/">Enterprise AI</a>
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://integrations.at/team-enablement/"><img src="_images/footer-offer-1.webp" width="50%" alt="Learning: Training &amp; Team Enablement"></a><a href="https://integrations.at/team-enablement/in-depth-classes/"><img src="_images/footer-offer-2.webp" width="50%" alt="Learning: Instructor-Led In-Depth Classes"></a><a href="https://integrations.at/team-enablement/course-production/"><img src="_images/footer-offer-3.webp" width="50%" alt="Learning: E-Learning for Any Subject"></a><a href="https://integrations.at/team-enablement/agentic-educational-solutions/"><img src="_images/footer-offer-4.webp" width="50%" alt="Learning: AI Tutors for Courses and Labs"></a><a href="https://integrations.at/knowledge-catalogue/"><img src="_images/footer-offer-5.webp" width="50%" alt="Solutions: What We Build"></a><a href="https://integrations.at/ai-at-work/"><img src="_images/footer-offer-6.webp" width="50%" alt="Solutions: AI at Work"></a><a href="https://integrations.at/agentic-engineering/"><img src="_images/footer-offer-7.webp" width="50%" alt="Solutions: Agentic Engineering"></a><a href="https://integrations.at/enterprise-ai/"><img src="_images/footer-offer-8.webp" width="50%" alt="Solutions: Enterprise AI"></a></p>
 
 <p align="center">
   <br>
