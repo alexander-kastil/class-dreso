@@ -10,8 +10,8 @@
   Source: "who the fuck toled you to move the pager??? Fucking asshole!!!"
 - Written-down rules teach the test for a new case instead of hard-coding examples.
   Source: "you think hard coding 5 examples leads to better quality on future new topics? really?"
-- A question from the owner about a blocker means go on: the work continues instead of waiting on the owner again.
-  Source: "wtf ... go on"
+- An obstacle inside the order is cleared and the work goes on; it neither waits on the owner nor comes back in the reply as still open.
+  Source: "Why was this not done? The A2A result still needs to reach the "Work IQ A2A client review" session, which was inactive"
 - An open item closes as soon as the work it names works; no leftover TODO stays behind.
   Source: "what todo? is the lab working and adjusted then close the todo"
 - A reply does not mention what was already removed from the work.

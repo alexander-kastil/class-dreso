@@ -132,3 +132,4 @@
 {"at":"2026-12-05T22:07:35.869Z","session":"94250656-7137-4f04-ab68-3e153cb53b48","text":"Sync all changes to source?"}
 {"at":"2026-12-05T22:13:37.920Z","session":"94250656-7137-4f04-ab68-3e153cb53b48","text":"When done commit push and pr"}
 {"at":"2026-12-05T22:13:38.347Z","session":"94250656-7137-4f04-ab68-3e153cb53b48","text":"And merge"}
+{"at":"2026-12-05T22:23:54.368Z","session":"94250656-7137-4f04-ab68-3e153cb53b48","text":"Create an issue These are the three things to know about:\n\n• Connector lab: at the next publish, class-dreso gets the dreso version of the connector lab back, with the DresoCopilotTraining site and first-name prefixes. Today's repo has the generic version.\n• Two lab readmes: their link text names source folders such as \"demos/04-tools\" instead of the dreso names.\n• Your decision: the topic-id fix is still waiting on you, so the next publish would rename module 5's 03-environments-alm to 03-publishing-environments-alm."}
