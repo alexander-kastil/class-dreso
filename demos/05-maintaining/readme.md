@@ -1,4 +1,4 @@
-# Modules 6 to 8: Monitor, Publish & Evaluate Copilot Studio Agents
+# Publishing & Maintaining Copilot Studio Agents
 
 Building an agent is only half the job; this module covers everything that happens after it works on your screen. You watch a published agent in production and trace a bad session to its cause, prove each fix with an evaluation, publish to the channels where people already work, give every stage its own environment, and move the agent between them with solutions, pipelines and Git. All five topics cover Standard agents and Microsoft Copilot harness agents side by side.
 

@@ -1,6 +1,6 @@
-# Modules 6 to 8: Monitor, Publish & Evaluate Copilot Studio Agents
+# Publishing & Maintaining Copilot Studio Agents
 
-The theory and demos for each topic are in [Modules 6 to 8: Monitor, Publish & Evaluate Copilot Studio Agents](../../demos/05-maintaining/readme.md).
+The theory and demos for each topic are in [Publishing & Maintaining Copilot Studio Agents](../../demos/05-maintaining/readme.md).
 
 | Lab | Deutsch | Focus | Minutes |
 |-----|---------|-------|---------|
