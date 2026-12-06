@@ -12,6 +12,7 @@
 
 ### Changed
 
+- The readme footer below the Class Builder banner is about half as tall: the four facts sit in one 2x2 panel, and the eight links are slim rows under Learning and Solutions headings.
 - The presenter files of the demos link the Copilot Studio agent they use at the top of the file.
 - The demo file names carry a number prefix per feature.
 - Demo guides are `NN-demo-<feature>.md` and their presenter notes `NN-presenter-<feature>.md`, sharing the feature slug, because the owner said "demos should be demo-<slug>, presenters presenter-<slug>"; the `demo-presenter-` names are gone.
