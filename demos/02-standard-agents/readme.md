@@ -2,7 +2,7 @@
 
 Copilot Studio is Microsoft's low-code platform for building agents, and this module is where makers get their footing with Standard agents (Learn: standard harness). You create and configure an agent, ground it with knowledge, shape its conversations with topics, entities, variables, Adaptive Cards and Power Fx, and publish it to the channels your colleagues already use. The goal is a working, grounded agent in Teams by the end, built without writing code.
 
-![The HR Agent built in the labs: instructions, knowledge, topics and orchestration settings in a Power Platform environment, grounded in the Microsoft Careers site and SharePoint HR Documents, and published to Microsoft Teams.](pptx/images/01-01-agent-parts.svg)
+![The HR Agent built in the labs: instructions, knowledge, topics and orchestration settings in a Power Platform environment, grounded in the Microsoft Careers site and SharePoint HR Documents, and published to Microsoft Teams.](_images/01-01-agent-parts.svg)
 
 Standard agents are the ones many clients run in production today: you pick **Agent** with the **Standard** badge under **Other ways to build** in the **New agent** menu. Everything here transfers to Microsoft Copilot Harness Agents in Copilot Studio, which reuses the same concepts under a consolidated Build surface.
 
@@ -37,8 +37,6 @@ Standard agents are the ones many clients run in production today: you pick **Ag
 | [Define Topics, Entities, and Variables](../../labs/02-standard-agents/03-topics/lab-01-build-topics.md) | Generative orchestration turned on, then single-turn and multi-turn topics |
 | [Collect Input with Adaptive Cards](../../labs/02-standard-agents/05-adaptive-cards/lab-01-collect-input-with-adaptive-cards.md) | A candidate's data collected in an Adaptive Card and confirmed with a formula card |
 | [Publish the HR Agent to Teams and Microsoft 365 Copilot](../../labs/02-standard-agents/06-publishing/lab-01-publish-to-teams-and-copilot.md) | The HR agent in Teams, plus a declarative agent with knowledge and a tool in Microsoft 365 Copilot Chat |
-
-Environments, solutions and advanced channels are taught in [Publishing, Maintaining & Governing Copilot Studio Agents](../05-maintaining/readme.md).
 
 ## Links & Resources
 
