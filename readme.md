@@ -29,7 +29,7 @@ You then publish and maintain what you build: environments and solutions, Micros
 ## Modules and Schedule
 
 <table>
-<thead><tr><th align="left">Time</th><th align="left">Session</th></tr></thead>
+<thead><tr><th align="left">Time</th><th align="left" width="100%">Session</th></tr></thead>
 <tbody>
 <tr><th colspan="2" align="left">Day 1: Foundations &amp; Copilot Studio Basics</th></tr>
 <tr><td valign="top">09:00&nbsp;to&nbsp;09:25</td><td valign="top"><b><a href="demos/01-intro/readme.md">Module 1: Introduction to Copilot Cowork &amp; Copilot Studio</a></b><br><a href="demos/01-intro/01-agents-copilots/readme.md">Agents &amp; Copilots for Microsoft 365</a><br><a href="demos/01-intro/02-how-agents-work/readme.md">How Agents Work</a><br><a href="demos/01-intro/03-where-to-build/readme.md">Where to Build and What It Costs</a></td></tr>
