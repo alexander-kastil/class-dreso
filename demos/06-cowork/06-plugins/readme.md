@@ -36,7 +36,7 @@ A plugin bundles skills (reusable instructions for specialized work), connectors
 
 | Surface | Registry status |
 | --- | --- |
-| Home (Chat and Cowork), Code, Autopilot, Word, Excel, PowerPoint, SharePoint | Covered |
+| Home (Chat and Cowork), Code, Word, Excel, PowerPoint, SharePoint | Covered |
 | Copilot Studio, GitHub Copilot, Microsoft Foundry | Announced for later |
 
 The Plugins page replaces and expands the Agents page. Message center item MC1484008 (2026-09-30) replaces the **Agents**, **Agents & Skills** and **Customize** buttons with one **Plugins** button as the rollout reaches your tenant. The registry rolls out from late September to late October 2026, and its UI changes follow from late October to late November 2026. Until the change arrives in your tenant, Cowork still shows **Customize**, and the Customize steps in this topic match your screen.
@@ -145,7 +145,6 @@ Beyond the official Microsoft 365 plugins, the community publishes ready-to-inst
 - [Build Plugins for Cowork](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-plugin-development)
 - [Available Plugins](https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins)
 - [Introducing the plugin registry (Tech Community, 2026-09-30)](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-the-plugin-registry---one-place-to-discover-and-govern-plugins-for-m/4559682)
-- [The new Microsoft Copilot: Home, Code and Autopilot (Microsoft Blog, 2026-09-25)](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)
 - [What is a Microsoft 365 Copilot plugin?](https://learn.microsoft.com/microsoft-365/copilot/extensibility/plugins-overview)
 - [Quickstart: build a plugin](https://learn.microsoft.com/microsoft-365/copilot/extensibility/quickstart-plugin)
 - [WIQD: build a plugin](https://microsoft.github.io/wiqd/getting-started/build-a-plugin/)

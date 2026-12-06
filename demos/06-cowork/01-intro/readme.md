@@ -20,7 +20,7 @@ Think of Copilot Chat as your AI thought partner. Think of Cowork as your AI col
 
 ![Two lanes: in Copilot Chat you ask one question at a time and merge the text yourself; in Cowork you describe the outcome, Cowork plans and acts across Outlook, Teams, Word, Excel and PowerPoint, and you review the documents and sent messages.](../pptx/images/01-01-cowork-and-chat.svg)
 
-Microsoft announced a new Copilot Home on September 25, 2026, where Chat and Cowork come together in one starting point. You pick the mode with the **Chat** | **Cowork** | **Code** toggle; Copilot's router chooses the model for a request, and the mode stays your choice. Home and Code roll out through the Frontier program first. Autopilot (previously Scout) is a separate cloud-hosted digital teammate with its own identity, in private preview, and it is not part of Cowork.
+Microsoft announced a new Copilot Home on September 25, 2026, where Chat and Cowork come together in one starting point. You pick the mode with the **Chat** | **Cowork** | **Code** toggle; Copilot's router chooses the model for a request, and the mode stays your choice. Home and Code roll out through the Frontier program first.
 
 ---
 

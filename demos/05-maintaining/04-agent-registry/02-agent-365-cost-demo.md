@@ -66,7 +66,7 @@ Two admin centers hold credit figures, and they answer different questions.
 2. Open the Power Platform admin center [Copilot Studio credits overview](https://admin.powerplatform.microsoft.com/billing/licenses/copilotStudio/overview), then the [per-agent list](https://admin.powerplatform.microsoft.com/billing/licenses/agents/CopilotStudio/details).
 3. Open the help desk's [Monitor summary](https://copilotstudio.microsoft.com/environments/Default-d92b247e-90e0-4469-a129-6a32866c0d0a/bots/481983ea-f2cd-f111-a05a-7c1e528616d5/analytics/summary) and select **See billing**.
 
-Expected: Cost management shows 0 credits and $0.00 this month, with the spending policies All Users Policy (5,000 credits) and Autopilot spending policy (2,500 credits). The Power Platform report shows 29.02 pay-as-you-go credits month to date and the agents that used them, refreshed a day behind. The help desk's billing view shows the credits of its published runs only.
+Expected: Cost management shows 0 credits and $0.00 this month, with the All Users Policy spending policy (5,000 credits). The Power Platform report shows 29.02 pay-as-you-go credits month to date and the agents that used them, refreshed a day behind. The help desk's billing view shows the credits of its published runs only.
 
 ## Exercise 5: Find the Azure side
 
