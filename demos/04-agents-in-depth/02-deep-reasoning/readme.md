@@ -65,11 +65,13 @@ Deep reasoning helps when a step has to weigh evidence. It doesn't help a step t
 
 ## Hands-On Demo
 
-- [Prioritize a Ticket Backlog with Deep Reasoning](01-demo-deep-reasoning-prioritize.md) (optional): the presenter asks the Grey Logistics IT Help Desk to order a ticket backlog against SLA rules, first on the default model, then with `reason` on the ranking step, and compares the plans in the activity map.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Prioritize a Ticket Backlog with Deep Reasoning](01-deep-reasoning-prioritize-standard-demo.md) (optional) | The presenter asks the Grey Logistics IT Help Desk to order a ticket backlog against SLA rules, first on the default model, then with `reason` on the ranking step, and compares the plans in the activity map. | Standard |
 
 ## Hands-On Lab
 
-- [Recommend a Supplier with a Deep Reasoning Agent](../../../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation.md) (optional): learners screen ten suppliers against a sourcing policy and an incident log, place `reason` on the award step, and trace the deep reasoning node in the activity map.
+- [Recommend a Supplier with a Deep Reasoning Agent](../../../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation-standard.md) (optional): learners screen ten suppliers against a sourcing policy and an incident log, place `reason` on the award step, and trace the deep reasoning node in the activity map.
 
 ## Key Topics covered in this module
 

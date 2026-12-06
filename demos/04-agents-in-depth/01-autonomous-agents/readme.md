@@ -76,12 +76,14 @@ Frequent triggers also count against service quotas, and an agent that exceeds t
 
 ## Hands-On Demos
 
-- [Answer Return Requests from a Shared Mailbox with an Autonomous Agent](01-demo-autonomous-agent-mail.md): the presenter rebuilds CS-Returns Agent on the returns policy, adds a mail tool on maker credentials and a shared-mailbox trigger, and follows a replayed and a published run on the **Activity** page.
-- [Trigger an Autonomous Agent from a SharePoint List](02-demo-autonomous-agent-sharepoint.md) (optional): the presenter adds a SharePoint item-created trigger to the Grey Logistics IT Help Desk agent, tests it with a recorded event, reads the payload and the plan in the activity map, and opens the flow behind the trigger.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Answer Return Requests from a Shared Mailbox with an Autonomous Agent](01-autonomous-agent-mail-standard-demo.md) | The presenter rebuilds CS-Returns Agent on the returns policy, adds a mail tool on maker credentials and a shared-mailbox trigger, and follows a replayed and a published run on the **Activity** page. | Standard |
+| [Trigger an Autonomous Agent from a SharePoint List](02-autonomous-agent-sharepoint-standard-demo.md) (optional) | The presenter adds a SharePoint item-created trigger to the Grey Logistics IT Help Desk agent, tests it with a recorded event, reads the payload and the plan in the activity map, and opens the flow behind the trigger. | Standard |
 
 ## Hands-On Lab
 
-- [Create an Autonomous Agent](../../../labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent.md): learners make their HR Agent react to resume files uploaded to SharePoint, extract the candidate data and create employee records through the HR MCP server.
+- [Create an Autonomous Agent](../../../labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent-standard.md): learners make their HR Agent react to resume files uploaded to SharePoint, extract the candidate data and create employee records through the HR MCP server.
 
 ## Key Topics covered in this module
 

@@ -80,12 +80,14 @@ A synced connector indexes the content into Microsoft Graph ahead of time, so an
 
 ## Hands-On Demos
 
-- [Post Trip Summaries to Teams with a Connector Tool](01-demo-connector-teams-post.md): the presenter rebuilds the Travel Agent as CS-Travel Agent, collects a booking in a topic, and adds one Microsoft Teams action as a tool whose inputs the agent fills from the conversation to post a trip summary to a channel.
-- [Give the Help Desk Agent Connector Tools](02-demo-connector-tools-chain.md) (optional): the presenter adds Office 365 Users and Outlook tools, fixes one input to the signed-in user, requires confirmation before mail goes out, watches the orchestrator chain the tools in one request, and moves them into a component collection.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Post Trip Summaries to Teams with a Connector Tool](01-connector-teams-post-standard-demo.md) | The presenter rebuilds the Travel Agent as CS-Travel Agent, collects a booking in a topic, and adds one Microsoft Teams action as a tool whose inputs the agent fills from the conversation to post a trip summary to a channel. | Standard |
+| [Give the Help Desk Agent Connector Tools](02-connector-tools-chain-standard-demo.md) (optional) | The presenter adds Office 365 Users and Outlook tools, fixes one input to the signed-in user, requires confirmation before mail goes out, watches the orchestrator chain the tools in one request, and moves them into a component collection. | Standard |
 
 ## Hands-On Lab
 
-- [Define Tools with Power Platform Connectors](../../../labs/03-tools/02-connectors/lab-01-connector-and-flow-tools.md): learners give the HR agent an Excel Online connector tool and an agent flow tool, then call the flow from a topic that collects input with an adaptive card.
+- [Define Tools with Power Platform Connectors](../../../labs/03-tools/02-connectors/lab-01-connector-and-flow-tools-standard.md): learners give the HR agent an Excel Online connector tool and an agent flow tool, then call the flow from a topic that collects input with an adaptive card.
 
 ## Key Topics covered in this module
 

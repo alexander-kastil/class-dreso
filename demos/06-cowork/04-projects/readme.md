@@ -76,7 +76,9 @@ When a piece of work is done, open **More actions** > **Archive** and confirm wi
 
 ## Hands-On Demo
 
-- [Run the Q3 Close as a Project](01-demo-cowork-project.md): create a Q3 Close project with instructions for the Nordic leadership audience, move the Q3 review deck chat into it, start a new task from the project page and find its file under **Outputs**.
+| Demo | Description |
+|------|-------------|
+| [Run the Q3 Close as a Project](01-cowork-project-demo.md) | Create a Q3 Close project with instructions for the Nordic leadership audience, move the Q3 review deck chat into it, start a new task from the project page and find its file under **Outputs**. |
 
 ## Where to Go Next
 

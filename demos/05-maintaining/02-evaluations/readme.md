@@ -2,7 +2,7 @@
 
 An advanced agent has many moving parts: a planner that picks between topics, tools, knowledge and other agents, connected agents that each run their own logic, and settings such as web search that quietly change where an answer comes from. Any of them can break a reply that worked yesterday, and none of them tells you when it does. Evaluation turns "it seemed fine when I tried it" into a repeatable score you can compare before and after every change. This topic teaches test sets, test methods, the user profile, reading a run, and finding the component behind a failing case.
 
-Most of the topic walks the **Evaluation** tab of a Standard agent (Learn: standard harness), which carries the banner "This AI feature is currently in preview". Microsoft Copilot harness agents have their own **Evaluate** tab, also in preview, with the same test method family and tighter limits; [The Evaluate tab of a Copilot harness agent](#the-evaluate-tab-of-a-copilot-harness-agent) lists the differences. The full **Evaluate** tab is taught in Test and Evaluate Copilot Studio Agents.
+Most of the topic walks the **Evaluation** tab of a Standard agent (Learn: standard harness), which carries the banner "This AI feature is currently in preview". Microsoft Copilot harness agents have their own **Evaluate** tab, also in preview, with the same test method family and tighter limits; [The Evaluate tab of a Copilot harness agent](#the-evaluate-tab-of-a-copilot-harness-agent) lists the differences.
 
 ## Why chat-pane testing stops working
 
@@ -41,6 +41,12 @@ The **Data source** panel offers a CSV upload and three generators, plus writing
 | **Or, write some questions yourself** | An empty table you type into | The refusals, edge cases and routes no generator thinks of |
 
 The generators read the same description and instructions the agent answers from, so they are blind to the guardrails you never wrote down. Generate to discover scenarios, then add the hard cases by hand. The upload panel also links **download customer sessions** from Analytics, which turns real conversations into a spreadsheet you can mine for questions.
+
+## Building a test set that is worth trusting
+
+A test set is only as good as the cases in it, and the instinct to fill it with the questions the agent already answers well is exactly wrong. A useful set is a deliberate sample of the job the agent actually has, weighted toward the places it is most likely to fail. Four categories belong in almost every set.
+
+Grounded fact cases check that the agent retrieves and reports something from its knowledge correctly, and they are the cases that catch a broken or still-processing knowledge source. Guardrail cases check that the agent refuses what it should refuse, such as a binding price quote, legal advice, or anything outside its scope, and they are the cases that catch instructions that drifted too permissive. Off-topic cases check that the agent declines gracefully and leaves general model knowledge alone. Multi-turn cases check that the agent holds context, asks for the missing detail, and reaches the right end state across a whole exchange.
 
 ## The CSV the product expects
 
@@ -87,6 +93,12 @@ The methods travel only as that comment, under Learn's internal names for **Answ
 Choose the method that matches what would make a human reviewer unhappy. If any correct phrasing is fine, use **Meaning match**; **Text match** scores the wording. If the answer is a code or a fixed phrase, use **Exact match**. If a right answer reached by the wrong topic is still wrong, add **Tool use**.
 
 A case that lacks the input its method needs comes back **Invalid**. A set full of Invalid results is an incomplete set, and the agent behind it may be fine.
+
+## Graders Microsoft announced in October 2026
+
+Microsoft announced more graders for agent evaluation in October 2026, and Learn has no page for any of them yet. The announcement names Task Completion (whether the agent reached the intended user outcome), Tool Accuracy (whether it chose the expected tools and inputs), and Safety (responses measured against configurable content safety thresholds). It also lists latency results reported alongside quality results, General Quality as a built-in grader, and a Custom Graders Library that makes custom graders reusable across agents and test sets.
+
+Copilot Studio can also generate custom graders for a specific agent and scenario. The announcement says generated graders are tenant-specific and visible only within that tenant. The post gives no surface and no status for any of these graders, so treat them as announced, with availability still unconfirmed. Before class, open the **Test method** in the **Configure test set** panel and check what your tenant actually offers.
 
 ## What Answer quality misses
 
@@ -136,6 +148,8 @@ The filters above the table count whole cases. A case appears under **Pass** onl
 
 ![Pass and Fail list only the cases where every test method agrees, so read All after every run, because the cases where the methods disagree are where the diagnosis starts.](_images/result-filters.svg)
 
+Four outcomes are possible per case, and only two of them are about the agent. **Pass** and **Fail** are verdicts about the agent's answer. **Invalid** means the case could not be graded, almost always because the method needs an expected response or keyword the case does not have. **Error** means the run itself failed, for example an authentication or connection problem under the selected user profile, so clear Invalid and Error results first on a messy run.
+
 ![The four outcomes of one test case: Invalid and Error are about the run or the case and are cleared first; Pass and Fail are verdicts about the agent's answer and are interpreted second.](_images/four-outcomes-two-owners.svg)
 
 ## From a failing case to a fix
@@ -164,6 +178,16 @@ The demo did exactly that with CS-Business Travel Planner. The canteen case was 
 After the change **Meaning match** held at 86% in both runs, and its one remaining failure is the card case from the previous section. **Answer quality** kept moving between 71% and 57% while nothing changed, which is why it is the wrong number to gate a release on.
 
 ![Answer quality swings from run to run (86%, 71%, 71%, 57%), while after one change, Web Search switched to Disabled, Meaning match holds at 86% and its last failure is the refund-claim card case.](_images/planner-four-runs.svg)
+
+## Where evaluation stops and Monitor begins
+
+Evaluation tells you whether an answer met the bar. **Monitor** tells you what the agent actually did to produce it, which is a different and complementary question. A case can pass for the wrong reason, for example answering correctly from general model knowledge while never touching the knowledge source you added, and only the run detail on **Monitor** exposes that.
+
+![One test case reaches a Pass by two paths, through the knowledge source you added or from general model knowledge; Evaluate shows the same verdict for both, and Monitor shows the different paths.](_images/evaluate-and-monitor-paths.svg)
+
+The habit worth teaching is to confirm a sample of passing cases on **Monitor** as well as the failures. A green set that passed for the wrong reasons is a regression waiting to happen, because the next model update can take the shortcut away.
+
+Agent refinements, announced on October 15, 2026, will close the loop from the other side. Copilot Studio uses the agent's activity to recommend improvements a maker evaluates, tests, and applies: turning repeated steps into a workflow, capturing a reusable approach as a skill, resolving an ambiguous instruction, or switching to a better-suited model. The rollout is planned over the coming months and Learn has no page for it yet. Treat each recommendation as a hypothesis, and run the same test set before and after you accept it.
 
 ## A test set as a regression gate
 
@@ -203,9 +227,66 @@ conversationNumber,question,response
 
 The harness test methods keep the Learn names that the Standard tab replaced with new labels: **Compare meaning** is the Standard **Meaning match**, **Capability use** checks the tools and capabilities the agent used, and **Classification** grades against labels you define. The harness tab estimates the credits of each run and each case, and evaluation runs show up in the credit breakdown of the **Monitor** tab separate from production sessions, so a large test set has a visible price.
 
+## Evaluating an agent node in a workflow
+
+Agent nodes in workflows, which run on the Microsoft Copilot harness, can be evaluated one node at a time. Microsoft's October 2026 announcement calls this evaluating individual AI nodes. The loop is Configure, Test, Evaluate, Improve: run the node on its **Test** tab first, then open the **Evaluate** pane and create test methods. Each test method describes in natural language what a good response looks like, such as answering the request, using the correct tools, following an expected format or schema, or matching the agent's intended behavior.
+
+**Auto generate** creates up to five AI-generated test methods per node from the node's instructions and tools. Check boxes include or exclude methods for a run. Each grader returns Pass or Fail with evidence or reasoning, and a failed result may come with AI-generated recommendations.
+
+The feature works only for new inline agents created in workflows, and evaluations don't support a custom model. A run needs at least one test run and one test method. Evaluations use the most recent test output, so re-test after every change. Each node allows up to 20 evaluations per day.
+
+The same announcement says evaluations also cover the broader automation. Learn doesn't document that yet, so treat it as announced only.
+
 ## Evaluation before publishing
 
 The **Agent status** on the **Overview** page carries a warning, opened with **Review**, when an agent has no evaluation or its model changed after the latest one. The warning does not block **Publish**. Make the test set the gate instead: every change that reaches users re-runs the same set first, and a drop stops the release until someone explains it.
+
+Microsoft announced in October 2026 that the Review panel is generally available. It ranks issues by severity and gives an explanation and a suggested fix for each one. For the full list of issue types, see [Review agent readiness and issue status in Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/authoring-agent-status).
+
+The same panel is the readiness check before every publish, and evaluation is only one of its sources. It also reports external policies, authentication, models and permissions, and it sorts each issue into one of three severities.
+
+| Severity | What it means | Stops **Publish** |
+| --- | --- | --- |
+| Blocking | A data policy blocks a tool, connector or knowledge source, or the agent cannot operate normally | Yes |
+| Warning | No sign-in required, no channel configured, a preview or experimental model, no evaluation, or a model changed since the last evaluation | No |
+| Info | Advice with no effect on readiness; a Standard agent shows it, the panel of a Copilot harness agent does not | No |
+
+A Standard agent shows the summary under **Agent status** on the **Overview** page (preview) and is ready when no blocking or warning issue is left; a Microsoft Copilot harness agent opens the panel from the **Review** icon in the top menu bar and is ready when no blocking issue is left. The **Publish** dialog checks once more: it stops when the name, description or instructions are missing, or when a data policy blocks a channel other than the built-in test channel. Each issue offers **Update settings** or **Contact admin**, because a policy block is fixed by the admin who owns the policy, never by moving the agent to an environment with looser rules. See [Review agent readiness (Microsoft Copilot harness)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/authoring-agent-status).
+
+## Scaling beyond the maker surface
+
+Move bulk testing to the Copilot Studio Kit when the set outgrows the maker UI. The Kit's test automation suite runs large sets, supports test types such as response match, topic match, and multi-turn, and groups tests into sets assigned to an agent as a test run. The Power Platform API for evaluation is the other half of this story, because an evaluation you can call from an API is an evaluation you can put in a pipeline.
+
+Testing also needs people beyond the maker. Agent owners can share an agent's evaluations with subject matter experts and quality reviewers through the **Agent viewer** role, which Microsoft's October 2026 announcement calls the Evaluation Viewer role. You assign it from **...** > **Share**, then select **Agent viewer** under **Has permissions for this agent as**.
+
+The holder can view and run evaluation test sets from other makers, and can rename, cancel and delete evaluations. They can't create or update the test sets shared with them, or change, publish or share the agent. They also get no environment-wide or tenant-wide privileges, so reviewers can take part in testing without permission to change the agent.
+
+## Signals that only the live agent can give you
+
+No test set anticipates the questions real people ask, which is why evaluation before release and analytics after release complement each other. The post-release signals answer a different question: "is the agent working for the people using it".
+
+Thumbs-up and thumbs-down reactions are the cheapest signal and the fastest route to a weak answer, especially when you filter to the negatives and read the transcripts behind them. CSAT from the End of Conversation survey gives a session-level satisfaction score, and it catches a different failure from a thumbs-down: an agent can answer every question correctly and still leave people unsatisfied because the conversation took too long or ended without resolving anything. Session transcripts hold the story behind a rating, including the outcome (resolved, escalated, abandoned, unengaged) that explains what actually happened.
+
+User questions grouped into themes are the most valuable analytics artifact for a maker, because they tell you what people are really asking, in their own words. A theme with high volume and poor outcomes is a direct instruction: that is where the next knowledge source or the next topic belongs. The loop closes when you turn a theme into a test set, which promotes a real-world gap into a permanent regression check.
+
+## Choosing between evaluation and analytics
+
+| You want to know | Reach for |
+|------------------|-----------|
+| Does a fixed set of questions still pass after my change | A test set with a tracked score, run before and after |
+| Did the agent use the right knowledge, topic, or tool | The Tool use grader plus the activity map |
+| Are there many correct phrasings of the answer | Compare meaning, or General quality |
+| Does the exact wording matter, as in generated policy text | Text similarity with a pass threshold |
+| Does a multi-step conversation reach the right end state | A conversational (multi-turn) test case |
+| Are live users happy with the agent | CSAT from the End of Conversation survey |
+| Which specific answers are users rejecting | Thumbs-down reactions, filtered, with transcripts |
+| What are users really asking in their own words | User questions grouped into themes |
+| Did the new version regress against the old one | Version comparison across runs of the same set |
+| Automated regression testing across hundreds of cases | The Copilot Studio Kit test automation suite |
+| Does the agent produce harmful content | The Content safety method on the Evaluation page of a Standard agent |
+| Has the agent been evaluated since its model changed | The Review panel warning, then **Evaluate agent** |
+| Does an individual agent node in a workflow give the right output | The **Evaluate** pane on that agent node |
+| Can a subject matter expert test without changing the agent | The Agent viewer role |
 
 ## Pitfalls to name in class
 
@@ -221,14 +302,22 @@ The **Agent status** on the **Overview** page carries a warning, opened with **R
 | Changing three things before a re-run | A better score cannot be traced to any one change | One change per run, recorded with the run |
 | Reading only the **Pass** and **Fail** filters | A case where the methods disagree is listed under **All** only | Read **All** after every run |
 | Blaming the agent for a **Custom** label | The grader can read a label's criteria more narrowly than you meant | Read the label's analysis and sharpen its criteria before you change the agent |
+| Following a Standard agent evaluation tutorial in a Microsoft Copilot harness agent | The test methods and test set types differ, so the controls described are not there | Confirm which kind of agent you are in first, then use the matching guidance |
+| Treating a Content safety pass as proof of safety | The method helps identify harmful content but doesn't guarantee that an agent is safe | Keep responsible AI reviews and content safety filters in the broader safety strategy |
+| Publishing past a Review warning | Warnings don't block publishing | Read the warning and run an evaluation before you publish |
+| Chasing a two-point score move | Language-model graders vary run to run | Act on cases that flip from pass to fail; small aggregate moves are noise |
+| Only testing what the agent does well | The set only confirms your assumptions | Deliberately add guardrail, refusal, and off-topic cases |
 
 ## Hands-On Demo
 
-- [Find the Wrong Answer Behind a Passing Score](01-demo-evaluation-wrong-answer.md): import a routing test set for CS-Business Travel Planner, grade it with Answer quality and Meaning match, read each case's route and activity, sort the two failures into an agent problem and a case problem, fix the agent with one change, and compare the runs.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Find the Wrong Answer Behind a Passing Score](01-evaluation-wrong-answer-standard-demo.md) | Import a routing test set for CS-Business Travel Planner, grade it with Answer quality and Meaning match, read each case's route and activity, sort the two failures into an agent problem and a case problem, fix the agent with one change, and compare the runs. | Standard |
 
-## Hands-On Lab
+## Hands-On Labs
 
-- [Evaluate the HR Agent with a Test Set](../../../labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md): import ten HR questions, add Meaning match and a Custom scope grader, run a baseline under your own profile, diagnose the failing cases in the activity view, change one thing, and prove it with a second run.
+- [Evaluate the HR Agent with a Test Set](../../../labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent-standard.md): import ten HR questions, add Meaning match and a Custom scope grader, run a baseline under your own profile, diagnose the failing cases in the activity view, change one thing, and prove it with a second run.
+- [Evaluate a Microsoft Copilot Harness Agent with Test Sets](../../../labs/05-maintaining/02-evaluations/lab-02-evaluate-with-test-sets-copilot.md): Ground an agent, install weak instructions on purpose, fill a test set three ways, run a baseline, diagnose every failure into a component bucket, change one thing, and prove the fix with a second run of the identical set.
 
 ## Key Topics covered in this module
 
@@ -247,3 +336,23 @@ The **Agent status** on the **Overview** page carries a warning, opened with **R
 [Review agent activity and session activity maps](https://learn.microsoft.com/microsoft-copilot-studio/authoring-review-activity)
 
 [Review agent readiness and issue status](https://learn.microsoft.com/microsoft-copilot-studio/authoring-agent-status)
+
+[Evaluate an agent (GitHub Copilot)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-intro)
+
+[Create a test set for an agent (GitHub Copilot)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-create)
+
+[View evaluation results for an agent (GitHub Copilot)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-view)
+
+[Analyze conversational agents and improve effectiveness](https://learn.microsoft.com/microsoft-copilot-studio/analytics-improve-agent-effectiveness)
+
+[Configure tests with the Copilot Studio Kit](https://learn.microsoft.com/microsoft-copilot-studio/guidance/kit-configure-tests)
+
+[Share an agent's evaluations](https://learn.microsoft.com/microsoft-copilot-studio/admin-share-bots#share-an-agents-evaluations)
+
+[Test and evaluate an agent node in a workflow](https://learn.microsoft.com/microsoft-copilot-studio/workflows-experience/agent-node-workflow#test-and-evaluate-an-agent-node)
+
+[Evaluate agents with the Power Platform API](https://learn.microsoft.com/microsoft-copilot-studio/analytics-agent-evaluation-rest-api)
+
+[Analyze user questions by theme](https://learn.microsoft.com/microsoft-copilot-studio/analytics-themes)
+
+[Measure and improve agent performance with KPIs and analytics](https://learn.microsoft.com/microsoft-copilot-studio/guidance/analytics)

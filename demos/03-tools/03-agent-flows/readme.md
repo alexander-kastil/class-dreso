@@ -91,7 +91,7 @@ A **Request information** step needs its **Channel**, **Outlook** or **Teams**: 
 
 A saved prompt can serve a flow without becoming an agent tool. Build it on the **Tools** page through **Add a tool** > **Add new Prompt**, add one **Text** input per value, select **Save**, then **Cancel** at **Add and configure**. The flow calls it through the `aibuilderpredict_customprompt` operation, passes each input as `item/requestv2/<inputId>`, and reads the answer from `body/responsev2/predictionOutput/text`.
 
-The prompt node belongs to the standard harness. Workflows on the Microsoft Copilot harness replace it with an agent node, which the Tools, MCP, and the New Workflows Designer topic covers.
+The prompt node belongs to the standard harness. Workflows on the Microsoft Copilot harness replace it with an agent node, which the Workflows: Deterministic Steps with an Agent Node topic covers.
 
 ## Building, testing and publishing a flow
 
@@ -132,12 +132,14 @@ When the prepaid capacity is used up, new agent flow runs are blocked while runs
 
 ## Hands-On Demos
 
-- [Rebuild the Health Advisor with Two Agent Flows](01-demo-agent-flow-human-approval.md): the presenter rebuilds CS-Health Advisor with one agent flow that classifies symptoms through a prompt, a topic that branches on its outcome, and a second flow that waits for a reviewer before it posts to Teams.
-- [Build an Agent Flow and Call It from an Agent](02-demo-agent-flow-as-tool.md) (optional): the presenter builds a ticket-logging flow with a prompt step and a confirmation email, adds it to the Grey Logistics IT Help Desk agent as a tool, and traces the call in the activity map.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Rebuild the Health Advisor with Two Agent Flows](01-agent-flow-human-approval-standard-demo.md) | The presenter rebuilds CS-Health Advisor with one agent flow that classifies symptoms through a prompt, a topic that branches on its outcome, and a second flow that waits for a reviewer before it posts to Teams. | Standard |
+| [Build an Agent Flow and Call It from an Agent](02-agent-flow-as-tool-standard-demo.md) (optional) | The presenter builds a ticket-logging flow with a prompt step and a confirmation email, adds it to the Grey Logistics IT Help Desk agent as a tool, and traces the call in the activity map. | Standard |
 
 ## Hands-On Lab
 
-- [Register a New Hire in SharePoint with an Agent Flow](../../../labs/03-tools/03-agent-flows/lab-01-register-a-new-hire-with-an-agent-flow.md): learners build an agent flow that calculates a new hire's start date, writes the hire and five onboarding tasks to SharePoint lists, and add it to the HR agent as a tool.
+- [Register a New Hire in SharePoint with an Agent Flow](../../../labs/03-tools/03-agent-flows/lab-01-register-a-new-hire-with-an-agent-flow-standard.md): learners build an agent flow that calculates a new hire's start date, writes the hire and five onboarding tasks to SharePoint lists, and add it to the HR agent as a tool.
 
 ## Key Topics covered in this module
 

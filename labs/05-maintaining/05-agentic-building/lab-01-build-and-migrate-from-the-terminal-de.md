@@ -4,7 +4,7 @@
 
 ![Mit Claude Code links und Copilot Studio rechts wird der Agent Grey Logistics IT Help Desk nach src/cs-schema/agents geklont, vom Advisor mit Findings der Stufen High, Medium und Low geprüft, um ein validiertes VPN Topic ergänzt, als Draft gepullt und gepusht, veröffentlicht und per Point Test getestet und schließlich von mcs-assistant:migrate zu GH-Grey Logistics IT Help Desk auf dem Microsoft Copilot Harness migriert, während das Original unverändert bleibt.](../../../demos/05-maintaining/05-agentic-building/_images/build-and-migrate-from-the-terminal-overview.svg)
 
-Der Agent Grey Logistics IT Help Desk aus Modul 3 braucht ein neues Topic, ein Review und später den Umzug auf den Microsoft Copilot Harness. Im Portal ist das ein Nachmittag voller Klicks, den niemand wiederholen kann. In diesem Lab übergeben Sie alle drei Aufgaben an Claude Code mit den beiden Copilot Studio Plugins, und jede Änderung landet als Datei, die Sie per Diff vergleichen können.
+Der Agent Grey Logistics IT Help Desk aus Modul 4 braucht ein neues Topic, ein Review und später den Umzug auf den Microsoft Copilot Harness. Im Portal ist das ein Nachmittag voller Klicks, den niemand wiederholen kann. In diesem Lab übergeben Sie alle drei Aufgaben an Claude Code mit den beiden Copilot Studio Plugins, und jede Änderung landet als Datei, die Sie per Diff vergleichen können.
 
 Was Sie hier üben: den Loop aus Clone, Author, Validate, Pull, Push, Publish und Test mit `copilot-studio`, danach eine Migration von Standard zu Microsoft Copilot mit `mcs-assistant`.
 
@@ -20,7 +20,7 @@ Dauer: etwa 60 Minuten.
 
 ## Voraussetzungen
 
-- Den Standard Agent Grey Logistics IT Help Desk aus [Create a Standard IT Help Desk Agent](../../../demos/02-standard-agents/01-standard-agents/02-demo-standard-agent-create.md) oder einen beliebigen Standard Agent in einer Environment, in der Sie die Maker-Rolle haben. Verwenden Sie eine Trial oder Sandbox Environment. Wenn Sie keinen haben, erstellen Sie einen in [Copilot Studio](https://copilotstudio.microsoft.com): Wählen Sie auf **Home** den Befehl **Other ways to build**, dann den Eintrag **Agent** mit dem Badge **Standard**, und nennen Sie ihn `Grey Logistics IT Help Desk`.
+- Den Standard Agent Grey Logistics IT Help Desk aus [Create a Standard IT Help Desk Agent](../../../demos/02-standard-agents/01-standard-agents/02-standard-agent-create-demo.md) oder einen beliebigen Standard Agent in einer Environment, in der Sie die Maker-Rolle haben. Verwenden Sie eine Trial oder Sandbox Environment. Wenn Sie keinen haben, erstellen Sie einen in [Copilot Studio](https://copilotstudio.microsoft.com): Wählen Sie auf **Home** den Befehl **Other ways to build**, dann den Eintrag **Agent** mit dem Badge **Standard**, und nennen Sie ihn `Grey Logistics IT Help Desk`.
 - Claude Code, Git, Node.js 18 oder neuer sowie VS Code mit der Copilot Studio Extension.
 - Das .NET SDK und die Power Platform CLI 2.9.3 oder neuer für Übung 6.
 - Dieses Repo, auf Ihren Rechner geklont. Das [Topic Readme](../../../demos/05-maintaining/05-agentic-building/readme.md#prerequisites) listet die Installationsbefehle.

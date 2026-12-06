@@ -1,4 +1,4 @@
-# Module 2: Microsoft 365 Copilot Cowork
+# Module 3: Microsoft 365 Copilot Cowork
 
 > **Generally available**: Cowork has been generally available since June 2026. Access comes from a Copilot Credits spending policy, not from Frontier enrollment. This module was last checked against Microsoft Learn on 2026-10-17.
 
@@ -30,15 +30,15 @@ Guided, copy-paste demos that put each topic to work. Most run on one shared sce
 
 | Topic | Demo |
 |-------|------|
-| [Getting Started with Cowork](01-intro/readme.md) | [Compile a Q3 Business Review Deck](01-intro/01-demo-cowork-office-deck.md) |
-| [Getting Started with Cowork](01-intro/readme.md) | [Schedule a Meeting Where Your Week Has Room](01-intro/02-demo-cowork-calendar-scheduling.md) |
-| [Understanding Skills](02-built-in-skills/readme.md) | [Produce a Competitive Market Brief](02-built-in-skills/01-demo-cowork-deep-research.md) |
-| [Creating Custom Skills](03-custom-skills/readme.md) | [Turn a Market Brief into a Repeatable Product Pitch](03-custom-skills/01-demo-cowork-skill-pitch.md) |
-| [Creating Custom Skills](03-custom-skills/readme.md) | [Build a Reusable Meeting-Prep Skill](03-custom-skills/02-demo-cowork-skill-meeting-prep.md) |
-| [Organizing Work with Projects](04-projects/readme.md) | [Run the Q3 Close as a Project](04-projects/01-demo-cowork-project.md) |
-| [Scheduled Prompts & Event-Driven Tasks](05-automation/readme.md) | [Automate a Weekly Status Report](05-automation/01-demo-cowork-scheduled-task.md) |
-| [Extending Cowork with Plugins](06-plugins/readme.md) | [Extend Cowork with a Community Plugin](06-plugins/01-demo-cowork-plugins.md) |
-| [Human-in-the-Loop: Staying in Control](07-staying-in-control/readme.md) | [Turn a Partner Meeting into a Follow-Up Package](07-staying-in-control/01-demo-cowork-mail-follow-up.md) |
+| [Getting Started with Cowork](01-intro/readme.md) | [Compile a Q3 Business Review Deck](01-intro/01-cowork-office-deck-demo.md) |
+| [Getting Started with Cowork](01-intro/readme.md) | [Schedule a Meeting Where Your Week Has Room](01-intro/02-cowork-calendar-scheduling-demo.md) |
+| [Understanding Skills](02-built-in-skills/readme.md) | [Produce a Competitive Market Brief](02-built-in-skills/01-cowork-deep-research-demo.md) |
+| [Creating Custom Skills](03-custom-skills/readme.md) | [Turn a Market Brief into a Repeatable Product Pitch](03-custom-skills/01-cowork-skill-pitch-demo.md) |
+| [Creating Custom Skills](03-custom-skills/readme.md) | [Build a Reusable Meeting-Prep Skill](03-custom-skills/02-cowork-skill-meeting-prep-demo.md) |
+| [Organizing Work with Projects](04-projects/readme.md) | [Run the Q3 Close as a Project](04-projects/01-cowork-project-demo.md) |
+| [Scheduled Prompts & Event-Driven Tasks](05-automation/readme.md) | [Automate a Weekly Status Report](05-automation/01-cowork-scheduled-task-demo.md) |
+| [Extending Cowork with Plugins](06-plugins/readme.md) | [Extend Cowork with a Community Plugin](06-plugins/01-cowork-plugins-demo.md) |
+| [Human-in-the-Loop: Staying in Control](07-staying-in-control/readme.md) | [Turn a Partner Meeting into a Follow-Up Package](07-staying-in-control/01-cowork-mail-follow-up-demo.md) |
 
 ## Hands-On Learning
 

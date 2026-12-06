@@ -30,7 +30,7 @@ The Copilot Studio home page creates both kinds of agent from one **New agent** 
 
 ## Where a Standard agent lives
 
-Every agent belongs to a Power Platform environment, and the environment holds its Dataverse database, its solutions, and its connections. The environment you select in Copilot Studio before you create the agent is the one it stays in, so pick a dedicated development environment for anything you plan to move to production later. How environments, solutions, and the admin center work is the subject of [Publishing, Environments & ALM](../../05-maintaining/03-environments-alm/readme.md).
+Every agent belongs to a Power Platform environment, and the environment holds its Dataverse database, its solutions, and its connections. The environment you select in Copilot Studio before you create the agent is the one it stays in, so pick a dedicated development environment for anything you plan to move to production later. How environments, solutions, and the admin center work is the subject of [Publishing, Environments & ALM](../../05-maintaining/03-publishing-environments-alm/readme.md).
 
 ![The Power Platform admin center creates environments, assigns security and applies policies; every agent lives inside an environment, where Dataverse holds its solutions.](../../05-maintaining/pptx/images/01-01-environments-admin-center.svg)
 
@@ -60,9 +60,21 @@ Instructions tell the agent what its job is, what tone to use, and where its bou
 
 ### Model
 
-The **Model** section is a dropdown that sets the primary model for the agent's orchestration. Learn's availability table lists GPT Chat Latest as the default model, alongside general models such as GPT-4.1 and GPT-5 Chat. Preview and experimental models appear only after an administrator allows them, and external models such as Anthropic's need two separate administrator actions before a maker can select them.
+The **Model** section is a dropdown that sets the primary model for the agent's orchestration. Learn's availability table lists GPT Chat Latest as the default model; GPT-4.1 and GPT-5 Chat retired on November 12, 2026. Preview and experimental models appear only after an administrator allows them, and external models such as Anthropic's need two separate administrator actions before a maker can select them.
 
-A model's retirement date shows under the picker only once the model is selected: **GPT-5.5 Chat** shows "will retire on 10/30/2026". **GPT Chat Latest** always points to the current GPT chat model (`modelNameHint: GPT56Chat` in the agent's YAML), so it moves forward on its own. Check the model of every agent before a class or a release.
+Every model in the picker carries tags. A use tag says what the model fits: **Deep** for multistep reasoning at the highest latency and cost, **Auto** for mixed work routed dynamically, **General** for fast everyday answers. A release tag says whether it is ready for production.
+
+| Release tag | Meaning |
+| --- | --- |
+| Experimental, Preview | For testing only, under preview terms; an admin allows them per environment, and experimental models also need **Move data across regions** |
+| No tag | Generally available and meant for production, some with regional limits |
+| Default | The default for all agents and the fallback when a selected model is turned off; it changes over time |
+| Retired | No longer supported; some models offer an extension of up to 30 days, and agents move to the replacement |
+| Cross-geo | Data may be processed outside your geography; an admin can turn data movement off, but not every model follows that setting |
+
+A model change is a design change: rerun the agent's evaluations against the last baseline before you publish it. See [Select a primary AI model](https://learn.microsoft.com/microsoft-copilot-studio/authoring-select-agent-model) and [Retired models](https://learn.microsoft.com/microsoft-copilot-studio/authoring-retired-model).
+
+A model's retirement date shows under the picker only once the model is selected: **GPT-5.5 Chat** showed "will retire on 10/30/2026" before it retired at the end of October 2026. **GPT Chat Latest** always points to the current GPT chat model (`modelNameHint: GPT56Chat` in the agent's YAML), so it moves forward on its own. Check the model of every agent before a class or a release.
 
 ## The orchestration setting
 
@@ -87,8 +99,10 @@ Two habits save time from the first day. Test after every change, because the te
 
 ## Hands-On Demos
 
-- [Create the CS-Employee Onboarding Assistant](01-demo-standard-agent-instructions.md): the presenter re-creates the Employee Onboarding Assistant as a Standard agent with structured instructions, GPT Chat Latest and the original answer settings, then asks the same off-topic question before and after the instructions to show that it stays inside its job.
-- [Create a Standard IT Help Desk Agent](02-demo-standard-agent-create.md) (optional): the presenter creates a Standard agent from a description, tightens its instructions, checks the model, and runs the same question under generative and classic orchestration to show the difference in the test panel.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Create the CS-Employee Onboarding Assistant](01-standard-agent-instructions-demo.md) | The presenter re-creates the Employee Onboarding Assistant as a Standard agent with structured instructions, GPT Chat Latest and the original answer settings, then asks the same off-topic question before and after the instructions to show that it stays inside its job. | Standard |
+| [Create a Standard IT Help Desk Agent](02-standard-agent-create-demo.md) (optional) | The presenter creates a Standard agent from a description, tightens its instructions, checks the model, and runs the same question under generative and classic orchestration to show the difference in the test panel. | Standard |
 
 ## Hands-On Lab
 

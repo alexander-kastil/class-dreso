@@ -2,7 +2,7 @@
 
 This module builds the foundation for the whole course. Before you touch Copilot Studio or Cowork, you need a clear model of what agents and Copilots are, how every agent works, which harness runs it, and where to build one and what it costs. Get these right and everything in the later modules has somewhere to land.
 
-It is split into five focused topics: the first two establish the concepts, the third and fourth are the decisions you make before you build (the harness, then the build path and its billing), and the fifth tours the Copilot Chat productivity surface you will build on. An optional sixth topic prepares the class tenant: the licenses each module needs, where Copilot Credits come from, and the errors that mean they are missing.
+It is split into four focused topics: the first two establish the concepts, and the third and fourth are the decisions you make before you build (the harness, then the build path and its billing). The Copilot Chat productivity surface you will build on has its own module, Module 2: Microsoft Copilot Chat & Agent Builder. An optional fifth topic prepares the class tenant: the licenses each module needs, where Copilot Credits come from, and the errors that mean they are missing.
 
 ![Five topic cards in three groups: topics 1 and 2 establish the concepts, topics 3 and 4 are the decisions before you build (the agent harness, then where to build and what it costs), and topic 5 tours the Copilot Chat productivity surface.](pptx/images/00-02-module-path.svg)
 
@@ -14,8 +14,7 @@ It is split into five focused topics: the first two establish the concepts, the 
 | 2 | [How Agents Work](02-how-agents-work/readme.md) | The agentic loop with Proceed, Confirm and Escalate, what a harness is, the agent, model and harness, semantic index and RAG, tools via the Model Context Protocol, Work IQ as the work context behind Copilot, and the design patterns |
 | 3 | Agent Harnesses: Choose the Runtime | What a harness decides, classic, generative and enhanced orchestration, the four harnesses of Copilot Studio, choosing one before you build, and the agent lifecycle |
 | 4 | [Where to Build and What It Costs](03-where-to-build/readme.md) | The build paths from Agent Builder to Copilot Studio, Copilot Credits and their three billing routes, and spending limits |
-| 5 | Copilot Chat & Productivity Agents | Researcher and Analyst, SharePoint agents, and building your own agent with Agent Builder |
-| 6 | Prepare the Tenant: Licenses & Credits (optional) | The licenses per module, what a Copilot license covers, the three places credits come from, the errors that mean one is missing, and where a run's cost shows |
+| 5 | Prepare the Tenant: Licenses & Credits (optional) | The licenses per module, what a Copilot license covers, the three places credits come from, the errors that mean one is missing, and where a run's cost shows |
 
 ## Hands-On Demos
 

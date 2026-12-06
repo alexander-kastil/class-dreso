@@ -1,12 +1,12 @@
 # Foundry IQ Knowledge Base for the Microsoft IQ Lab
 
-The lab [Ground an Agent in the Hosted Foundry IQ Knowledge Base](../labs/03-tools/06-mcp/05-microsoft-iq/lab-01-ground-an-agent-with-foundry-iq.md) connects every participant's agent to one knowledge base built for the class. Build it once before the session and give the class accounts read access, so participants sign in with their own identity and nobody shares a key.
+The lab [Ground an Agent in the Hosted Foundry IQ Knowledge Base](../labs/03-tools/10-microsoft-iq/lab-01-ground-an-agent-with-foundry-iq-copilot.md) connects every participant's agent to one knowledge base built for the class. Build it once before the session and give the class accounts read access, so participants sign in with their own identity and nobody shares a key.
 
 ## What to Build
 
 | Item | Value |
 | --- | --- |
-| Storage account container | `aurora-sourcing` with [sourcing-policy.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/sourcing-policy.docx) and [supplier-incidents.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation/supplier-incidents.docx) |
+| Storage account container | `aurora-sourcing` with [sourcing-policy.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation-standard/sourcing-policy.docx) and [supplier-incidents.docx](../labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation-standard/supplier-incidents.docx) |
 | Azure AI Search service | A region that supports agentic retrieval; the Foundry tutorial uses Basic or higher |
 | Foundry project | Any project in the [Foundry portal](https://ai.azure.com) with the **New Foundry** toggle on |
 | Knowledge base | `aurora-sourcing-kb`, one Azure Blob Storage knowledge source on the container `aurora-sourcing` |

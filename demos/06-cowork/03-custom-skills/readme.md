@@ -148,8 +148,10 @@ Both add new capabilities, but they come from different places and solve differe
 
 ## Hands-On Demo
 
-- [Turn a Market Brief into a Repeatable Product Pitch](01-demo-cowork-skill-pitch.md): author a `SKILL.md` with a companion PowerPoint structure, run it against a research brief, and tune it until every pitch card cites its evidence.
-- [Build a Reusable Meeting-Prep Skill](02-demo-cowork-skill-meeting-prep.md): author a `SKILL.md` with a companion brief template, tune its description so Cowork discovers it, then run and refine it until every meeting brief comes out in house format.
+| Demo | Description |
+|------|-------------|
+| [Turn a Market Brief into a Repeatable Product Pitch](01-cowork-skill-pitch-demo.md) | Author a `SKILL.md` with a companion PowerPoint structure, run it against a research brief, and tune it until every pitch card cites its evidence. |
+| [Build a Reusable Meeting-Prep Skill](02-cowork-skill-meeting-prep-demo.md) | Author a `SKILL.md` with a companion brief template, tune its description so Cowork discovers it, then run and refine it until every meeting brief comes out in house format. |
 
 ---
 

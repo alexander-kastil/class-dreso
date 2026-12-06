@@ -72,8 +72,10 @@ Two channel details decide whether users see them at all. In Teams, the **Conver
 
 ## Hands-On Demos
 
-- [Ground the Onboarding Assistant in Two SharePoint Sites](01-demo-knowledge-sharepoint.md): the presenter adds the HR Documents and Sightseeing SharePoint sites as knowledge with descriptions the orchestrator chooses by, traces each answer to its citation, and compares answers with ungrounded responses allowed and blocked.
-- [Ground the Help Desk Agent in Public Content](02-demo-knowledge-public-website.md) (optional): the presenter adds two public website sources with distinct descriptions, shows citations and the activity map, compares grounded and ungrounded behavior, turns on web search, and adds suggested prompts.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Ground the Onboarding Assistant in Two SharePoint Sites](01-knowledge-sharepoint-demo.md) | The presenter adds the HR Documents and Sightseeing SharePoint sites as knowledge with descriptions the orchestrator chooses by, traces each answer to its citation, and compares answers with ungrounded responses allowed and blocked. | Standard |
+| [Ground the Help Desk Agent in Public Content](02-knowledge-public-website-demo.md) (optional) | The presenter adds two public website sources with distinct descriptions, shows citations and the activity map, compares grounded and ungrounded behavior, turns on web search, and adds suggested prompts. | Standard |
 
 ## Hands-On Lab
 

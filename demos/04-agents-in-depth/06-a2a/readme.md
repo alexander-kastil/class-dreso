@@ -88,11 +88,13 @@ Connecting an agent outside Copilot Studio makes you responsible for how it is u
 
 ## Hands-On Demos
 
-- [Connect a Containerized HR Agent over A2A](01-demo-a2a-connect-agent.md): the presenter builds and runs the Agent Framework container, deploys it to Azure Container Apps, adds it to a Copilot Studio agent as an A2A agent and traces an HR question and a non-HR question.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Connect a Containerized HR Agent over A2A](01-a2a-connect-agent-standard-demo.md) | The presenter builds and runs the Agent Framework container, deploys it to Azure Container Apps, adds it to a Copilot Studio agent as an A2A agent and traces an HR question and a non-HR question. | Standard |
 
 ## Hands-On Lab
 
-- [Connect the HR A2A Agent to a Front Desk Agent](../../../labs/04-agents-in-depth/06-a2a/lab-01-connect-the-hr-a2a-agent.md): learners connect the trainer's hosted HR agent to a new front desk agent and trace which questions reach it.
+- [Connect the HR A2A Agent to a Front Desk Agent](../../../labs/04-agents-in-depth/06-a2a/lab-01-connect-the-hr-a2a-agent-standard.md): learners connect the trainer's hosted HR agent to a new front desk agent and trace which questions reach it.
 
 ## Key Topics covered in this module
 

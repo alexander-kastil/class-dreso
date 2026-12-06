@@ -99,8 +99,10 @@ Once a topic ends, the orchestrator decides what comes next. A **No** to a topic
 
 ## Hands-On Demos
 
-- [Identify an Employee Once and Reuse It Across HR Topics](01-demo-topic-global-variable.md): the presenter rebuilds HR Buddy's two topics in CS-HR Buddy, collects the employee's data with prebuilt entities and choices, sets a global variable, and shows the rewards topic detour through the employee questions only until the employee is known.
-- [Build a Device Issue Topic with Custom Entities](02-demo-topic-slot-filling.md) (optional): the presenter creates a closed list and a regex entity, builds a topic that collects a device, an asset tag, and an email address, shows proactive slot filling in the variables panel, and configures what happens after invalid answers.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Identify an Employee Once and Reuse It Across HR Topics](01-topic-global-variable-demo.md) | The presenter rebuilds HR Buddy's two topics in CS-HR Buddy, collects the employee's data with prebuilt entities and choices, sets a global variable, and shows the rewards topic detour through the employee questions only until the employee is known. | Standard |
+| [Build a Device Issue Topic with Custom Entities](02-topic-slot-filling-demo.md) (optional) | The presenter creates a closed list and a regex entity, builds a topic that collects a device, an asset tag, and an email address, shows proactive slot filling in the variables panel, and configures what happens after invalid answers. | Standard |
 
 ## Hands-On Lab
 

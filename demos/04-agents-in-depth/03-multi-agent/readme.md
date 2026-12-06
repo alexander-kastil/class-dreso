@@ -108,12 +108,14 @@ An evaluation's tool use method can't grade a route to a connected or child agen
 
 ## Hands-On Demos
 
-- [Connect Your Travel Specialists Behind One Front Door](01-demo-multi-agent-front-door.md): the presenter builds CS-Business Travel Planner, connects CS-Travel Agent, CS-Health Advisor and CS-Travel Expense Refund, adds a child agent for gym benefits, and traces each question to the agent that answered it.
-- [Route Requests to Child and Connected Agents](02-demo-multi-agent-child-connected.md) (optional): the presenter splits the Grey Logistics IT Help Desk into an account-access child agent and a connected software-licensing agent, traces each route in the activity map, and tests a request that matches no specialist.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Connect Your Travel Specialists Behind One Front Door](01-multi-agent-front-door-standard-demo.md) | The presenter builds CS-Business Travel Planner, connects CS-Travel Agent, CS-Health Advisor and CS-Travel Expense Refund, adds a child agent for gym benefits, and traces each question to the agent that answered it. | Standard |
+| [Route Requests to Child and Connected Agents](02-multi-agent-child-connected-standard-demo.md) (optional) | The presenter splits the Grey Logistics IT Help Desk into an account-access child agent and a connected software-licensing agent, traces each route in the activity map, and tests a request that matches no specialist. | Standard |
 
 ## Hands-On Lab
 
-- [Route Work from a Parent Agent to a Child Agent](../../../labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents.md): learners build a Grey Logistics Help Hub parent that connects their HR Agent as a connected agent and routes basic IT questions to a child agent, sharpen the routing, and compare the two.
+- [Route Work from a Parent Agent to a Child Agent](../../../labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents-standard.md): learners build a Grey Logistics Help Hub parent that connects their HR Agent as a connected agent and routes basic IT questions to a child agent, sharpen the routing, and compare the two.
 
 ## Key Topics covered in this module
 

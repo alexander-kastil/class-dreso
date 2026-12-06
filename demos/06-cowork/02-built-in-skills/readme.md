@@ -72,7 +72,9 @@ Custom skills, uploaded skills, and plugin skills all appear in the same **Plugi
 
 ## Hands-On Demo
 
-- [Produce a Competitive Market Brief](01-demo-cowork-deep-research.md): use Deep Research and Enterprise Search together to survey the market, compare it against Aurora's own positioning, and ship a decision-ready brief.
+| Demo | Description |
+|------|-------------|
+| [Produce a Competitive Market Brief](01-cowork-deep-research-demo.md) | Use Deep Research and Enterprise Search together to survey the market, compare it against Aurora's own positioning, and ship a decision-ready brief. |
 
 ---
 

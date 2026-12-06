@@ -84,12 +84,14 @@ A version pinned on the Foundry side keeps the specialist stable while its owner
 
 ## Hands-On Demos
 
-- [Run a New Hire Background Check Through a Foundry Agent](01-demo-foundry-agent-background-check.md): the presenter builds CS-Compliance Agent on Claude Sonnet 4.6, has it collect and confirm a new hire's details, hands them to the social-profiler-class agent in Microsoft Foundry, and shows the check stop on an invalid email address.
-- [Connect a Foundry Agent to the Help Desk](02-demo-foundry-agent-connect.md) (optional): the presenter enables the Activity Protocol on the Grey Logistics Device Specialist, connects it to the Grey Logistics IT Help Desk, routes a device question to it, and watches a change on the Foundry side reach the help desk.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Run a New Hire Background Check Through a Foundry Agent](01-foundry-agent-background-check-standard-demo.md) | The presenter builds CS-Compliance Agent on Claude Sonnet 4.6, has it collect and confirm a new hire's details, hands them to the social-profiler-class agent in Microsoft Foundry, and shows the check stop on an invalid email address. | Standard |
+| [Connect a Foundry Agent to the Help Desk](02-foundry-agent-connect-standard-demo.md) (optional) | The presenter enables the Activity Protocol on the Grey Logistics Device Specialist, connects it to the Grey Logistics IT Help Desk, routes a device question to it, and watches a change on the Foundry side reach the help desk. | Standard |
 
 ## Hands-On Lab
 
-- [Connect the HR Market Researcher to the HR Agent](../../../labs/04-agents-in-depth/05-connect-foundry-agents/lab-01-connect-the-foundry-agent-to-the-hr-agent.md) (optional): learners publish their Foundry agent for themselves, connect it to the HR Agent, and trace which questions reach it.
+- [Connect the HR Market Researcher to the HR Agent](../../../labs/04-agents-in-depth/05-connect-foundry-agents/lab-01-connect-the-foundry-agent-to-the-hr-agent-standard.md) (optional): learners publish their Foundry agent for themselves, connect it to the HR Agent, and trace which questions reach it.
 
 ## Key Topics covered in this module
 

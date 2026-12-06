@@ -287,4 +287,4 @@ Gut gemacht! Sie haben aus einem Copilot Studio Agent für Microsoft 365 Copilot
 
 > **Tipp:** Mehr zum Erstellen von Declarative Agents für Microsoft 365 Copilot mit Microsoft Copilot Studio finden Sie in [Agent Academy - Recruit - Mission 03: Deploy a Declarative Agent for Microsoft 365 Copilot](https://microsoft.github.io/agent-academy/recruit/03-create-a-declarative-agent-for-M365Copilot/).
 
-Weiter mit [Tools mit Power Platform Connectors definieren](../../03-tools/02-connectors/lab-01-connector-and-flow-tools-de.md).
+Weiter mit [Tools mit Power Platform Connectors definieren](../../03-tools/02-connectors/lab-01-connector-and-flow-tools-standard-de.md).

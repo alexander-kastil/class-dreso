@@ -82,7 +82,9 @@ Control does not stop at the individual. Admins decide whether Cowork is availab
 
 ## Hands-On Demo
 
-- [Turn a Partner Meeting into a Follow-Up Package](01-demo-cowork-mail-follow-up.md): watch the approval gate and risk levels in action as Cowork builds a v1.0 proposal, saves the partner email as a draft, and books the follow-up call through a medium-risk approval.
+| Demo | Description |
+|------|-------------|
+| [Turn a Partner Meeting into a Follow-Up Package](01-cowork-mail-follow-up-demo.md) | Watch the approval gate and risk levels in action as Cowork builds a v1.0 proposal, saves the partner email as a draft, and books the follow-up call through a medium-risk approval. |
 
 ---
 

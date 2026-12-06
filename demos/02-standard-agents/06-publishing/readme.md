@@ -2,7 +2,7 @@
 
 An agent that only answers in the test panel helps nobody. Publishing makes your latest draft the live version, and channels decide where people meet it: in a Teams chat, in Microsoft 365 Copilot, on a SharePoint site, or on a web page. For most internal agents the first channel is Microsoft 365 and Microsoft Teams, because employees already work there and sign in with their Microsoft accounts.
 
-This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Advanced channels such as WhatsApp, mobile apps and Direct Line belong to Using Advanced Channels: WhatsApp, Web & Direct Line, and moving agents between environments to [Publishing, Environments & ALM](../../05-maintaining/03-environments-alm/readme.md).
+This topic explains what publishing does, how the authentication setting decides which channels you can use, and how to reach users in Teams, Microsoft Copilot, SharePoint, and on a website. Moving agents between environments belongs to [Publishing, Environments & ALM](../../05-maintaining/03-publishing-environments-alm/readme.md).
 
 ![Publish registers the agent in the environment; adding the Teams + Microsoft 365 channel and copying the link from the availability options brings it into a chat in Microsoft Teams.](../pptx/images/06-01-publish-to-teams.svg)
 
@@ -69,8 +69,10 @@ Copilot Studio also builds agents that extend Microsoft Copilot Chat directly, o
 
 ## Hands-On Demos
 
-- [Publish CS-HR Buddy to Teams and Microsoft Copilot](01-demo-publishing-microsoft-copilot.md): the presenter turns on Microsoft sign-in and agent connections, publishes CS-HR Buddy to the Microsoft 365 and Microsoft Teams channel, tests it in Teams, shares it with a security group, and rolls out a change with one republish.
-- [Publish the Help Desk Agent to Teams and SharePoint](02-demo-publishing-teams-sharepoint.md) (optional): the presenter publishes the agent, installs it in Teams and finds it in Microsoft Copilot, deploys it to a SharePoint site, republishes a change, and shares it with teammates through the availability options.
+| Demo | Description | Agent type |
+|------|-------------|------------|
+| [Publish CS-HR Buddy to Teams and Microsoft Copilot](01-publishing-microsoft-copilot-demo.md) | The presenter turns on Microsoft sign-in and agent connections, publishes CS-HR Buddy to the Microsoft 365 and Microsoft Teams channel, tests it in Teams, shares it with a security group, and rolls out a change with one republish. | Standard |
+| [Publish the Help Desk Agent to Teams and SharePoint](02-publishing-teams-sharepoint-demo.md) (optional) | The presenter publishes the agent, installs it in Teams and finds it in Microsoft Copilot, deploys it to a SharePoint site, republishes a change, and shares it with teammates through the availability options. | Standard |
 
 ## Hands-On Lab
 

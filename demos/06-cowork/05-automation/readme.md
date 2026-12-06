@@ -108,7 +108,9 @@ Automation removes the repetitive work, and by default it keeps your control ove
 
 ## Hands-On Demo
 
-- [Automate a Weekly Status Report](01-demo-cowork-scheduled-task.md): author a custom skill from a house template, run it once to check the output, then put it on a Friday schedule that still pauses the send for approval.
+| Demo | Description |
+|------|-------------|
+| [Automate a Weekly Status Report](01-cowork-scheduled-task-demo.md) | Author a custom skill from a house template, run it once to check the output, then put it on a Friday schedule that still pauses the send for approval. |
 
 ---
 

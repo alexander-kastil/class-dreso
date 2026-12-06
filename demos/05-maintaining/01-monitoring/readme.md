@@ -29,6 +29,24 @@ The Sessions list leads to the transcript of one conversation with its outcome. 
 
 Sort what you find into two kinds of problem. A runtime failure is the platform or an integration letting the agent down: an authentication error, a timeout, a tool that returned nothing. A quality defect is the agent answering badly with everything working: the wrong tool chosen, an answer grounded in the wrong source, or a refusal where an answer was expected. Runtime failures go to whoever owns the connection or the service; quality defects go back into the agent's instructions, tools or knowledge.
 
+## Answers filtered by responsible AI
+
+A third kind of failure looks like a runtime error and is a policy at work. Copilot Studio checks every generative request twice, when the user's message arrives and again before the agent responds, for harmful content, jailbreak and prompt injection attempts and copyrighted material. A hit stops the response, and each harness reports it differently.
+
+| | Standard agent | Microsoft Copilot harness agent |
+| --- | --- | --- |
+| What the user sees | "The content was filtered due to Responsible AI restrictions." with error code `ContentFiltered`; a generative answers node can also return nothing, with no hint of moderation | Error code `CONTENT_FILTERED`: a content safety policy blocked the request or the response; the agent never says which category triggered it |
+| Where to find the message | The downloaded session transcript, or Application Insights when the agent sends telemetry there | The activity trace of the session; an admin investigates further with its conversation ID |
+| What to change | The moderation level of the agent or of the one generative answers node that needs it | The instructions on the **Build** tab, or the agent's single moderation level |
+
+```kusto
+customEvents
+| where timestamp > ago(7d)
+| where customDimensions contains "ContentFiltered"
+```
+
+Read the message that triggered the filter before you change anything. If it was harmful, the filter did its job and the fix is guidance for users; if it was a legitimate request, lower the level at the narrowest scope that needs it, and remember that on a Copilot harness agent the narrowest scope is the whole agent. Moderation levels, their scopes and the rest of an agent's guardrails are taught in Design Responsible Agents: Principles, Moderation & Disclosure. See [Resolve responsible AI content filter errors](https://learn.microsoft.com/troubleshoot/power-platform/copilot-studio/generative-answers/agent-response-filtered-by-responsible-ai) and [Error codes of Microsoft Copilot harness agents](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/troubleshooting-error-codes).
+
 ## From patterns to evaluation cases
 
 One bad session is an anecdote; the same question failing ten times is a pattern. Download the sessions of a period, group them by the question users asked and the way the agent failed, and keep the groups that repeat. Each group becomes a test case with the response you expected, so the next change to the agent is graded against the questions real users ask.

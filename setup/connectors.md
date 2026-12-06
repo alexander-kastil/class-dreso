@@ -6,8 +6,8 @@ Two labs give an agent tools that call apps hosted for the class in Azure, so pa
 
 | App | Address | Lab | What the agent uses |
 | --- | --- | --- | --- |
-| HR Service API (REST) | `https://lab-hr-service.azurewebsites.net` | [Call a Hosted REST API from an Agent](../labs/03-tools/04-rest-api/lab-01-call-a-secured-rest-api.md) | A Power Platform custom connector imported from [hr-service-swagger.json](../labs/03-tools/04-rest-api/hr-service-swagger.json), with four operations on a candidate list: `getCandidates`, `getCandidate`, `addCandidate` and `removeCandidate` |
-| HR MCP Server | `https://lab-human-resource-mcp.azurewebsites.net` | Give an Agent MCP Tools on the Hosted Server | An MCP tool in Copilot Studio that discovers six tools at runtime: `list_employees`, `search_employees`, `add_employee`, `update_employee`, `remove_employee` and `assign_shift` |
+| HR Service API (REST) | `https://lab-hr-service.azurewebsites.net` | [Call a Hosted REST API from an Agent](../labs/03-tools/04-rest-api/lab-01-call-a-secured-rest-api-standard.md) | A Power Platform custom connector imported from [hr-service-swagger.json](../labs/03-tools/04-rest-api/hr-service-swagger.json), with four operations on a candidate list: `getCandidates`, `getCandidate`, `addCandidate` and `removeCandidate` |
+| HR MCP Server | `https://lab-human-resource-mcp.azurewebsites.net` | [Give an Agent MCP Tools on the Hosted Server](../labs/03-tools/06-own-mcp-server/lab-01-give-an-agent-mcp-tools-standard.md) | An MCP tool in Copilot Studio that discovers six tools at runtime: `list_employees`, `search_employees`, `add_employee`, `update_employee`, `remove_employee` and `assign_shift` |
 
 ## What IT checks
 

@@ -254,4 +254,4 @@ Well done! You were able to consume an external connector from a Copilot Studio 
 
 > **Tip:** To learn more about creating Declarative Agents for Microsoft 365 Copilot with Microsoft Copilot Studio, you can refer to [Agent Academy - Recruit - Mission 03: Deploy a Declarative Agent for Microsoft 365 Copilot](https://microsoft.github.io/agent-academy/recruit/03-create-a-declarative-agent-for-M365Copilot/).
 
-Continue with [Define Tools with Power Platform Connectors](../../03-tools/02-connectors/lab-01-connector-and-flow-tools.md).
+Continue with [Define Tools with Power Platform Connectors](../../03-tools/02-connectors/lab-01-connector-and-flow-tools-standard.md).

@@ -32,8 +32,8 @@ You then publish and maintain what you build: environments and solutions, Micros
 | --- | --- |
 | [Module 1:Introduction to Copilot Cowork & Copilot Studio](demos/01-intro/readme.md) | 3 |
 | [Module 3: Copilot Studio Basics](demos/02-standard-agents/readme.md) | 6 |
-| [Module 4: Extending Copilot Studio Agents with Tools](demos/03-tools/readme.md) | 6 |
-| [Module 5: Autonomous & Multi-Agent Copilot Studio Agents](demos/04-agents-in-depth/readme.md) | 5 |
+| [Module 4: Extending Copilot Studio Agents with Tools](demos/03-tools/readme.md) | 11 |
+| [Module 5: Autonomous & Multi-Agent Copilot Studio Agents](demos/04-agents-in-depth/readme.md) | 6 |
 | [Module 6: Publishing & Maintaining Copilot Studio Agents](demos/05-maintaining/readme.md) | 5 |
 | [Module 2: Microsoft 365 Copilot Cowork](demos/06-cowork/readme.md) | 7 |
 
@@ -54,8 +54,8 @@ You then publish and maintain what you build: environments and solutions, Micros
 | 13:45 to 14:15 | [Lab: Publish the HR Agent to Teams and Microsoft 365 Copilot](labs/02-standard-agents/06-publishing/lab-01-publish-to-teams-and-copilot.md) | lab |
 | 14:15 to 14:30 | Break | break |
 | 14:30 to 16:10 | Module 4 (theory) | theory |
-| 16:10 to 16:20 | [Lab: Invoke Prompts from a Copilot Studio Agent](labs/03-tools/01-prompts/lab-01-build-a-prompt-tool.md) | lab |
-| 16:20 to 16:35 | [Lab: Define Tools with Power Platform Connectors](labs/03-tools/02-connectors/lab-01-connector-and-flow-tools.md) | lab |
+| 16:10 to 16:20 | [Lab: Invoke Prompts from a Copilot Studio Agent](labs/03-tools/01-prompts/lab-01-build-a-prompt-tool-standard.md) | lab |
+| 16:20 to 16:35 | [Lab: Define Tools with Power Platform Connectors](labs/03-tools/02-connectors/lab-01-connector-and-flow-tools-standard.md) | lab |
 
 ### Day 2: Integrations, Advanced Agents & Testing
 
@@ -63,21 +63,21 @@ You then publish and maintain what you build: environments and solutions, Micros
 | --- | --- | --- |
 | 09:00 to 10:10 | Module 4 continued (theory) | theory |
 | 10:10 to 10:25 | Break | break |
-| 10:25 to 11:15 | [Lab: Call a Secured REST API from an Agent](labs/03-tools/04-rest-api/lab-01-call-a-secured-rest-api.md) | lab |
-| 11:15 to 11:55 | Lab: Give an Agent MCP Tools | lab |
+| 10:25 to 11:15 | [Lab: Call a Secured REST API from an Agent](labs/03-tools/04-rest-api/lab-01-call-a-secured-rest-api-standard.md) | lab |
+| 11:15 to 11:55 | [Lab: Give an Agent MCP Tools](labs/03-tools/06-own-mcp-server/lab-01-give-an-agent-mcp-tools-standard.md) | lab |
 | 11:55 to 12:55 | Lunch | lunch |
 | 12:55 to 14:05 | Module 5 (theory) | theory |
 | 14:05 to 14:20 | Break | break |
-| 14:20 to 15:00 | [Lab: Create an Autonomous Agent](labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent.md) | lab |
-| 15:00 to 15:20 | [Lab: Recommend a Supplier with a Deep Reasoning Agent](labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation.md) | lab |
-| 15:20 to 15:30 | [Lab: Route Work from a Parent Agent to a Child Agent](labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents.md) | lab |
+| 14:20 to 15:00 | [Lab: Create an Autonomous Agent](labs/04-agents-in-depth/01-autonomous-agents/lab-01-create-an-autonomous-agent-standard.md) | lab |
+| 15:00 to 15:20 | [Lab: Recommend a Supplier with a Deep Reasoning Agent](labs/04-agents-in-depth/02-deep-reasoning/lab-01-supplier-recommendation-standard.md) | lab |
+| 15:20 to 15:30 | [Lab: Route Work from a Parent Agent to a Child Agent](labs/04-agents-in-depth/03-multi-agent/lab-01-parent-and-child-agents-standard.md) | lab |
 | 15:30 to 16:35 | Module 6 (theory) | theory |
 
 ### Day 3: Operations & Cowork
 
 | Time | Item | Type |
 | --- | --- | --- |
-| 09:00 to 09:25 | [Lab: Evaluate a Standard Agent with Test Sets](labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent.md) | lab |
+| 09:00 to 09:25 | [Lab: Evaluate a Standard Agent with Test Sets](labs/05-maintaining/02-evaluations/lab-01-evaluate-the-hr-agent-standard.md) | lab |
 | 09:25 to 09:35 | Module 7 (theory) | theory |
 | 09:35 to 10:30 | Module 2 (theory) | theory |
 | 10:30 to 10:45 | Break | break |

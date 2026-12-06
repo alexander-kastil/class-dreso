@@ -1,6 +1,6 @@
 # Foundry Project for the Foundry Agent Labs
 
-The optional labs [Build an HR Market Researcher with a Toolbox in Microsoft Foundry](../labs/04-agents-in-depth/04-foundry-agents/lab-01-create-a-foundry-agent-with-a-toolbox.md) and [Connect the HR Market Researcher to the HR Agent](../labs/04-agents-in-depth/05-connect-foundry-agents/lab-01-connect-the-foundry-agent-to-the-hr-agent.md) build in one shared Microsoft Foundry project. Participants work only in the Foundry portal and in Copilot Studio; nothing runs on their machines.
+The optional labs [Build an HR Market Researcher with a Toolbox in Microsoft Foundry](../labs/04-agents-in-depth/04-foundry-agents/lab-01-create-a-foundry-agent-with-a-toolbox.md) and [Connect the HR Market Researcher to the HR Agent](../labs/04-agents-in-depth/05-connect-foundry-agents/lab-01-connect-the-foundry-agent-to-the-hr-agent-standard.md) build in one shared Microsoft Foundry project. Participants work only in the Foundry portal and in Copilot Studio; nothing runs on their machines.
 
 ## What to Build
 

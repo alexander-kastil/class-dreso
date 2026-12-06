@@ -151,7 +151,9 @@ The agent optimizer (preview) takes the next step: it tunes the instructions, sk
 
 ## Hands-On Demo
 
-- [Create a Device Specialist Agent in Microsoft Foundry](01-demo-foundry-agent-create.md): the presenter creates the Grey Logistics Device Specialist prompt agent in the Foundry portal, tests it in the playground, pins a version, and calls its endpoint from the command line.
+| Demo | Description |
+|------|-------------|
+| [Create a Device Specialist Agent in Microsoft Foundry](01-foundry-agent-create-demo.md) | The presenter creates the Grey Logistics Device Specialist prompt agent in the Foundry portal, tests it in the playground, pins a version, and calls its endpoint from the command line. |
 
 ## Hands-On Lab
 
