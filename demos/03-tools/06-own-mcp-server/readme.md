@@ -63,3 +63,4 @@ Check that an answer really came from the server. When a reply names people or d
 ## Hands-On Lab
 
 - [Give an Agent MCP Tools on the Hosted Server](../../../labs/03-tools/06-own-mcp-server/lab-01-give-an-agent-mcp-tools-standard.md): learners give their HR Agent the HR MCP server deployed for the class, connect per user, test its six tools, and publish the HR Agent to Microsoft 365 Copilot.
+- [Answer Country Questions with a Published MCP Connector](../../../labs/03-tools/06-own-mcp-server/lab-02-answer-country-questions-with-an-mcp-connector-standard.md): learners add the Countries MCP connector, whose C# custom code is the MCP server, to a new Country Explorer agent, test its six tools one by one, chain three of them in one question, and see how the agent handles requests beyond the script's limits.
