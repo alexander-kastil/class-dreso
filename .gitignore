@@ -1,2 +1,4 @@
 tasks/
 .time/
+bin/
+obj/
