@@ -9,6 +9,7 @@
 - The MCP demos of module 03 cover elicitation and tasks, MCP apps and the food catalog MCP server, with the food catalog server's new elicitation on `submit_demand` and `run_reorder_check` task tool.
 - Module 5 gets demos for monitoring sessions and for Agent 365 cost, 10 minutes each, and the demo guide lists the M365 admin links for quick navigation.
 - The agent flow lab of module 3 writes its result to a SharePoint list, and participants get the list schema and how to create it.
+- A 25-minute lab in the MCP connector topic of module 3 answers country questions with the Countries MCP connector (`labs/03-tools/06-own-mcp-server/lab-02-answer-country-questions-with-an-mcp-connector-standard.md`), built around the connector script the owner supplied.
 
 ### Changed
 

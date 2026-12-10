@@ -9,6 +9,7 @@ The step-by-step connection of a Standard agent to Teams, Microsoft 365 Copilot,
 - The publish action, the draft and the live version, and the publish dialog of a Copilot harness agent
 - Authentication options per harness and the channels each harness can reach
 - Availability options and the submission to the organization's catalog
+- The security policy template an admin applies when activating an agent: custom Microsoft Entra policies and the default protections of Entra, Purview, Defender and SharePoint
 - PowerPlatform Admin Center & Architecture: the admin control plane, Dataverse, and how tenants, environments, and security roles relate
 - Environment types (default, developer, sandbox, production) and an environment strategy for dev, test, and production
 - What each harness needs from its environment: Dataverse, early release, managed environments
@@ -57,6 +58,37 @@ With Microsoft authentication, the **Channels** page of a Standard agent offers 
 Publishing makes an agent available, and a separate step puts it in front of people. In Teams and Microsoft 365 Copilot the agent first reaches you and the people you share it with. **Availability options** lead to **Show to everyone in my org** and **Submit to org catalog**, which sends the agent to an administrator for approval.
 
 That approval happens in the Microsoft 365 admin center, where every agent of the tenant is listed with its owner, its users and its state. [Find Every Agent in the Agent Registry](../04-agent-registry/readme.md) follows the request from there.
+
+## Apply a security policy when the agent is activated
+
+When an admin activates an agent in the Microsoft 365 admin center, for example after approving a catalog submission or uploading an agent package, the **Review Security policy** step asks for an Agent 365 policy template. A template bundles policies and protections from Microsoft Entra, Microsoft Purview, Microsoft Defender and SharePoint Online, so one choice governs the agent from its first day. Microsoft ships two default templates, one for all agents except AI teammates and one for AI teammates (Frontier preview), and admins add their own under **Agents** > **Settings** > **Templates**. A template applies only to new activations: editing it later leaves agents that are already approved unchanged.
+
+The page has two parts: **Custom** policies the admin chooses for this agent, and **Default** protections that come with every template.
+
+### Custom: Entra policies chosen per agent
+
+![The Custom section of Review Security policy: the template dropdown and three Microsoft Entra protections to tick, Conditional Access, Access Package and Custom Security Attribute, each configured in Entra first, with an Add role button where the admin lacks the Attribute Assignment Administrator role.](_images/agent-365-security-policy-custom.png)
+
+| Policy | What it controls |
+| --- | --- |
+| Conditional Access | The conditions under which the agent may sign in at all, such as sign-in risk, with grant or block controls |
+| Access Package | The access rights the agent gets, bundled with their own approval and expiry rules |
+| Custom Security Attribute | Organization-defined attributes on the agent identity that drive fine-grained access control |
+
+Each policy is created in the Microsoft Entra admin center first, and a Conditional Access policy appears here only when it targets at least one agent identity. Custom policies apply to agents that authenticate with their Microsoft Entra Agent ID; an agent that signs in another way carries the policy without enforcing it at runtime. Roles decide who can tick what: an AI Administrator can apply access packages, but Conditional Access and custom security attributes need more privileges, and custom security attributes need the **Attribute Assignment Administrator** role, which the **Add role** button assigns.
+
+### Default: protections managed in their own platform
+
+![The Default section lists the protections every template carries: Identity Protection, Network Visibility and Lifecycle Management for Agents from Microsoft Entra; Purview Audit, sensitive information detection (DSPM) and the AI compliance assessment from Microsoft Purview; investigation, advanced hunting and real-time protection from Microsoft Defender; and Restrict content discovery for SharePoint and OneDrive.](_images/agent-365-security-policy-default.png)
+
+| Platform | Default protections | What they do |
+| --- | --- | --- |
+| Microsoft Entra | Identity Protection, Network Visibility, Lifecycle Management for Agents | Flag anomalous agent activity, show which external resources an agent reaches, govern Agent IDs with lifecycle policies |
+| Microsoft Purview | Purview Audit, sensitive information detection (DSPM) in AI interaction, Purview AI compliance assessment | Log every activity, guard against data leaks and oversharing, monitor agents for compliance gaps |
+| Microsoft Defender | Investigation and advanced hunting, real-time protection for Agent 365 (preview) | Alert on and investigate agent activity, block suspicious activity at runtime |
+| SharePoint Online and OneDrive | Restrict content discovery | Keep Copilot and declarative agents away from chosen SharePoint sites and their content |
+
+Default protections are locked in the template and are switched on in their own platform, never on this page, which warns that each one may not be enabled yet. Check each in its admin center before you rely on it: restricting content discovery, for example, is set in the SharePoint admin center and needs a Microsoft 365 Copilot license. See [Policy templates](https://learn.microsoft.com/microsoft-agent-365/admin/policy-template).
 
 ![The Power Platform Admin Center creates environments, assigns security and applies policies for a tenant with default, managed developer, sandbox and production environments. Inside an environment, Dataverse stores the default solution, a custom preferred solution with its own publisher and prefix, environment variables and in-product pipelines.](../pptx/images/01-01-environments-admin-center.svg)
 
@@ -167,6 +199,7 @@ Without ALM, promoting an agent means rebuilding it by hand and hoping nothing d
 - [Publication channels (Microsoft Copilot harness)](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/publication-channels-overview)
 - [Publish an agent to Microsoft Teams](https://learn.microsoft.com/microsoft-copilot-studio/publication-add-bot-to-microsoft-teams)
 - [Configure user authentication](https://learn.microsoft.com/microsoft-copilot-studio/configuration-end-user-authentication)
+- [Agent 365 policy templates](https://learn.microsoft.com/microsoft-agent-365/admin/policy-template)
 - [Harnesses overview](https://learn.microsoft.com/microsoft-copilot-studio/harnesses-overview)
 - [Deprecation of unmanaged developer environments and the Power Apps Developer Plan](https://learn.microsoft.com/power-platform/important-changes-coming#deprecation-of-unmanaged-developer-environments-and-the-power-apps-developer-plan)
 - [Environments overview](https://learn.microsoft.com/power-platform/admin/environments-overview)
