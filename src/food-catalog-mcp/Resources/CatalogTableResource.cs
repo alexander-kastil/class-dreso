@@ -12,6 +12,6 @@ namespace FoodCatalogMcp
     {
         [McpServerResource(UriTemplate = "ui://food-catalog/food-catalog.html", Name = "food-catalog", MimeType = McpApps.HtmlMimeType)]
         public static Task<string> Read(IWebHostEnvironment env) =>
-            File.ReadAllTextAsync(Path.Combine(env.WebRootPath ?? Path.Combine(env.ContentRootPath, "wwwroot"), "widgets", "food-catalog.html"));
+            File.ReadAllTextAsync(Path.Combine(env.ContentRootPath, "MCPAppsUI", "food-catalog.html"));
     }
 }

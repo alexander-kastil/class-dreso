@@ -11,7 +11,7 @@ namespace FoodCatalogMcp
     internal class DemandFormResource
     {
         public static Task<string> ReadHtml(IWebHostEnvironment env) =>
-            File.ReadAllTextAsync(Path.Combine(env.WebRootPath ?? Path.Combine(env.ContentRootPath, "wwwroot"), "widgets", "demand-form.html"));
+            File.ReadAllTextAsync(Path.Combine(env.ContentRootPath, "MCPAppsUI", "demand-form.html"));
 
         [McpServerResource(UriTemplate = "ui://food-catalog/demand-form.html", Name = "demand-form", MimeType = McpApps.HtmlMimeType)]
         public static Task<string> Read(IWebHostEnvironment env) => ReadHtml(env);

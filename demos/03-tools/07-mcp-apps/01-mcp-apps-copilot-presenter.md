@@ -21,4 +21,3 @@ I want to submit demand.
 ```
 
 5. Compare the form with the Adaptive Card in the [Submit Demand](https://copilotstudio.microsoft.com/environments/Default-d92b247e-90e0-4469-a129-6a32866c0d0a/bots/5c717ca7-72cd-f111-a05a-7c1e528616d5/adaptive/2e243885-ae3c-4c26-a48b-3b5ee5eef410) topic
-6. Open the form in Microsoft 365 Copilot

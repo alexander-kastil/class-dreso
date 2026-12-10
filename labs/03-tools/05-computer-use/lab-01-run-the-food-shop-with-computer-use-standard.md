@@ -22,7 +22,7 @@ Duration: about 65 minutes.
 - The hosted browser (preview) as the machine, which the tool selects with a ready connection when your environment offers it, or a Windows machine registered in Power Automate with **Enable for computer use** turned on.
 - The class food shop open in your browser: `https://white-grass-0564e2203.3.azurestaticapps.net/food/catalog`.
 
-> **Note:** The food shop is the Angular app in [src/food-shop](../../../src/food-shop), and its catalog data comes from the .NET service in [src/food-catalog-service](../../../src/food-catalog-service). Both are deployed for the class: the shop as the Static Web App `lab-food-shop` in `rg-cowork-copilot-studio` (`https://white-grass-0564e2203.3.azurestaticapps.net`), the catalog as the Web App `lab-food-catalog-service` in `rg-copilot-studio` (`https://lab-food-catalog-service.azurewebsites.net/food`). All learners share one catalog, so stock values change while you work.
+> **Note:** The food shop is the Angular app in [src/food-shop](../../../src/food-shop), and its catalog data comes from the .NET service in [src/food-catalog-mcp](../../../src/food-catalog-mcp). Both are deployed for the class: the shop as the Static Web App `lab-food-shop` in `rg-cowork-copilot-studio` (`https://white-grass-0564e2203.3.azurestaticapps.net`), the catalog as the Web App `lab-food-catalog-service` in `rg-copilot-studio` (`https://lab-food-catalog-service.azurewebsites.net/food`). All learners share one catalog, so stock values change while you work.
 
 ## Exercise 1: Create the shop assistant
 

@@ -99,7 +99,7 @@ When an API or a connector exists, use it: it is faster, cheaper per call, and e
 
 - [Run a Food Shop Back Office with Computer Use](../../../labs/03-tools/05-computer-use/lab-01-run-the-food-shop-with-computer-use-standard.md): the learner builds a shop assistant with three computer use tools that read the stock list, change the stock of a dish on its edit page, and place an order through the checkout of the class food shop.
 
-> **Note:** The class food shop is the Angular app in [src/food-shop](../../../src/food-shop) with the .NET catalog service in [src/food-catalog-service](../../../src/food-catalog-service), deployed as the Static Web App `lab-food-shop` (`https://white-grass-0564e2203.3.azurestaticapps.net`) in `rg-cowork-copilot-studio` and the Web App `lab-food-catalog-service` in `rg-copilot-studio`.
+> **Note:** The class food shop is the Angular app in [src/food-shop](../../../src/food-shop) with the .NET catalog service in [src/food-catalog-mcp](../../../src/food-catalog-mcp), deployed as the Static Web App `lab-food-shop` (`https://white-grass-0564e2203.3.azurestaticapps.net`) in `rg-cowork-copilot-studio` and the Web App `lab-food-catalog-service` in `rg-copilot-studio`.
 
 ## Key Topics covered in this module
 

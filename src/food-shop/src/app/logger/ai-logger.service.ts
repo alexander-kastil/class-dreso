@@ -20,7 +20,7 @@ export class AILoggerService implements OnDestroy {
   }
 
   static loggingEnabled(): boolean {
-    return true;
+    return environment.features.logging;
   }
 
   static initAppInsights() {

@@ -1,12 +1,12 @@
 # Organizing Work with Projects
 
-> **Generally available**: part of [Getting Started with Cowork](../01-intro/readme.md). Last checked against Microsoft Learn on 2026-11-05.
+> **Generally available**: part of [Getting Started with Cowork](../01-intro/readme.md). Last checked against Microsoft Learn and the live UI on 2026-12-10.
 
-The earlier topics covered what Cowork does in one task and the skills it brings to that task. Real work rarely fits in one task: a quarter close, a product launch or a recurring report runs over many conversations that share the same audience, the same terms and the same source files. A project keeps those tasks, their instructions, their context and the files they produce together, so every new task starts where the last one left off.
+The earlier topics covered what Cowork does in one task and the skills it brings to that task. Real work rarely fits in one task: a quarter close, a product launch or a recurring report runs over many conversations that share the same audience, the same terms and the same source files. A project keeps those tasks, their rules, their context and the files they produce together, so every new task starts where the last one left off.
 
 ## What a Project Holds
 
-A project is a named workspace inside Cowork that groups related tasks. You start tasks from it, return to its earlier chats and review the files those tasks produced. Projects are private to the person who creates them: a colleague never sees your project, its instructions or its outputs.
+A project is a named workspace in Microsoft 365 Copilot that groups related chats and tasks, in Chat as well as in Cowork. You start tasks from it, return to its earlier chats and review the files those tasks produced. Projects are private to the person who creates them: a colleague never sees your project, its context or its outputs.
 
 The project page organizes the work in three tabs:
 
@@ -18,41 +18,43 @@ The project page organizes the work in three tabs:
 
 ![A Q3 Close project holds its instructions, the Recent tasks, the Outputs files and the Project context; a new task started from the project page inherits the instructions and the available context, and its file lands in Outputs.](../pptx/images/04-01-what-a-project-holds.svg)
 
-To work with projects, set the **Chat / Cowork** toggle in Microsoft 365 Copilot to **Cowork**. In the left navigation, expand **Projects** and select a project's name to see its tasks. **Back to Projects** (or **View all projects**, where your layout shows it) opens the projects page, where **Search projects** finds a project by name and the **Active** and **Archived** tabs split current work from finished work. Frontier users may see a different set of tabs at the top of the navigation.
+Projects work in Chat and in Cowork. With the **Home** tab selected at the top of the left navigation, expand **Projects** and select a project's name to see its chats and tasks, or select **View project** to open its page; the list is the same whether the composer is set to **Chat** or **Cowork**. **Back to Projects** (or **View all projects**, where your layout shows it) opens the projects page, where **Search projects** finds a project by name and the **Active** and **Archived** tabs split current work from finished work. Frontier users may see a different set of tabs at the top of the navigation.
 
 ---
 
 ## Create a Project and Start Its First Task
 
-Create a project for a piece of work that will take more than one task, such as preparing a launch or writing a recurring status report. Hover the **Projects** heading in the left navigation, select the **+** that appears, enter a **Project name** in the **New project** dialog, choose a color and select **Create**. Cowork opens the new project, ready for its instructions and its first task. When you have no projects yet, the same dialog opens from **Add project here**.
+Create a project for a piece of work that will take more than one task, such as preparing a launch or writing a recurring status report. Hover the **Projects** heading in the left navigation, select the **+** that appears, enter a **Project name** in the **New project** dialog, choose a color and select **Create**. Copilot opens the new project, ready for its rules file and its first task. When you have no projects yet, the same dialog opens from **Add project here**.
 
-Start every task of the project from the project page, so it belongs to the project from its first message. Type the request into the project's chat input and send it: Cowork starts the task with the project's instructions and the context available to it. To start the next task, return to the project page and enter a new request.
+Start every task of the project from the project page, so it belongs to the project from its first message. Type the request into **Ask about this project**, set its toggle to **Chat** or **Cowork** and send it: Copilot starts the task with the project's rules file and the other context available to it. To start the next task, return to the project page and enter a new request.
 
 Two shortcuts create a project from work already under way. Inside a project, the **...** menu offers **New**. On a task, the **...** menu offers **Move to project** > **New project...**, which creates the project and moves the task into it in one step.
 
 ---
 
-## Project Instructions Take Precedence
+## Carry the Project's Rules in Its Context
 
-Project instructions tell Cowork how to work on this one project: the audience of its reports, the format to use, the terms to keep consistent. Open the project's **More actions** menu, select **Edit instructions**, enter the text and select **Save**. If the editor reports that the instructions exceed the limit, shorten them before you save.
+Microsoft Learn still documents project instructions, set with **Edit instructions** in the project's **More actions** menu, and the project's delete dialog still mentions project-level custom instructions. In the live UI checked on 2026-12-10, that menu offers only **Edit project**, **Archive** and **Delete**, and no project page shows an instructions editor. What carries the facts of one piece of work today is a rules file in the project's context: at the start of a task, Cowork checks the project's settings, finds the file and reads it before it builds anything.
 
-The instructions apply to every later interaction inside the project, and they take precedence over your global Cowork or chat instructions. Your personal instructions on the **Preferences** tab of the **Customize** page still describe how you like to work in general; the project's instructions win wherever the two disagree. That gives three layers that each answer a different question:
+Write the rules as a short document: the audience of the project's reports, the format to use, the terms to keep consistent. Open the project's **Project context** tab, select **Upload files** (or **Add to project context**, the **+**) and pick the document; it is listed with the subtitle "File · Now". In a test run, a task started from the project page opened with "The project has a rules document; let me read it before building", read the file and followed all four of its rules although the prompt named none of them.
+
+Your personal instructions, set with **Edit** beside **Customize instructions for Cowork** on the **Cowork** tab of the **Plugins** page, still describe how you like to work in general. That gives three layers that each answer a different question:
 
 | Layer | Where you set it | Scope |
 | --- | --- | --- |
-| Personal instructions | **Customize** > **Preferences** | Every Cowork task you run |
-| Project instructions | Project **More actions** > **Edit instructions** | Every task inside that project, ahead of personal instructions |
+| Personal instructions | **Plugins** > **Cowork** > **Customize instructions for Cowork** > **Edit** | Every Cowork task you run |
+| Project rules file | Project **Project context** > **Upload files** | Every task started inside that project |
 | Skill | A `SKILL.md` in OneDrive or a plugin | Any task whose request matches the skill's description |
 
 ![Personal instructions apply to every Cowork task, project instructions apply to every task inside one project and take precedence over the personal ones, and a skill loads in any task whose request matches its description; a task started in the Q3 Close project gets all three.](../pptx/images/04-02-instruction-layers.svg)
 
-A skill carries a repeatable procedure across all your work, while project instructions carry the facts of one piece of work. A weekly-report skill knows the house format; the Q3 Close project knows that this quarter's reports go to the Nordic leadership team and call the region "Northern Europe".
+A skill carries a repeatable procedure across all your work, while the project's rules file carries the facts of one piece of work. A weekly-report skill knows the house format; the Q3 Close project knows that this quarter's reports go to the Nordic leadership team and call the region "Northern Europe".
 
 ---
 
 ## Bring Existing Chats into a Project
 
-Work often starts before anyone creates a project for it. Open an active project and select the **+** beside the search icon on the **Recent** tab (tooltip **Add existing chats**); an empty project shows the link **add from existing** instead. Pick the chats to add, using **Search chats and tasks** or **Load older chats** to find older ones, and select **Add**. The chats appear in the project's task list.
+Work often starts before anyone creates a project for it. Open an active project and select the **+** beside the search icon on the **Recent** tab (tooltip **Add existing chats**); an empty project shows "No chats or tasks yet" with the link **Add existing chats** instead. In the **Add chats to** dialog, find the chats with **Search chats and tasks**, select them and select **Add**. The chats appear in the project's task list.
 
 A chat belongs to one project at a time: a chat that is already in another project is not selectable in the picker. Drag a chat from one project to another to move it, or select **...** on a task and **Move to projects**. To take a task out again, open its **...** menu on the **Recent** tab and select **Remove from project**, which applies at once. Removing a task does not delete its conversation, and you can still open it from **Recent**.
 
@@ -68,9 +70,9 @@ A chat belongs to one project at a time: a chat that is already in another proje
 
 ## Keep Projects Tidy
 
-To change how a project appears, open **More actions** > **Edit project**, change the name or the color and select **Save**. This changes nothing about how Cowork works on the project; use **Edit instructions** for that.
+To change how a project appears, open **More actions** > **Edit project**, change the name or the color and select **Save**. This changes nothing about how Cowork works on the project; the rules file in **Project context** decides that.
 
-When a piece of work is done, open **More actions** > **Archive** and confirm with **Archive**. The project moves to the **Archived** tab of the projects page and disappears from the navigation, with its tasks and outputs intact. To bring it back, open it from **Archived**, open **More actions** and select **Restore**: the project returns to **Active**.
+When a piece of work is done, open **More actions** > **Archive** and confirm with **Archive**. The project moves to the **Archived** tab of the projects page and disappears from the navigation, with its tasks and outputs intact. To bring it back, open it from **Archived**, open **More actions** and select **Restore**: the project returns to **Active**. **Delete** in the same menu removes the project and its task conversations for good; the files it referenced and everything its tasks created stay in your OneDrive.
 
 ---
 
@@ -78,7 +80,7 @@ When a piece of work is done, open **More actions** > **Archive** and confirm wi
 
 | Demo | Description |
 |------|-------------|
-| [Run the Q3 Close as a Project](01-cowork-project-demo.md) | Create a Q3 Close project with instructions for the Nordic leadership audience, move the Q3 review deck chat into it, start a new task from the project page and find its file under **Outputs**. |
+| [Run the Q3 Close as a Project](01-cowork-project-demo.md) | Create a Q3 Close project with a rules file for the Nordic leadership audience, move the Q3 review deck chat into it, start a new task from the project page and find its file under **Outputs**. |
 
 ## Where to Go Next
 
@@ -87,7 +89,7 @@ When a piece of work is done, open **More actions** > **Archive** and confirm wi
 
 ## Links & Resources
 
-- [Use projects in Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-projects)
+- [Use projects in Copilot Cowork and Chat](https://learn.microsoft.com/en-us/copilot/cowork/cowork-projects)
 - [Custom instructions in Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-customize#custom-instructions-in-cowork)
 - [Use Cowork](https://learn.microsoft.com/en-us/copilot/cowork/use-cowork)
 - [Cowork common questions](https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq)

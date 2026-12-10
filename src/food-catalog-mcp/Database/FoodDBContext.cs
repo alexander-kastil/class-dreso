@@ -22,7 +22,7 @@ namespace FoodApi
                 MinStock = 6,
                 Price = 18m,
                 Description = "A paper-thin veal cutlet, breaded and fried until golden; served with lemon.",
-                PictureUrl = imgBaseUrl + "wiener-schnitzel.jpg"
+                PictureUrl = imgBaseUrl + "schnitzel.jpg"
             });
             list.Add(new FoodItem
             {
@@ -42,7 +42,7 @@ namespace FoodApi
                 MinStock = 5,
                 Price = 9m,
                 Description = "Fluffy shredded pancake, caramelized and served with fruit compote — a classic Austrian dessert.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "kaiserschmarrn.jpg"
             });
             list.Add(new FoodItem
             {
@@ -52,7 +52,7 @@ namespace FoodApi
                 MinStock = 5,
                 Price = 10m,
                 Description = "Bavarian white sausages with pretzel and sweet mustard — a regional breakfast favorite.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "weisswurst-mit-brezn.jpg"
             });
             list.Add(new FoodItem
             {
@@ -62,7 +62,7 @@ namespace FoodApi
                 MinStock = 3,
                 Price = 19m,
                 Description = "Roasted pork knuckle with dumplings and sauerkraut — rich, crispy and traditional.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "schweinshaxe-mit-kraut.jpg"
             });
             list.Add(new FoodItem
             {
@@ -72,7 +72,7 @@ namespace FoodApi
                 MinStock = 6,
                 Price = 9m,
                 Description = "Classic Neapolitan pizza with simple tomato, mozzarella and fresh basil.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "pizza.jpg"
             });
             list.Add(new FoodItem
             {
@@ -82,7 +82,7 @@ namespace FoodApi
                 MinStock = 4,
                 Price = 7m,
                 Description = "Crispy fried rice balls filled with ragù, peas and mozzarella — a Sicilian snack.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "arancini-napoletana.jpg"
             });
             list.Add(new FoodItem
             {
@@ -92,7 +92,7 @@ namespace FoodApi
                 MinStock = 4,
                 Price = 10m,
                 Description = "A spicy Thai stir-fry with holy basil, garlic and chilies; often served with a fried egg.",
-                PictureUrl = imgBaseUrl + "pad-ka-prao.jpg"
+                PictureUrl = imgBaseUrl + "pad-kra-pao.png"
             });
             list.Add(new FoodItem
             {
@@ -102,7 +102,7 @@ namespace FoodApi
                 MinStock = 4,
                 Price = 13m,
                 Description = "Fragrant Thai green curry with fresh herbs, chilies and coconut milk.",
-                PictureUrl = imgBaseUrl + "blind-image.jpg"
+                PictureUrl = imgBaseUrl + "green-curry.jpg"
             });
             modelBuilder.Entity<FoodItem>()
                 .Property(food => food.Price)

@@ -55,7 +55,15 @@ That closes the loop with [Agent Evaluation: Test Sets & Test Methods](../02-eva
 
 ## Application Insights
 
-The Monitor tab answers questions about one agent. When you need custom queries, alerts, retention beyond 28 days or one place for many agents, export telemetry to Application Insights. Copilot Studio offers two routes.
+The Monitor tab answers questions about one agent, for a limited time. Connecting Application Insights adds what the built-in views cannot do:
+
+- **Longer history.** The Monitor tab keeps session details and transcripts for only 28 days. Application Insights keeps them for as long as you set its retention to.
+- **Your own queries and alerts.** You query the telemetry with KQL and get an alert when errors or blocked answers spike, for example with the `ContentFiltered` query in [Answers filtered by responsible AI](#answers-filtered-by-responsible-ai).
+- **Finding blocked answers.** For a Standard agent, Application Insights is one of the two places that show which message triggered the content filter; the other is the session transcript, which you have to download.
+- **Custom events.** Your topics can log telemetry events of their own, which land in the `customEvents` table next to the built-in events.
+- **Several agents in one place.** The Monitor tab shows one agent at a time; a single Application Insights resource collects the telemetry of many agents.
+
+Copilot Studio offers two routes to connect it.
 
 | | Agent-level telemetry | Environment-level telemetry (preview) |
 | --- | --- | --- |

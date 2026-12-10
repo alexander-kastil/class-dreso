@@ -96,6 +96,8 @@ if (app.Environment.IsDevelopment())
 app.MapOpenApi();
 app.MapScalarApiReference("/", options => options.WithTitle(cfg.App.Title));
 
+app.UseStaticFiles();
+
 app.UseCors("NoCORS");
 
 app.MapControllers();

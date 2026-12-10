@@ -1,7 +1,7 @@
 $env = "dev"
-$grp = "rg-cowork-copilot-studio"
+$grp = "rg-copilot-at-work"
 $loc = "westeurope"
-$plan = "m365-copilot-plan-$env"
+$plan = "plan-copilot-at-work"
 $acct = "m365copilot$env"
 $container = "food"
 
@@ -14,16 +14,16 @@ az storage container create -n $container --account-key $key --account-name $acc
 
 az storage blob upload-batch -d $container -s "assets/images" --account-name $acct --account-key $key
 
-az appservice plan create -n $plan -g $grp --sku F1 --is-linux
+az appservice plan create -n $plan -g $grp --sku B1 --is-linux
 
 cd "food-catalog-mcp"
-$webappName = "food-catalog-api-$env"
-az webapp up -n $webappName -g $grp -p $plan -l $loc --os-type Linux -r "DOTNETCORE:10.0"
+$webappName = "food-catalog-mcp"
+az webapp up -n $webappName -g $grp -p $plan -l $loc --os-type Linux -r "dotnet:11"
 az webapp cors add --allowed-origins "*" --name $webappName --resource-group $grp
 cd ..
 
 cd "hr-mcp-server"
-$webappName = "hr-mcp-server-$env"
-az webapp up -n $webappName -g $grp -p $plan -l $loc --os-type Linux -r "DOTNETCORE:10.0"
+$webappName = "lab-human-resource-mcp"
+az webapp up -n $webappName -g $grp -p $plan -l $loc --os-type Linux -r "dotnet:11"
 az webapp cors add --allowed-origins "*" --name $webappName --resource-group $grp
 cd ..

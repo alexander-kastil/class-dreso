@@ -4,7 +4,7 @@
 
 Every quarter-close document you hand to leadership repeats the same rules: who reads it, what the region is called, how revenue is shown and what it ends with. This demo writes those rules into a Cowork project once, so every task of the close follows them without being told.
 
-What you practice here: putting the facts of one piece of work into project instructions and starting each task from the project page.
+What you practice here: putting the facts of one piece of work into a rules file in the project's context and starting each task from the project page.
 
 Duration: about 15 minutes.
 
@@ -34,18 +34,19 @@ Point Cowork at the `01-demo-cowork-project` folder.
 |------|--------------------|
 | `q3-sales-by-region.xlsx` | Q3 revenue by country and category in EUR thousands, with Q2 and prior-year columns, plus a **Targets** sheet with target, actual, attainment and headcount per country |
 | `q3-regional-notes.docx` | Your notes on what drove the numbers and what needs a decision |
+| `q3-close-project-rules.docx` | The four house rules of the close: audience, region name, revenue format and document shape |
 
 ---
 
-## Step 1: Create the Q3 Close project and its instructions
+## Step 1: Create the Q3 Close project and add its rules
 
-**Overview:** The project holds the rules of the close, so no later prompt has to repeat them. Create it first, then give it instructions.
+**Overview:** The project holds the rules of the close, so no later prompt has to repeat them. Create it first, then put its rules file into the project's context.
 
 **Recipe:**
 
-1. In Microsoft 365 Copilot, set the **Chat / Cowork** toggle to **Cowork**. In the left navigation, hover the **Projects** heading and select the **+** that appears.
+1. In Microsoft 365 Copilot, keep the **Home** tab selected at the top of the left navigation. Hover the **Projects** heading and select the **+** that appears (tooltip **New project**).
 2. In the **New project** dialog, enter `Q3 Close` as the **Project name**, choose a color and select **Create**.
-3. On the project page, open **More actions** (**...**) > **Edit instructions**, paste the text below and select **Save**.
+3. On the project page, open the **Project context** tab, select **Upload files** and pick `q3-close-project-rules.docx` from the `01-demo-cowork-project` folder. The file holds these four rules:
 
 ```text
 This project is the Aurora Outdoor Northern Europe Q3 FY26 close. Every document goes to the Nordic leadership team.
@@ -54,23 +55,23 @@ Report revenue in EUR thousands and compare it with the Targets sheet of q3-sale
 Keep every document to two pages, open with the decision you need from leadership, and end with a section titled "Open decisions".
 ```
 
-**Expected Outcome:** **Q3 Close** is listed under **Projects** in the left navigation, and its page shows the chat input and the tabs **Recent**, **Outputs** and **Project context**, with "No chats or tasks yet" under **Recent**. **More actions** > **Edit instructions** shows the four saved lines.
+**Expected Outcome:** **Q3 Close** is listed under **Projects** in the left navigation, and its page shows the chat input and the tabs **Recent**, **Outputs** and **Project context**, with "No chats or tasks yet" under **Recent**. **Project context** lists `q3-close-project-rules.docx` with the subtitle "File · Now".
 
 ---
 
 ## Step 2: Write the Q3 close summary from the project page
 
-**Overview:** A task started on the project page belongs to the project from its first message and carries its instructions. The prompt below says nothing about the audience, the naming or the format.
+**Overview:** A task started on the project page belongs to the project from its first message, and Cowork reads the project's rules file before it starts. The prompt below says nothing about the audience, the naming or the format.
 
 **Recipe:**
 
-On the **Q3 Close** project page, select **+** > **Upload images and files**, attach `q3-sales-by-region.xlsx` and `q3-regional-notes.docx` from the `01-demo-cowork-project` folder, then send:
+On the **Q3 Close** project page, set the toggle in **Ask about this project** to **Cowork**, select **+** > **Upload images and files**, attach `q3-sales-by-region.xlsx` and `q3-regional-notes.docx` from the `01-demo-cowork-project` folder, then send:
 
 ```text
 Read q3-sales-by-region.xlsx and q3-regional-notes.docx and write the Q3 close summary as a Word document named q3-close-summary.docx.
 ```
 
-**Expected Outcome:** `q3-close-summary.docx` follows the project instructions although the prompt never mentioned them: it opens with the decision you need from leadership, calls the region "Northern Europe", gives revenue in EUR thousands against the **Targets** sheet, stays within two pages and ends with **Open decisions**. Back on the project page, the task is listed under **Recent** and the file under **Outputs**.
+**Expected Outcome:** Cowork first checks the project settings and reads `q3-close-project-rules.docx`. `q3-close-summary.docx` follows those rules although the prompt never mentioned them: it opens with the decision you need from leadership, calls the region "Northern Europe", gives revenue in EUR thousands against the **Targets** sheet, stays within two pages and ends with **Open decisions**. Back on the project page, the task is listed under **Recent** and the file under **Outputs**.
 
 ---
 
@@ -80,7 +81,7 @@ Read q3-sales-by-region.xlsx and q3-regional-notes.docx and write the Q3 close s
 
 **Recipe:**
 
-On the **Q3 Close** project page, attach `q3-close-summary.docx` from **Outputs** or your OneDrive output folder, then send:
+On the **Q3 Close** project page, keep the toggle in **Ask about this project** on **Cowork**, attach `q3-close-summary.docx` from **Outputs** or your OneDrive output folder, then send:
 
 ```text
 Turn q3-close-summary.docx into a one-slide PowerPoint named q3-decision-ask.pptx that asks leadership for the top decision.
@@ -92,11 +93,11 @@ Turn q3-close-summary.docx into a one-slide PowerPoint named q3-decision-ask.ppt
 
 ## Step 4: Run the same summary outside the project
 
-**Overview:** Project instructions stop at the project's edge. The same request in a task that belongs to no project shows what the instructions were doing.
+**Overview:** The rules file stops at the project's edge. The same request in a task that belongs to no project shows what the rules were doing.
 
 **Recipe:**
 
-Select **New** in the left navigation, outside the project, attach the same two files, then send the same prompt:
+Select **New** in the left navigation, outside the project, set the composer to **Cowork**, attach the same two files, then send the same prompt:
 
 ```text
 Read q3-sales-by-region.xlsx and q3-regional-notes.docx and write the Q3 close summary as a Word document named q3-close-summary.docx.

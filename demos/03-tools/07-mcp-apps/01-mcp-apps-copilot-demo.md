@@ -13,7 +13,6 @@ Duration: about 25 minutes.
 - A Microsoft Copilot harness agent named Food Stock Buddy with the Food Catalog MCP server as a tool.
 - The catalog table and the demand form, opened as views in the Copilot Studio preview chat.
 - One demand booked from the form, with the message the view writes back to the agent.
-- The same server in Microsoft 365 Copilot through the Food Demand Agent package.
 
 ## Prerequisites
 
@@ -96,19 +95,9 @@ Expected: the form shows the running total and, after the submit, a demand numbe
 The same demand form exists as an Adaptive Card in the Standard agent of [Collect a Canteen Order Demand on an Adaptive Card](../../02-standard-agents/05-adaptive-cards/01-adaptive-card-number-inputs-demo.md). Put the two side by side to see what moved.
 
 1. Open the topic **Submit Demand** of CS-Food Stock Buddy in the repository: [`SubmitDemand.mcs.yml`](../../../src/cs-schema/cs-agents/CS-Food%20Stock%20Buddy/topics/SubmitDemand.mcs.yml). Note the nine fixed number inputs, one column set per dish.
-2. Open the view file of the server, the demand form HTML in [`src/food-catalog-mcp/wwwroot/widgets`](../../../src/food-catalog-mcp/wwwroot/widgets), and note that the dishes are loaded when the form opens.
+2. Open the view file of the server, the demand form HTML in [`src/food-catalog-mcp/MCPAppsUI`](../../../src/food-catalog-mcp/MCPAppsUI), and note that the dishes are loaded when the form opens.
 
 Expected: the card lists nine hard-coded dishes in several hundred lines of JSON inside one agent's topic; the view is one HTML file on the server that every connected client uses and that follows the catalog as dishes change.
-
-## Exercise 6: Open the form in Microsoft 365 Copilot
-
-The Food Demand Agent in [`src/food-demand-agent`](../../../src/food-demand-agent) is a declarative agent with an MCP plugin for the same server. Microsoft 365 Copilot supports MCP apps, and Teams does not.
-
-1. Compress the files inside `src/food-demand-agent/appPackage` into `food-demand-agent.zip` with `manifest.json` at the root of the zip.
-2. In Teams, select **Apps** > **Manage your apps** > **Upload an app** > **Upload a custom app** and pick the zip.
-3. Open Microsoft 365 Copilot Chat, select **Food Demand Agent**, and use the starter **Submit demand**.
-
-Expected: the demand form appears inside Microsoft 365 Copilot Chat, and a submitted demand returns as a message to the agent.
 
 ## Troubleshooting
 
@@ -122,7 +111,7 @@ Expected: the demand form appears inside Microsoft 365 Copilot Chat, and a submi
 
 ## Summary
 
-You connected a server that ships its own interface and used it from two clients. You can now:
+You connected a server that ships its own interface and used it in the chat. You can now:
 
 - Add an MCP server to a Microsoft Copilot harness agent by URL
 - Open an MCP app as a view in the chat and book from it
