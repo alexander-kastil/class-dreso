@@ -1,0 +1,21 @@
+﻿{
+  "connectorid": "75279f24-9976-4ee2-8a1b-0bf8c78b44fb",
+  "name": "iits_5Ffood-20mcp-20app",
+  "displayname": "Food MCP App",
+  "description": "Information about food mcp apps version",
+  "connectorinternalid": "shared_iits-5Ffood-20mcp-20app-5F0af75e9cbdc7cbac",
+  "openapidefinition": "connectors/iits_5Ffood-20mcp-20app-75279f24-9976-4ee2-8a1b-0bf8c78b44fb/openapidefinition.json",
+  "connectionparameters": "connectors/iits_5Ffood-20mcp-20app-75279f24-9976-4ee2-8a1b-0bf8c78b44fb/connectionparameters.json",
+  "connectionparametersets": null,
+  "policytemplateinstances": "connectors/iits_5Ffood-20mcp-20app-75279f24-9976-4ee2-8a1b-0bf8c78b44fb/policytemplateinstances.json",
+  "iconbrandcolor": null,
+  "iconblob": "connectors/iits_5Ffood-20mcp-20app-75279f24-9976-4ee2-8a1b-0bf8c78b44fb/iconblob.png",
+  "connectortype": 1,
+  "statecode": 0,
+  "statuscode": 1,
+  "ismanaged": false,
+  "componentstate": 0,
+  "createdon": "2026-12-10T07:05:13Z",
+  "modifiedon": "2026-12-10T07:05:14Z",
+  "versionnumber": 27115961
+}

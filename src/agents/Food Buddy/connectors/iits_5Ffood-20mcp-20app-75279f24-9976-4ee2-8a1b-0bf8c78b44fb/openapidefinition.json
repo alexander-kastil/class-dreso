@@ -1,0 +1,30 @@
+﻿{
+  "swagger": "2.0",
+  "info": {
+    "title": "Food MCP App",
+    "description": "Information about food mcp apps version",
+    "version": "1.0.0"
+  },
+  "host": "food-catalog-mcp-apps.azurewebsites.net",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "paths": {
+    "/api/mcp": {
+      "post": {
+        "responses": {
+          "200": {
+            "description": "Immediate Response"
+          }
+        },
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeServer",
+        "summary": "Food MCP App",
+        "description": "Information about food mcp apps version"
+      }
+    }
+  },
+  "securityDefinitions": {},
+  "security": []
+}

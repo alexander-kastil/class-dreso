@@ -1,0 +1,3 @@
+﻿connectionReferences:
+  - connectionReferenceLogicalName: iits_FoodBuddy.shared_iits-5ffood-20mcp-20app-5f0af75e9cbdc7cbac.30923a2d0e5b44d5b3c5f616bf8ea607
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_iits-5ffood-20mcp-20app-5f0af75e9cbdc7cbac

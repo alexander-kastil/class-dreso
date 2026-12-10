@@ -1,0 +1,15 @@
+mcs.metadata:
+  componentName: Food MCP App
+  description: Information about food mcp apps version
+kind: TaskDialog
+modelDisplayName: Food MCP App
+modelDescription: Information about food mcp apps version
+action:
+  kind: InvokeExternalAgentTaskAction
+  connectionReference: iits_FoodBuddy.shared_iits-5ffood-20mcp-20app-5f0af75e9cbdc7cbac.30923a2d0e5b44d5b3c5f616bf8ea607
+  connectionProperties:
+    mode: Invoker
+
+  operationDetails:
+    kind: ModelContextProtocolMetadata
+    operationId: InvokeServer
